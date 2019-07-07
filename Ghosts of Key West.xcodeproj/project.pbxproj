@@ -8,22 +8,74 @@
 
 /* Begin PBXBuildFile section */
 		417B546722CA6A780027C57A /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 417B546622CA6A780027C57A /* AppDelegate.swift */; };
-		417B546922CA6A780027C57A /* FirstViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 417B546822CA6A780027C57A /* FirstViewController.swift */; };
-		417B546B22CA6A780027C57A /* SecondViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 417B546A22CA6A780027C57A /* SecondViewController.swift */; };
+		417B546922CA6A780027C57A /* InfoViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 417B546822CA6A780027C57A /* InfoViewController.swift */; };
+		417B546B22CA6A780027C57A /* MapViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 417B546A22CA6A780027C57A /* MapViewController.swift */; };
 		417B546E22CA6A780027C57A /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 417B546C22CA6A780027C57A /* Main.storyboard */; };
 		417B547022CA6A7B0027C57A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 417B546F22CA6A7B0027C57A /* Assets.xcassets */; };
 		417B547322CA6A7B0027C57A /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 417B547122CA6A7B0027C57A /* LaunchScreen.storyboard */; };
+		417B547C22CA6AF00027C57A /* MapKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 417B547B22CA6AF00027C57A /* MapKit.framework */; };
+		417B547E22CA6AFA0027C57A /* CoreLocation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 417B547D22CA6AFA0027C57A /* CoreLocation.framework */; };
+		417B548022CA6B030027C57A /* StoreKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 417B547F22CA6B030027C57A /* StoreKit.framework */; };
+		417B548222CA6B4F0027C57A /* AVFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 417B548122CA6B4F0027C57A /* AVFoundation.framework */; };
+		417B548822CA8AB80027C57A /* audio5.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 417B548422CA8AB70027C57A /* audio5.mp3 */; };
+		417B548922CA8AB80027C57A /* audio3.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 417B548522CA8AB70027C57A /* audio3.mp3 */; };
+		417B548A22CA8AB80027C57A /* audio1.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 417B548622CA8AB70027C57A /* audio1.mp3 */; };
+		417B548B22CA8AB80027C57A /* audio4.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 417B548722CA8AB70027C57A /* audio4.mp3 */; };
+		417B549122CA8AD90027C57A /* audio9.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 417B548C22CA8AD80027C57A /* audio9.mp3 */; };
+		417B549222CA8AD90027C57A /* audio8.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 417B548D22CA8AD80027C57A /* audio8.mp3 */; };
+		417B549322CA8AD90027C57A /* audio2.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 417B548E22CA8AD90027C57A /* audio2.mp3 */; };
+		417B549422CA8AD90027C57A /* audio6.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 417B548F22CA8AD90027C57A /* audio6.mp3 */; };
+		417B549522CA8AD90027C57A /* audio7.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 417B549022CA8AD90027C57A /* audio7.mp3 */; };
+		4183681B22CAE43C00C11F32 /* HelpViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4183681A22CAE43C00C11F32 /* HelpViewController.swift */; };
+		4183681D22CC07EF00C11F32 /* ListTableViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4183681C22CC07EF00C11F32 /* ListTableViewController.swift */; };
+		4183681F22CC161900C11F32 /* PageOneViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4183681E22CC161900C11F32 /* PageOneViewController.swift */; };
+		4183682122CC1F7F00C11F32 /* PageTwoViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4183682022CC1F7F00C11F32 /* PageTwoViewController.swift */; };
+		4183682322CC309600C11F32 /* AboutViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4183682222CC309600C11F32 /* AboutViewController.swift */; };
+		4183682522CD05B500C11F32 /* PageThreeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4183682422CD05B500C11F32 /* PageThreeViewController.swift */; };
+		41D0408822CD3BC2000F5ACE /* PageFourViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41D0408722CD3BC2000F5ACE /* PageFourViewController.swift */; };
+		41D0408A22CD5E61000F5ACE /* PageFiveViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41D0408922CD5E61000F5ACE /* PageFiveViewController.swift */; };
+		41D0408C22CD73DF000F5ACE /* TipsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41D0408B22CD73DF000F5ACE /* TipsViewController.swift */; };
+		41D0408E22CE839A000F5ACE /* PageSixViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41D0408D22CE839A000F5ACE /* PageSixViewController.swift */; };
+		41D0409022CFA192000F5ACE /* PageSevenViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41D0408F22CFA192000F5ACE /* PageSevenViewController.swift */; };
+		41D0409222CFB3C4000F5ACE /* PageEightViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41D0409122CFB3C4000F5ACE /* PageEightViewController.swift */; };
+		41D0409422CFC8D0000F5ACE /* PageNineViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41D0409322CFC8D0000F5ACE /* PageNineViewController.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		417B546322CA6A780027C57A /* Ghosts of Key West.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Ghosts of Key West.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		417B546622CA6A780027C57A /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
-		417B546822CA6A780027C57A /* FirstViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirstViewController.swift; sourceTree = "<group>"; };
-		417B546A22CA6A780027C57A /* SecondViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SecondViewController.swift; sourceTree = "<group>"; };
+		417B546822CA6A780027C57A /* InfoViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InfoViewController.swift; sourceTree = "<group>"; };
+		417B546A22CA6A780027C57A /* MapViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapViewController.swift; sourceTree = "<group>"; };
 		417B546D22CA6A780027C57A /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		417B546F22CA6A7B0027C57A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		417B547222CA6A7B0027C57A /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		417B547422CA6A7B0027C57A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		417B547B22CA6AF00027C57A /* MapKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MapKit.framework; path = System/Library/Frameworks/MapKit.framework; sourceTree = SDKROOT; };
+		417B547D22CA6AFA0027C57A /* CoreLocation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreLocation.framework; path = System/Library/Frameworks/CoreLocation.framework; sourceTree = SDKROOT; };
+		417B547F22CA6B030027C57A /* StoreKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = StoreKit.framework; path = System/Library/Frameworks/StoreKit.framework; sourceTree = SDKROOT; };
+		417B548122CA6B4F0027C57A /* AVFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AVFoundation.framework; path = System/Library/Frameworks/AVFoundation.framework; sourceTree = SDKROOT; };
+		417B548422CA8AB70027C57A /* audio5.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = audio5.mp3; sourceTree = "<group>"; };
+		417B548522CA8AB70027C57A /* audio3.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = audio3.mp3; sourceTree = "<group>"; };
+		417B548622CA8AB70027C57A /* audio1.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = audio1.mp3; sourceTree = "<group>"; };
+		417B548722CA8AB70027C57A /* audio4.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = audio4.mp3; sourceTree = "<group>"; };
+		417B548C22CA8AD80027C57A /* audio9.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = audio9.mp3; sourceTree = "<group>"; };
+		417B548D22CA8AD80027C57A /* audio8.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = audio8.mp3; sourceTree = "<group>"; };
+		417B548E22CA8AD90027C57A /* audio2.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = audio2.mp3; sourceTree = "<group>"; };
+		417B548F22CA8AD90027C57A /* audio6.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = audio6.mp3; sourceTree = "<group>"; };
+		417B549022CA8AD90027C57A /* audio7.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = audio7.mp3; sourceTree = "<group>"; };
+		4183681A22CAE43C00C11F32 /* HelpViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HelpViewController.swift; sourceTree = "<group>"; };
+		4183681C22CC07EF00C11F32 /* ListTableViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListTableViewController.swift; sourceTree = "<group>"; };
+		4183681E22CC161900C11F32 /* PageOneViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PageOneViewController.swift; sourceTree = "<group>"; };
+		4183682022CC1F7F00C11F32 /* PageTwoViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PageTwoViewController.swift; sourceTree = "<group>"; };
+		4183682222CC309600C11F32 /* AboutViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AboutViewController.swift; sourceTree = "<group>"; };
+		4183682422CD05B500C11F32 /* PageThreeViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PageThreeViewController.swift; sourceTree = "<group>"; };
+		41D0408722CD3BC2000F5ACE /* PageFourViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PageFourViewController.swift; sourceTree = "<group>"; };
+		41D0408922CD5E61000F5ACE /* PageFiveViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PageFiveViewController.swift; sourceTree = "<group>"; };
+		41D0408B22CD73DF000F5ACE /* TipsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TipsViewController.swift; sourceTree = "<group>"; };
+		41D0408D22CE839A000F5ACE /* PageSixViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PageSixViewController.swift; sourceTree = "<group>"; };
+		41D0408F22CFA192000F5ACE /* PageSevenViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PageSevenViewController.swift; sourceTree = "<group>"; };
+		41D0409122CFB3C4000F5ACE /* PageEightViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PageEightViewController.swift; sourceTree = "<group>"; };
+		41D0409322CFC8D0000F5ACE /* PageNineViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PageNineViewController.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -31,6 +83,10 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				417B548222CA6B4F0027C57A /* AVFoundation.framework in Frameworks */,
+				417B548022CA6B030027C57A /* StoreKit.framework in Frameworks */,
+				417B547E22CA6AFA0027C57A /* CoreLocation.framework in Frameworks */,
+				417B547C22CA6AF00027C57A /* MapKit.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -42,6 +98,7 @@
 			children = (
 				417B546522CA6A780027C57A /* Ghosts of Key West */,
 				417B546422CA6A780027C57A /* Products */,
+				417B547A22CA6AF00027C57A /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -56,15 +113,56 @@
 		417B546522CA6A780027C57A /* Ghosts of Key West */ = {
 			isa = PBXGroup;
 			children = (
+				417B548322CA8A660027C57A /* Audio */,
 				417B546622CA6A780027C57A /* AppDelegate.swift */,
-				417B546822CA6A780027C57A /* FirstViewController.swift */,
-				417B546A22CA6A780027C57A /* SecondViewController.swift */,
+				417B546822CA6A780027C57A /* InfoViewController.swift */,
+				417B546A22CA6A780027C57A /* MapViewController.swift */,
+				4183681C22CC07EF00C11F32 /* ListTableViewController.swift */,
+				4183682222CC309600C11F32 /* AboutViewController.swift */,
+				4183681A22CAE43C00C11F32 /* HelpViewController.swift */,
+				41D0408B22CD73DF000F5ACE /* TipsViewController.swift */,
+				4183681E22CC161900C11F32 /* PageOneViewController.swift */,
+				4183682022CC1F7F00C11F32 /* PageTwoViewController.swift */,
+				4183682422CD05B500C11F32 /* PageThreeViewController.swift */,
+				41D0408722CD3BC2000F5ACE /* PageFourViewController.swift */,
+				41D0408922CD5E61000F5ACE /* PageFiveViewController.swift */,
+				41D0408D22CE839A000F5ACE /* PageSixViewController.swift */,
+				41D0408F22CFA192000F5ACE /* PageSevenViewController.swift */,
+				41D0409122CFB3C4000F5ACE /* PageEightViewController.swift */,
+				41D0409322CFC8D0000F5ACE /* PageNineViewController.swift */,
 				417B546C22CA6A780027C57A /* Main.storyboard */,
 				417B546F22CA6A7B0027C57A /* Assets.xcassets */,
 				417B547122CA6A7B0027C57A /* LaunchScreen.storyboard */,
 				417B547422CA6A7B0027C57A /* Info.plist */,
 			);
 			path = "Ghosts of Key West";
+			sourceTree = "<group>";
+		};
+		417B547A22CA6AF00027C57A /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				417B548122CA6B4F0027C57A /* AVFoundation.framework */,
+				417B547F22CA6B030027C57A /* StoreKit.framework */,
+				417B547D22CA6AFA0027C57A /* CoreLocation.framework */,
+				417B547B22CA6AF00027C57A /* MapKit.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		417B548322CA8A660027C57A /* Audio */ = {
+			isa = PBXGroup;
+			children = (
+				417B548622CA8AB70027C57A /* audio1.mp3 */,
+				417B548E22CA8AD90027C57A /* audio2.mp3 */,
+				417B548522CA8AB70027C57A /* audio3.mp3 */,
+				417B548722CA8AB70027C57A /* audio4.mp3 */,
+				417B548422CA8AB70027C57A /* audio5.mp3 */,
+				417B548F22CA8AD90027C57A /* audio6.mp3 */,
+				417B549022CA8AD90027C57A /* audio7.mp3 */,
+				417B548D22CA8AD80027C57A /* audio8.mp3 */,
+				417B548C22CA8AD80027C57A /* audio9.mp3 */,
+			);
+			path = Audio;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -99,6 +197,11 @@
 				TargetAttributes = {
 					417B546222CA6A780027C57A = {
 						CreatedOnToolsVersion = 10.1;
+						SystemCapabilities = {
+							com.apple.Maps.iOS = {
+								enabled = 1;
+							};
+						};
 					};
 				};
 			};
@@ -126,8 +229,17 @@
 			buildActionMask = 2147483647;
 			files = (
 				417B547322CA6A7B0027C57A /* LaunchScreen.storyboard in Resources */,
+				417B548822CA8AB80027C57A /* audio5.mp3 in Resources */,
+				417B548A22CA8AB80027C57A /* audio1.mp3 in Resources */,
+				417B549522CA8AD90027C57A /* audio7.mp3 in Resources */,
+				417B549322CA8AD90027C57A /* audio2.mp3 in Resources */,
+				417B548922CA8AB80027C57A /* audio3.mp3 in Resources */,
 				417B547022CA6A7B0027C57A /* Assets.xcassets in Resources */,
+				417B549122CA8AD90027C57A /* audio9.mp3 in Resources */,
 				417B546E22CA6A780027C57A /* Main.storyboard in Resources */,
+				417B549422CA8AD90027C57A /* audio6.mp3 in Resources */,
+				417B548B22CA8AB80027C57A /* audio4.mp3 in Resources */,
+				417B549222CA8AD90027C57A /* audio8.mp3 in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -138,9 +250,22 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				417B546B22CA6A780027C57A /* SecondViewController.swift in Sources */,
+				4183681F22CC161900C11F32 /* PageOneViewController.swift in Sources */,
+				417B546B22CA6A780027C57A /* MapViewController.swift in Sources */,
+				41D0408E22CE839A000F5ACE /* PageSixViewController.swift in Sources */,
+				41D0409022CFA192000F5ACE /* PageSevenViewController.swift in Sources */,
+				41D0409222CFB3C4000F5ACE /* PageEightViewController.swift in Sources */,
+				41D0408C22CD73DF000F5ACE /* TipsViewController.swift in Sources */,
 				417B546722CA6A780027C57A /* AppDelegate.swift in Sources */,
-				417B546922CA6A780027C57A /* FirstViewController.swift in Sources */,
+				417B546922CA6A780027C57A /* InfoViewController.swift in Sources */,
+				4183682522CD05B500C11F32 /* PageThreeViewController.swift in Sources */,
+				4183681D22CC07EF00C11F32 /* ListTableViewController.swift in Sources */,
+				4183681B22CAE43C00C11F32 /* HelpViewController.swift in Sources */,
+				41D0408A22CD5E61000F5ACE /* PageFiveViewController.swift in Sources */,
+				4183682322CC309600C11F32 /* AboutViewController.swift in Sources */,
+				41D0409422CFC8D0000F5ACE /* PageNineViewController.swift in Sources */,
+				4183682122CC1F7F00C11F32 /* PageTwoViewController.swift in Sources */,
+				41D0408822CD3BC2000F5ACE /* PageFourViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -289,11 +414,12 @@
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_TEAM = 5G4385EGEP;
 				INFOPLIST_FILE = "Ghosts of Key West/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = "RothrockGroupLLC.Ghosts-of-Key-West";
+				PRODUCT_BUNDLE_IDENTIFIER = WickedWalksKeyWest;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 4.2;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -307,11 +433,12 @@
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_TEAM = 5G4385EGEP;
 				INFOPLIST_FILE = "Ghosts of Key West/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = "RothrockGroupLLC.Ghosts-of-Key-West";
+				PRODUCT_BUNDLE_IDENTIFIER = WickedWalksKeyWest;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 4.2;
 				TARGETED_DEVICE_FAMILY = "1,2";
