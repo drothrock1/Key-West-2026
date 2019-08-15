@@ -38,9 +38,9 @@
                                         </connections>
                                     </button>
                                     <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="XCU-rc-oaB">
-                                        <rect key="frame" x="0.0" y="47" width="218" height="39"/>
+                                        <rect key="frame" x="0.0" y="47" width="223" height="39"/>
                                         <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="22"/>
-                                        <state key="normal" title="Start Tour - List View  ">
+                                        <state key="normal" title="Start Tour - List View   ">
                                             <color key="titleColor" cocoaTouchSystemColor="darkTextColor"/>
                                         </state>
                                         <variation key="heightClass=regular-widthClass=regular">
@@ -51,9 +51,9 @@
                                         </connections>
                                     </button>
                                     <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="XP5-j9-l2r">
-                                        <rect key="frame" x="0.0" y="94" width="204" height="39"/>
+                                        <rect key="frame" x="0.0" y="94" width="213" height="39"/>
                                         <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="22"/>
-                                        <state key="normal" title="Tips &amp; General Info   ">
+                                        <state key="normal" title="Tips &amp; General Info     ">
                                             <color key="titleColor" cocoaTouchSystemColor="darkTextColor"/>
                                         </state>
                                         <variation key="heightClass=regular-widthClass=regular">
@@ -64,9 +64,9 @@
                                         </connections>
                                     </button>
                                     <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="e51-qq-saN">
-                                        <rect key="frame" x="0.0" y="141" width="118" height="39"/>
+                                        <rect key="frame" x="0.0" y="141" width="128" height="39"/>
                                         <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="22"/>
-                                        <state key="normal" title="Help               ">
+                                        <state key="normal" title="Help                 ">
                                             <color key="titleColor" cocoaTouchSystemColor="darkTextColor"/>
                                         </state>
                                         <variation key="heightClass=regular-widthClass=regular">
@@ -692,9 +692,9 @@ The most often sighted apparition in this cemetery, though, is that of an elderl
                                             </imageView>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="tbb-h2-l5v">
                                                 <rect key="frame" x="8" y="326" width="359" height="304.5"/>
-                                                <mutableString key="text">In 1904, when he was just four, Robert ‘Gene’ Otto received a doll as a present. One of the Otto’s mistreated servants, a young woman of Bahamian or Haitian descent, made the Santeria doll for Gene. Gene named the doll Robert and it quickly became his favorite toy.
+                                                <string key="text">In 1904, when he was just four, Robert ‘Gene’ Otto received a doll as a present. One of the Otto’s mistreated servants, a young woman of Bahamian or Haitian descent, made the Santeria doll for Gene. Gene named the doll Robert and it quickly became his favorite toy.
 
-The doll was made to look like Gene, with human hair (possibly his) and eerie button eyes. Gene obsessively cared for the look-alike doll, often dressing him in a sailor suit that matched his own. Gene treated the doll as if it were alive; the doll had his place at the family dinner table, and Gene made Robert his own chair, and his own toys. </mutableString>
+The doll was made to look like Gene, with human hair (possibly his) and eerie button eyes. Gene obsessively cared for the look-alike doll, often dressing him in a sailor suit that matched his own. Gene treated the doll as if it were alive; the doll had his place at the family dinner table, and Gene made Robert his own chair, and his own toys. </string>
                                                 <fontDescription key="fontDescription" type="system" pointSize="17"/>
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
@@ -740,11 +740,11 @@ Giggling was heard from the attic playroom when it ought to have been empty. Oth
                                             </label>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="lPM-PN-qGA">
                                                 <rect key="frame" x="8" y="1716.5" width="359" height="527.5"/>
-                                                <mutableString key="text">Then Gene began to complain of mysterious problems: he had bumps and bruises in unlikely spots, he was repeatedly locked in his own room, his prized possessions turned up missing or broken, and he appeared to be suffering from a lack of sleep – given the dark, haunting circles under his eyes. Gene blamed Robert the Doll for these strange occurrences. Adults were understandably suspicious, but sometimes it appeared there could be no other explanation.
+                                                <string key="text">Then Gene began to complain of mysterious problems: he had bumps and bruises in unlikely spots, he was repeatedly locked in his own room, his prized possessions turned up missing or broken, and he appeared to be suffering from a lack of sleep – given the dark, haunting circles under his eyes. Gene blamed Robert the Doll for these strange occurrences. Adults were understandably suspicious, but sometimes it appeared there could be no other explanation.
 
 Gene grew up to be an ill-tempered recluse, and lived here in the Artist House until his death in 1974. Robert the Doll was always close by. Over time, Gene learned not to suggest the doll was alive. But he always had a tormented, fearful appearance – the appearance of someone who is being bullied.
 
-Gene’s wife Ann never liked the doll, and after Gene died she locked Robert the Doll in the attic. Neighbors claimed to see something moving around in the attic window. And children who passed by the house ran home in tears, saying the doll had laughed at them.</mutableString>
+Gene’s wife Ann never liked the doll, and after Gene died she locked Robert the Doll in the attic. Neighbors claimed to see something moving around in the attic window. And children who passed by the house ran home in tears, saying the doll had laughed at them.</string>
                                                 <fontDescription key="fontDescription" type="system" pointSize="17"/>
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
@@ -790,9 +790,9 @@ Now, Robert the Doll lives at the Fort East Martello Museum near the Key West ai
                                             </label>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="zYz-Rk-QTL">
                                                 <rect key="frame" x="8" y="3076" width="359" height="325"/>
-                                                <mutableString key="text">Robert has been known to move slightly in his case, laugh menacingly, move his toy lion from one knee to the other, tap on his case, and prevent his photo from being taken – photos may come out black if you don’t ask him nicely.  His intense dark eyes give visitors the creeps, as they seem to follow you.
+                                                <string key="text">Robert has been known to move slightly in his case, laugh menacingly, move his toy lion from one knee to the other, tap on his case, and prevent his photo from being taken – photos may come out black if you don’t ask him nicely.  His intense dark eyes give visitors the creeps, as they seem to follow you.
 
-Ann Otto is supposed to haunt the Artist House. She was never happy with Robert the Doll, or her husband’s obsession with Robert, while she was alive. In death, however, she’s a benevolent spirit often seen in the back bedroom of the second floor. Locals say she is just trying to keep that evil doll out of her house.</mutableString>
+Ann Otto is supposed to haunt the Artist House. She was never happy with Robert the Doll, or her husband’s obsession with Robert, while she was alive. In death, however, she’s a benevolent spirit often seen in the back bedroom of the second floor. Locals say she is just trying to keep that evil doll out of her house.</string>
                                                 <fontDescription key="fontDescription" type="system" pointSize="17"/>
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
@@ -1001,7 +1001,7 @@ Ann Otto is supposed to haunt the Artist House. She was never happy with Robert 
                                             </label>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Muu-1e-ytF">
                                                 <rect key="frame" x="8" y="811.5" width="359" height="913"/>
-                                                <mutableString key="text">The original Baptist church on this site was set on fire in the 1830's. It was a small wooden structure, and quickly burned to the ground. That deadly fire is the source of the haunted activity here today.
+                                                <string key="text">The original Baptist church on this site was set on fire in the 1830's. It was a small wooden structure, and quickly burned to the ground. That deadly fire is the source of the haunted activity here today.
 
 The pastor of St. Paul’s, across the street, found out his wife was having an affair. Not only was she cheating on him - but with a Baptist deacon, in the Baptist church! Though the pastor was normally mild-mannered, he snapped, and flew into a jealous rage.
 
@@ -1013,7 +1013,7 @@ Today, visitors hear children playing… children who aren’t there. Sometimes 
 
 Walk under the awning, close to the front doors. Do you feel heat, or smell smoke? Tour-goers have felt burning sensations and found actual burns on their skin later.
 
-During remodelling in 1982, a construction crew heard children laughing, then screaming and crying. The crew ran from the building and never returned, even leaving their valuable tools behind.</mutableString>
+During remodelling in 1982, a construction crew heard children laughing, then screaming and crying. The crew ran from the building and never returned, even leaving their valuable tools behind.</string>
                                                 <fontDescription key="fontDescription" type="system" pointSize="17"/>
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
@@ -1228,9 +1228,9 @@ During remodelling in 1982, a construction crew heard children laughing, then sc
                                             </label>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="t26-fm-b1j">
                                                 <rect key="frame" x="8" y="1463.5" width="359" height="284.5"/>
-                                                <mutableString key="text">All of Randolph’s strength and cunning couldn’t protect him or his daughter from yellow fever. Sadly, both Randolph and his young daughter succumbed to the disease in 1835 and they share a tombstone here.
+                                                <string key="text">All of Randolph’s strength and cunning couldn’t protect him or his daughter from yellow fever. Sadly, both Randolph and his young daughter succumbed to the disease in 1835 and they share a tombstone here.
 
-Even in death, Randolph is protective of his daughter. Now that she’s gone, he guards her gravesite. He is known to chase away noisy or disrespectful visitors: creating whirlwinds on windless nights, startling people with loud thumps, and even pushing them on the backs or shoulders – as if hurrying them along to the exit gate. </mutableString>
+Even in death, Randolph is protective of his daughter. Now that she’s gone, he guards her gravesite. He is known to chase away noisy or disrespectful visitors: creating whirlwinds on windless nights, startling people with loud thumps, and even pushing them on the backs or shoulders – as if hurrying them along to the exit gate. </string>
                                                 <fontDescription key="fontDescription" type="system" pointSize="17"/>
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
@@ -1414,9 +1414,9 @@ Even in death, Randolph is protective of his daughter. Now that she’s gone, he
                                             </imageView>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="BOB-IS-HOw">
                                                 <rect key="frame" x="8" y="326" width="359" height="304.5"/>
-                                                <mutableString key="text">The ghost of Robert Curry haunts this Hard Rock Cafe. The beautifully restored Victorian mansion used to be the Curry home, and it’s here that Robert took his own life in 1917. If the weather is agreeable, sit on the balcony on the second floor and listen for his forlorn spirit.
+                                                <string key="text">The ghost of Robert Curry haunts this Hard Rock Cafe. The beautifully restored Victorian mansion used to be the Curry home, and it’s here that Robert took his own life in 1917. If the weather is agreeable, sit on the balcony on the second floor and listen for his forlorn spirit.
 
-Robert Curry was the son of Key West’s first millionaire, William Curry. William Curry was a poor immigrant from the Bahamas when he first moved to Key West in the 1830’s. He made his fortune as a salvager – sometimes rescuing victims of shipwrecks and pirates, more often scavenging the loot off the wrecked ships. </mutableString>
+Robert Curry was the son of Key West’s first millionaire, William Curry. William Curry was a poor immigrant from the Bahamas when he first moved to Key West in the 1830’s. He made his fortune as a salvager – sometimes rescuing victims of shipwrecks and pirates, more often scavenging the loot off the wrecked ships. </string>
                                                 <fontDescription key="fontDescription" type="system" pointSize="17"/>
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
@@ -1650,9 +1650,9 @@ Hemingway bought the house at 907 Whitehead Street, in Key West, with his second
                                             </label>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="tdh-K6-c06">
                                                 <rect key="frame" x="8" y="859" width="359" height="325"/>
-                                                <mutableString key="text">While still married to Pauline, Hemingway met his third wife here at Sloppy Joe’s. They carried on a secret affair for four years before Hemingway divorced Pauline and married Martha Gellhorn.
+                                                <string key="text">While still married to Pauline, Hemingway met his third wife here at Sloppy Joe’s. They carried on a secret affair for four years before Hemingway divorced Pauline and married Martha Gellhorn.
 
-Hemingway was good friends and fishing buddies with the original owner, Sloppy Joe Russell. The two shared many meals and enjoyed more than their share of scotch here. Ernest Hemingway, aka ‘Papa’, had a favorite barstool at Sloppy Joe’s. Bartenders can show you which one it is. After he took a shotgun to his own head in 1961, it is at this barstool where you are most likely to catch a glimpse of Hemingway’s ghost.</mutableString>
+Hemingway was good friends and fishing buddies with the original owner, Sloppy Joe Russell. The two shared many meals and enjoyed more than their share of scotch here. Ernest Hemingway, aka ‘Papa’, had a favorite barstool at Sloppy Joe’s. Bartenders can show you which one it is. After he took a shotgun to his own head in 1961, it is at this barstool where you are most likely to catch a glimpse of Hemingway’s ghost.</string>
                                                 <fontDescription key="fontDescription" type="system" pointSize="17"/>
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
@@ -1674,9 +1674,9 @@ Hemingway was good friends and fishing buddies with the original owner, Sloppy J
                                             </label>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="XnW-VG-xLJ">
                                                 <rect key="frame" x="8" y="1536.5" width="359" height="284.5"/>
-                                                <mutableString key="text">The jovial spirit is most often seen throwing back a drink or arm-wrestling an invisible competitor. Ocassionally he's been seen walking out the front door, only to disappear.
+                                                <string key="text">The jovial spirit is most often seen throwing back a drink or arm-wrestling an invisible competitor. Ocassionally he's been seen walking out the front door, only to disappear.
 
-According to witnesses, the ghost of Hemingway is dressed in Bermudas, loafers, a beachy shirt, and his favorite belt. This belt, a present from his son, Jack, is a WWII German officer’s belt with a buckle inscribed ‘Gott Mit Uns’ (God is with us). According to legend, Jack gained his freedom from the POW camp where he was imprisoned by strangling a Nazi captain… with that belt.</mutableString>
+According to witnesses, the ghost of Hemingway is dressed in Bermudas, loafers, a beachy shirt, and his favorite belt. This belt, a present from his son, Jack, is a WWII German officer’s belt with a buckle inscribed ‘Gott Mit Uns’ (God is with us). According to legend, Jack gained his freedom from the POW camp where he was imprisoned by strangling a Nazi captain… with that belt.</string>
                                                 <fontDescription key="fontDescription" type="system" pointSize="17"/>
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
@@ -1860,9 +1860,9 @@ According to witnesses, the ghost of Hemingway is dressed in Bermudas, loafers, 
                                             </imageView>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="qMi-jc-gP9">
                                                 <rect key="frame" x="8" y="326" width="359" height="284.5"/>
-                                                <mutableString key="text">Dating back to 1851, Captain Tony’s is the oldest bar in the state of Florida. It is the site of the original Sloppy Joe’s Bar, before it moved to Duval Street.
+                                                <string key="text">Dating back to 1851, Captain Tony’s is the oldest bar in the state of Florida. It is the site of the original Sloppy Joe’s Bar, before it moved to Duval Street.
 
-Captain Tony is Tony Tarracino, who owned the saloon from 1961-1989. Though he dropped out of school in the ninth grade and had worked for the mafia, he was elected Mayor of Key West in 1989. Captain Tony was a big advocate of Key West’s free spirit and party atmosphere. He fathered 13 children, the last when he was 70. Jimmy Buffett wrote ‘Last Mango in Paris’ about Tony Tarracino.</mutableString>
+Captain Tony is Tony Tarracino, who owned the saloon from 1961-1989. Though he dropped out of school in the ninth grade and had worked for the mafia, he was elected Mayor of Key West in 1989. Captain Tony was a big advocate of Key West’s free spirit and party atmosphere. He fathered 13 children, the last when he was 70. Jimmy Buffett wrote ‘Last Mango in Paris’ about Tony Tarracino.</string>
                                                 <fontDescription key="fontDescription" type="system" pointSize="17"/>
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
@@ -1884,9 +1884,9 @@ Captain Tony is Tony Tarracino, who owned the saloon from 1961-1989. Though he d
                                             </label>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="j0F-Oy-o25">
                                                 <rect key="frame" x="8" y="960.5" width="359" height="385.5"/>
-                                                <mutableString key="text">Back in 1852, when the saloon was new, it also served as the morgue and icehouse for the city. Barkeeps had to be careful what they pulled out of those freezers… dead bodies were stored alongside the condiments. Captain Tony’s was the city morgue for 23 years, until a flood forced the morgue to relocate.
+                                                <string key="text">Back in 1852, when the saloon was new, it also served as the morgue and icehouse for the city. Barkeeps had to be careful what they pulled out of those freezers… dead bodies were stored alongside the condiments. Captain Tony’s was the city morgue for 23 years, until a flood forced the morgue to relocate.
 
-When the saloon owner started to build over what had been the morgue area, he found a number of surprises – sixteen, to be exact. The remains of 16 people were found buried in the floor, two with tombstones and the rest unmarked. Those tombstones are still there in the floor of the pool room; the Elvira tombstone is supposedly the coroner’s daughter’s. And yes, the bodies are still there, too.</mutableString>
+When the saloon owner started to build over what had been the morgue area, he found a number of surprises – sixteen, to be exact. The remains of 16 people were found buried in the floor, two with tombstones and the rest unmarked. Those tombstones are still there in the floor of the pool room; the Elvira tombstone is supposedly the coroner’s daughter’s. And yes, the bodies are still there, too.</string>
                                                 <fontDescription key="fontDescription" type="system" pointSize="17"/>
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
@@ -1908,9 +1908,9 @@ When the saloon owner started to build over what had been the morgue area, he fo
                                             </label>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="yuU-Ru-zq7">
                                                 <rect key="frame" x="8" y="1637.5" width="359" height="284.5"/>
-                                                <mutableString key="text">It would be hard to miss the huge tree growing through the floor of the saloon, near the bar. That tree has a history of its own – at least 75 criminals were hanged here in the mid-1800s. It was a matter of convenience for the locals: hang the criminals here, then drag them a few feet to the morgue. And, there was always a crowd at the bar if some additional witnesses were needed.
+                                                <string key="text">It would be hard to miss the huge tree growing through the floor of the saloon, near the bar. That tree has a history of its own – at least 75 criminals were hanged here in the mid-1800s. It was a matter of convenience for the locals: hang the criminals here, then drag them a few feet to the morgue. And, there was always a crowd at the bar if some additional witnesses were needed.
 
-The hanging tree was typically used for murderers and pirates. But, the most notable criminal hanged here is known simply as ‘the woman in the blue dress.’ </mutableString>
+The hanging tree was typically used for murderers and pirates. But, the most notable criminal hanged here is known simply as ‘the woman in the blue dress.’ </string>
                                                 <fontDescription key="fontDescription" type="system" pointSize="17"/>
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
@@ -1932,11 +1932,11 @@ The hanging tree was typically used for murderers and pirates. But, the most not
                                             </label>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="DX8-iQ-Uty">
                                                 <rect key="frame" x="8" y="2272" width="359" height="446.5"/>
-                                                <mutableString key="text">One night this woman got fed up with her husband and two young sons. PMS, depression, who knows – but she killed all three of them and chopped them into pieces. She then hauled the body parts out to the back yard for the animals to eat. A neighbor saw the feeding frenzy and alerted the police.
+                                                <string key="text">One night this woman got fed up with her husband and two young sons. PMS, depression, who knows – but she killed all three of them and chopped them into pieces. She then hauled the body parts out to the back yard for the animals to eat. A neighbor saw the feeding frenzy and alerted the police.
 
 When the police arrived, the woman – who was pretty worn out by then – was lying in bed in a blood-soaked blue nightdress. The police took her straight to the hanging tree. Still in her bloody blue nightgown, she struggled in the noose for over an hour before she finally suffocated.
 
-This woman’s tormented spirit still haunts Captain Tony’s. She roams the pool room in her stained blue nightdress. Witnesses say she appears as if she’s searching - searching for something, or someone, or maybe her own lost soul.</mutableString>
+This woman’s tormented spirit still haunts Captain Tony’s. She roams the pool room in her stained blue nightdress. Witnesses say she appears as if she’s searching - searching for something, or someone, or maybe her own lost soul.</string>
                                                 <fontDescription key="fontDescription" type="system" pointSize="17"/>
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
@@ -2595,13 +2595,16 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                                                     </constraints>
                                                 </imageView>
                                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="1. La Concha Hotel" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="XwH-6c-hMe">
-                                                    <rect key="frame" x="56" y="2.5" width="304" height="23"/>
-                                                    <fontDescription key="fontDescription" type="system" pointSize="19"/>
+                                                    <rect key="frame" x="56" y="2.5" width="304" height="21.5"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="18"/>
                                                     <nil key="textColor"/>
                                                     <nil key="highlightedColor"/>
+                                                    <variation key="heightClass=regular-widthClass=regular">
+                                                        <fontDescription key="fontDescription" type="system" pointSize="23"/>
+                                                    </variation>
                                                 </label>
                                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="430 Duval Street" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="06E-qA-SsA">
-                                                    <rect key="frame" x="56" y="26.5" width="304" height="18"/>
+                                                    <rect key="frame" x="56" y="25" width="304" height="18"/>
                                                     <fontDescription key="fontDescription" type="system" pointSize="15"/>
                                                     <nil key="textColor"/>
                                                     <nil key="highlightedColor"/>
@@ -2650,13 +2653,16 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                                                     </constraints>
                                                 </imageView>
                                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="2. Key West Cemetery" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="DY9-nw-T9y">
-                                                    <rect key="frame" x="56" y="2.5" width="304" height="23"/>
-                                                    <fontDescription key="fontDescription" type="system" pointSize="19"/>
+                                                    <rect key="frame" x="56" y="2.5" width="304" height="21.5"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="18"/>
                                                     <nil key="textColor"/>
                                                     <nil key="highlightedColor"/>
+                                                    <variation key="heightClass=regular-widthClass=regular">
+                                                        <fontDescription key="fontDescription" type="system" pointSize="23"/>
+                                                    </variation>
                                                 </label>
                                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="701 Passover Lane" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="tt0-Nk-ZpR">
-                                                    <rect key="frame" x="56" y="26.5" width="304" height="18"/>
+                                                    <rect key="frame" x="56" y="25" width="304" height="18"/>
                                                     <fontDescription key="fontDescription" type="system" pointSize="15"/>
                                                     <nil key="textColor"/>
                                                     <nil key="highlightedColor"/>
@@ -2705,13 +2711,16 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                                                     </constraints>
                                                 </imageView>
                                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="3. Dean-Lopez Funeral Home" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="VQE-6k-mFO">
-                                                    <rect key="frame" x="56" y="2.5" width="304" height="23"/>
-                                                    <fontDescription key="fontDescription" type="system" pointSize="19"/>
+                                                    <rect key="frame" x="56" y="2.5" width="304" height="21.5"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="18"/>
                                                     <nil key="textColor"/>
                                                     <nil key="highlightedColor"/>
+                                                    <variation key="heightClass=regular-widthClass=regular">
+                                                        <fontDescription key="fontDescription" type="system" pointSize="23"/>
+                                                    </variation>
                                                 </label>
                                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="418 Simonton Street" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="gqG-aF-H5l">
-                                                    <rect key="frame" x="56" y="26.5" width="304" height="18"/>
+                                                    <rect key="frame" x="56" y="25" width="304" height="18"/>
                                                     <fontDescription key="fontDescription" type="system" pointSize="15"/>
                                                     <nil key="textColor"/>
                                                     <nil key="highlightedColor"/>
@@ -2760,13 +2769,16 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                                                     </constraints>
                                                 </imageView>
                                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="4. The Artist House" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Un6-3H-Ims">
-                                                    <rect key="frame" x="56" y="2.5" width="304" height="23"/>
-                                                    <fontDescription key="fontDescription" type="system" pointSize="19"/>
+                                                    <rect key="frame" x="56" y="2.5" width="304" height="21.5"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="18"/>
                                                     <nil key="textColor"/>
                                                     <nil key="highlightedColor"/>
+                                                    <variation key="heightClass=regular-widthClass=regular">
+                                                        <fontDescription key="fontDescription" type="system" pointSize="23"/>
+                                                    </variation>
                                                 </label>
                                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="534 Eaton Street" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="nHZ-1k-h1f">
-                                                    <rect key="frame" x="56" y="26.5" width="304" height="18"/>
+                                                    <rect key="frame" x="56" y="25" width="304" height="18"/>
                                                     <fontDescription key="fontDescription" type="system" pointSize="15"/>
                                                     <nil key="textColor"/>
                                                     <nil key="highlightedColor"/>
@@ -2815,13 +2827,16 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                                                     </constraints>
                                                 </imageView>
                                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="5. Key West Theater" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="xXF-WB-JUR">
-                                                    <rect key="frame" x="56" y="2.5" width="304" height="23"/>
-                                                    <fontDescription key="fontDescription" type="system" pointSize="19"/>
+                                                    <rect key="frame" x="56" y="2.5" width="304" height="21.5"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="18"/>
                                                     <nil key="textColor"/>
                                                     <nil key="highlightedColor"/>
+                                                    <variation key="heightClass=regular-widthClass=regular">
+                                                        <fontDescription key="fontDescription" type="system" pointSize="23"/>
+                                                    </variation>
                                                 </label>
                                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="524 Eaton Street" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Aha-XJ-VKn">
-                                                    <rect key="frame" x="56" y="26.5" width="304" height="18"/>
+                                                    <rect key="frame" x="56" y="25" width="304" height="18"/>
                                                     <fontDescription key="fontDescription" type="system" pointSize="15"/>
                                                     <nil key="textColor"/>
                                                     <nil key="highlightedColor"/>
@@ -2870,13 +2885,16 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                                                     </constraints>
                                                 </imageView>
                                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="6. St Paul's Church" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="XUG-26-JWV">
-                                                    <rect key="frame" x="56" y="2.5" width="304" height="23"/>
-                                                    <fontDescription key="fontDescription" type="system" pointSize="19"/>
+                                                    <rect key="frame" x="56" y="2.5" width="304" height="21.5"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="18"/>
                                                     <nil key="textColor"/>
                                                     <nil key="highlightedColor"/>
+                                                    <variation key="heightClass=regular-widthClass=regular">
+                                                        <fontDescription key="fontDescription" type="system" pointSize="23"/>
+                                                    </variation>
                                                 </label>
                                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="401 Duval Street" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="sKk-2e-ilt">
-                                                    <rect key="frame" x="56" y="26.5" width="304" height="18"/>
+                                                    <rect key="frame" x="56" y="25" width="304" height="18"/>
                                                     <fontDescription key="fontDescription" type="system" pointSize="15"/>
                                                     <nil key="textColor"/>
                                                     <nil key="highlightedColor"/>
@@ -2925,13 +2943,16 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                                                     </constraints>
                                                 </imageView>
                                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="7. Hard Rock Cafe" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="XHw-0b-qNs">
-                                                    <rect key="frame" x="56" y="2.5" width="304" height="23"/>
-                                                    <fontDescription key="fontDescription" type="system" pointSize="19"/>
+                                                    <rect key="frame" x="56" y="2.5" width="304" height="21.5"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="18"/>
                                                     <nil key="textColor"/>
                                                     <nil key="highlightedColor"/>
+                                                    <variation key="heightClass=regular-widthClass=regular">
+                                                        <fontDescription key="fontDescription" type="system" pointSize="23"/>
+                                                    </variation>
                                                 </label>
                                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="313 Duval Street" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="IhK-rl-mF7">
-                                                    <rect key="frame" x="56" y="26.5" width="304" height="18"/>
+                                                    <rect key="frame" x="56" y="25" width="304" height="18"/>
                                                     <fontDescription key="fontDescription" type="system" pointSize="15"/>
                                                     <nil key="textColor"/>
                                                     <nil key="highlightedColor"/>
@@ -2980,13 +3001,16 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                                                     </constraints>
                                                 </imageView>
                                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="8. Sloppy Joe's" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="INH-SE-91l">
-                                                    <rect key="frame" x="56" y="2.5" width="304" height="23"/>
-                                                    <fontDescription key="fontDescription" type="system" pointSize="19"/>
+                                                    <rect key="frame" x="56" y="2.5" width="304" height="21.5"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="18"/>
                                                     <nil key="textColor"/>
                                                     <nil key="highlightedColor"/>
+                                                    <variation key="heightClass=regular-widthClass=regular">
+                                                        <fontDescription key="fontDescription" type="system" pointSize="23"/>
+                                                    </variation>
                                                 </label>
                                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="201 Duval Street" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="MSn-Ob-gsc">
-                                                    <rect key="frame" x="56" y="26.5" width="304" height="18"/>
+                                                    <rect key="frame" x="56" y="25" width="304" height="18"/>
                                                     <fontDescription key="fontDescription" type="system" pointSize="15"/>
                                                     <nil key="textColor"/>
                                                     <nil key="highlightedColor"/>
@@ -3035,13 +3059,16 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                                                     </constraints>
                                                 </imageView>
                                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="9. Captain Tony's Saloon" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="tcl-Sp-QlQ">
-                                                    <rect key="frame" x="56" y="2.5" width="304" height="23"/>
-                                                    <fontDescription key="fontDescription" type="system" pointSize="19"/>
+                                                    <rect key="frame" x="56" y="2.5" width="304" height="21.5"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="18"/>
                                                     <nil key="textColor"/>
                                                     <nil key="highlightedColor"/>
+                                                    <variation key="heightClass=regular-widthClass=regular">
+                                                        <fontDescription key="fontDescription" type="system" pointSize="23"/>
+                                                    </variation>
                                                 </label>
                                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="428 Greene Street" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="zbG-ki-r15">
-                                                    <rect key="frame" x="56" y="26.5" width="304" height="18"/>
+                                                    <rect key="frame" x="56" y="25" width="304" height="18"/>
                                                     <fontDescription key="fontDescription" type="system" pointSize="15"/>
                                                     <nil key="textColor"/>
                                                     <nil key="highlightedColor"/>
@@ -3103,14 +3130,14 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
             <objects>
                 <viewController title="About" id="dLZ-Eh-UPM" customClass="AboutViewController" customModule="Ghosts_of_Key_West" customModuleProvider="target" sceneMemberID="viewController">
                     <view key="view" contentMode="scaleToFill" id="02X-o7-hbe">
-                        <rect key="frame" x="0.0" y="0.0" width="375" height="1200"/>
+                        <rect key="frame" x="0.0" y="0.0" width="375" height="1300"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
                             <scrollView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="8an-VZ-pXh">
-                                <rect key="frame" x="0.0" y="64" width="375" height="1087"/>
+                                <rect key="frame" x="0.0" y="64" width="375" height="1187"/>
                                 <subviews>
                                     <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="qck-yL-6DU">
-                                        <rect key="frame" x="0.0" y="0.0" width="375" height="1200"/>
+                                        <rect key="frame" x="0.0" y="0.0" width="375" height="1300"/>
                                         <subviews>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Two Buck Tours give you the ultimate walking tour experiences in locations across the U.S. Look for these tours available now -" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="CIS-xC-Et9">
                                                 <rect key="frame" x="8" y="20" width="359" height="61"/>
@@ -3124,7 +3151,7 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="kyH-Bc-R46">
                                                 <rect key="frame" x="8" y="101" width="359" height="223.5"/>
                                                 <string key="text">City Tours:
-NYC History, Historic Boston, DC Monuments, Atlanta's Oakland Cemetery, Los Angeles Shot on Location, Historic Nashville
+NYC Sights, Historic Boston, DC Monuments, Atlanta's Oakland Cemetery, Los Angeles Shot on Location, Historic Nashville
 
 Ghost Tours:
 Savannah, New York, New Orleans, Charleston, St Augustine
@@ -3194,7 +3221,7 @@ Copyright 2019</string>
                                             </constraint>
                                             <constraint firstItem="CIS-xC-Et9" firstAttribute="leading" secondItem="qck-yL-6DU" secondAttribute="leading" constant="8" id="Cxb-DZ-X6x"/>
                                             <constraint firstAttribute="trailing" secondItem="ZGx-fg-cIb" secondAttribute="trailing" constant="8" id="F9i-KK-UaG"/>
-                                            <constraint firstAttribute="height" constant="1200" id="Fn8-9e-uNx"/>
+                                            <constraint firstAttribute="height" constant="1300" id="Fn8-9e-uNx"/>
                                             <constraint firstItem="kyH-Bc-R46" firstAttribute="top" secondItem="CIS-xC-Et9" secondAttribute="bottom" constant="20" id="GIw-2K-bmB"/>
                                             <constraint firstItem="olY-kP-HNQ" firstAttribute="top" secondItem="mSX-6n-2Io" secondAttribute="bottom" constant="10" id="Hxo-Yp-9kV"/>
                                             <constraint firstAttribute="trailing" secondItem="mSX-6n-2Io" secondAttribute="trailing" constant="80" id="KT8-DM-Rxe">
@@ -3236,7 +3263,7 @@ Copyright 2019</string>
                         </constraints>
                         <viewLayoutGuide key="safeArea" id="r9E-oh-nO8"/>
                     </view>
-                    <size key="freeformSize" width="375" height="1200"/>
+                    <size key="freeformSize" width="375" height="1300"/>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="lrj-be-z8T" userLabel="First Responder" sceneMemberID="firstResponder"/>
             </objects>
@@ -3268,7 +3295,7 @@ Copyright 2019</string>
                                             </label>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="iCX-I8-TPb">
                                                 <rect key="frame" x="8" y="182.5" width="359" height="406"/>
-                                                <mutableString key="text">Tips:
+                                                <string key="text">Tips:
 
 Key West Cemetery offers tours twice a week. They also have free maps available in their office at Passover Lane and Angela Street. Free admission.
 
@@ -3278,7 +3305,7 @@ Open containers are allowed in Key West. Ask the bartender for a to-go cup; some
 
 The Fort East Martello Museum, where Robert the Doll now resides, is near the airport. Open 9-5 daily. Paid admission.
 
-Ernest Hemingway's house at 907 Whitehead is a museum. Open 9-5 daily. Paid admission.</mutableString>
+Ernest Hemingway's house at 907 Whitehead is a museum. Open 9-5 daily. Paid admission.</string>
                                                 <fontDescription key="fontDescription" type="italicSystem" pointSize="17"/>
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
