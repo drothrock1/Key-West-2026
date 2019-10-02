@@ -14,7 +14,7 @@ class PageSixViewController: UIViewController {
     @IBOutlet weak var pause: UIButton!
     @IBOutlet weak var slider: UISlider!
     
-    var audioPlayer = AVAudioPlayer ()
+    var audioPlayer: AVAudioPlayer!
     var timer = Timer ()
     
     override func viewDidLoad() {
