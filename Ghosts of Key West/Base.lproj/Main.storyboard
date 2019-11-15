@@ -3149,14 +3149,12 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                                                 </variation>
                                             </label>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="kyH-Bc-R46">
-                                                <rect key="frame" x="8" y="101" width="359" height="223.5"/>
+                                                <rect key="frame" x="8" y="101" width="359" height="162.5"/>
                                                 <string key="text">City Tours:
-NYC Sights, Historic Boston, DC Monuments, Atlanta's Oakland Cemetery, Los Angeles Shot on Location, Historic Nashville
+Historic Boston, DC Monuments, Atlanta's Oakland Cemetery, NYC Sights, Los Angeles Shot on Location, Historic Nashville
 
 Ghost Tours:
-Savannah, New York, New Orleans, Charleston, St Augustine
-
-Cocktail Zen: New Orleans</string>
+Savannah, New Orleans, Charleston, St Augustine</string>
                                                 <fontDescription key="fontDescription" type="system" pointSize="17"/>
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
@@ -3165,7 +3163,7 @@ Cocktail Zen: New Orleans</string>
                                                 </variation>
                                             </label>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Meet your guide!" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="O2a-1h-KST">
-                                                <rect key="frame" x="122.5" y="334.5" width="130" height="21"/>
+                                                <rect key="frame" x="122.5" y="283.5" width="130" height="21"/>
                                                 <fontDescription key="fontDescription" type="system" pointSize="17"/>
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
@@ -3174,14 +3172,14 @@ Cocktail Zen: New Orleans</string>
                                                 </variation>
                                             </label>
                                             <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Diane" translatesAutoresizingMaskIntoConstraints="NO" id="mSX-6n-2Io">
-                                                <rect key="frame" x="80" y="365.5" width="215" height="215"/>
+                                                <rect key="frame" x="80" y="314.5" width="215" height="215"/>
                                                 <constraints>
                                                     <constraint firstAttribute="width" secondItem="mSX-6n-2Io" secondAttribute="height" multiplier="1:1" id="KRj-pE-csf"/>
                                                 </constraints>
                                             </imageView>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="olY-kP-HNQ">
-                                                <rect key="frame" x="8" y="590.5" width="359" height="122"/>
-                                                <string key="text">Tour guide Diane Rothrock is responsible for the research, photographs, writing, narration and coding of Two Buck Tours. If you have any suggestions, questions or comments, please visit our website at www.twobucktours.com, or email us at info@twobucktours.com</string>
+                                                <rect key="frame" x="8" y="549.5" width="359" height="122"/>
+                                                <string key="text">Tour guide Diane Rothrock is responsible for the research, photographs, writing, narration and coding of Two Buck Tours. If you have any questions or comments, please visit our website at www.twobucktours.com, or email us at info@twobucktours.com.</string>
                                                 <fontDescription key="fontDescription" type="system" pointSize="17"/>
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
@@ -3190,7 +3188,7 @@ Cocktail Zen: New Orleans</string>
                                                 </variation>
                                             </label>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ZGx-fg-cIb">
-                                                <rect key="frame" x="8" y="722.5" width="359" height="61"/>
+                                                <rect key="frame" x="8" y="691.5" width="359" height="61"/>
                                                 <string key="text">Ghosts of Key West
 Developed by Rothrock Group, LLC 
 Copyright 2019</string>
@@ -3202,10 +3200,10 @@ Copyright 2019</string>
                                                 </variation>
                                             </label>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="hef-bP-n5m">
-                                                <rect key="frame" x="8" y="793.5" width="359" height="267.5"/>
-                                                <string key="text">Disclaimer: The voluntary participation by the participant and/or minor children under their care in any tour offered by our company agree to hold harmless and release Rothrock Group, LLC and its agents from any and all liability. The participants understand that this is a walking tour which can be strenuous, and agree that they are in adequate physical and mental condition to participate. Additionally, Rothrock Group, LLC, cannot be held responsible for the safety of the locations presented in the tour.
+                                                <rect key="frame" x="8" y="762.5" width="359" height="234"/>
+                                                <mutableString key="text">Disclaimer: The voluntary participation by the participant and/or minor children under their care in any tour offered by our company agree to hold harmless and release Rothrock Group, LLC and its agents from any and all liability. The participants understand that this is a walking tour which can be strenuous, and agree that they are in adequate physical and mental condition to participate. Additionally, Rothrock Group, LLC, cannot be held responsible for the safety of the locations presented in the tour.
 
-(c) Rothrock Group, LLC. Two Buck Tours, Shot on Location, and Cocktail Zen are servicemarks of Rothrock Group, LLC. All rights reserved. No part of this tour may be reproduced or transmitted in any form without express permission from Rothrock Group, LLC.</string>
+(c) Rothrock Group, LLC. All rights reserved. No part of this tour may be reproduced or transmitted in any form without express permission from Rothrock Group, LLC.</mutableString>
                                                 <fontDescription key="fontDescription" type="italicSystem" pointSize="14"/>
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
@@ -3223,7 +3221,7 @@ Copyright 2019</string>
                                             <constraint firstAttribute="trailing" secondItem="ZGx-fg-cIb" secondAttribute="trailing" constant="8" id="F9i-KK-UaG"/>
                                             <constraint firstAttribute="height" constant="1300" id="Fn8-9e-uNx"/>
                                             <constraint firstItem="kyH-Bc-R46" firstAttribute="top" secondItem="CIS-xC-Et9" secondAttribute="bottom" constant="20" id="GIw-2K-bmB"/>
-                                            <constraint firstItem="olY-kP-HNQ" firstAttribute="top" secondItem="mSX-6n-2Io" secondAttribute="bottom" constant="10" id="Hxo-Yp-9kV"/>
+                                            <constraint firstItem="olY-kP-HNQ" firstAttribute="top" secondItem="mSX-6n-2Io" secondAttribute="bottom" constant="20" id="Hxo-Yp-9kV"/>
                                             <constraint firstAttribute="trailing" secondItem="mSX-6n-2Io" secondAttribute="trailing" constant="80" id="KT8-DM-Rxe">
                                                 <variation key="heightClass=regular-widthClass=regular" constant="300"/>
                                             </constraint>
@@ -3231,8 +3229,8 @@ Copyright 2019</string>
                                             <constraint firstAttribute="trailing" secondItem="kyH-Bc-R46" secondAttribute="trailing" constant="8" id="Q1i-6f-yHz"/>
                                             <constraint firstAttribute="trailing" secondItem="CIS-xC-Et9" secondAttribute="trailing" constant="8" id="SP5-f0-AsJ"/>
                                             <constraint firstItem="hef-bP-n5m" firstAttribute="top" secondItem="ZGx-fg-cIb" secondAttribute="bottom" constant="10" id="WM4-rh-N7B"/>
-                                            <constraint firstItem="O2a-1h-KST" firstAttribute="top" secondItem="kyH-Bc-R46" secondAttribute="bottom" constant="10" id="XCV-60-MIs"/>
-                                            <constraint firstItem="ZGx-fg-cIb" firstAttribute="top" secondItem="olY-kP-HNQ" secondAttribute="bottom" constant="10" id="ZMn-8W-yFH"/>
+                                            <constraint firstItem="O2a-1h-KST" firstAttribute="top" secondItem="kyH-Bc-R46" secondAttribute="bottom" constant="20" id="XCV-60-MIs"/>
+                                            <constraint firstItem="ZGx-fg-cIb" firstAttribute="top" secondItem="olY-kP-HNQ" secondAttribute="bottom" constant="20" id="ZMn-8W-yFH"/>
                                             <constraint firstItem="mSX-6n-2Io" firstAttribute="top" secondItem="O2a-1h-KST" secondAttribute="bottom" constant="10" id="aV3-1Y-5KT"/>
                                             <constraint firstItem="olY-kP-HNQ" firstAttribute="leading" secondItem="qck-yL-6DU" secondAttribute="leading" constant="8" id="eKy-Fl-Wc7"/>
                                             <constraint firstItem="CIS-xC-Et9" firstAttribute="top" secondItem="qck-yL-6DU" secondAttribute="top" constant="20" id="mQw-hi-a3y"/>
@@ -3267,7 +3265,7 @@ Copyright 2019</string>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="lrj-be-z8T" userLabel="First Responder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="750" y="1961"/>
+            <point key="canvasLocation" x="750" y="2045"/>
         </scene>
         <!--Tip & General Info-->
         <scene sceneID="DQt-Ln-Vj3">
