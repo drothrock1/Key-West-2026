@@ -1,11 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="14460.31" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="49e-Tb-3d3">
-    <device id="retina4_7" orientation="portrait">
-        <adaptation id="fullscreen"/>
-    </device>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="15400" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="49e-Tb-3d3">
+    <device id="retina4_7" orientation="portrait" appearance="light"/>
     <dependencies>
         <deployment identifier="iOS"/>
-        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="14460.20"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="15404"/>
         <capability name="Safe area layout guides" minToolsVersion="9.0"/>
         <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
     </dependencies>
@@ -19,13 +17,13 @@
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
                             <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="launch" translatesAutoresizingMaskIntoConstraints="NO" id="SnA-K0-OUC">
-                                <rect key="frame" x="0.0" y="64" width="375" height="554"/>
+                                <rect key="frame" x="0.0" y="44" width="375" height="574"/>
                             </imageView>
                             <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="top" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="9jb-LY-nN1">
-                                <rect key="frame" x="10" y="104" width="225" height="227"/>
+                                <rect key="frame" x="10" y="84" width="226" height="227"/>
                                 <subviews>
                                     <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="8za-se-JEE">
-                                        <rect key="frame" x="0.0" y="0.0" width="225" height="39"/>
+                                        <rect key="frame" x="0.0" y="0.0" width="226" height="39"/>
                                         <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="22"/>
                                         <state key="normal" title="Start Tour - Map View  ">
                                             <color key="titleColor" cocoaTouchSystemColor="darkTextColor"/>
@@ -51,7 +49,7 @@
                                         </connections>
                                     </button>
                                     <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="XP5-j9-l2r">
-                                        <rect key="frame" x="0.0" y="94" width="213" height="39"/>
+                                        <rect key="frame" x="0.0" y="94" width="214" height="39"/>
                                         <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="22"/>
                                         <state key="normal" title="Tips &amp; General Info     ">
                                             <color key="titleColor" cocoaTouchSystemColor="darkTextColor"/>
@@ -118,7 +116,7 @@
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
                             <scrollView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="DZH-R1-Tcp">
-                                <rect key="frame" x="0.0" y="64" width="375" height="3087"/>
+                                <rect key="frame" x="0.0" y="44" width="375" height="3107"/>
                                 <subviews>
                                     <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="s6w-O8-r2R">
                                         <rect key="frame" x="0.0" y="0.0" width="375" height="3100"/>
@@ -361,7 +359,7 @@ Authorities are quick to respond, even though they know it may just be a ghost. 
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
                             <scrollView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Fga-E4-kWc">
-                                <rect key="frame" x="0.0" y="64" width="375" height="3687"/>
+                                <rect key="frame" x="0.0" y="44" width="375" height="3707"/>
                                 <subviews>
                                     <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="NZC-na-P1c">
                                         <rect key="frame" x="0.0" y="0.0" width="375" height="3800"/>
@@ -646,7 +644,7 @@ The most often sighted apparition in this cemetery, though, is that of an elderl
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
                             <scrollView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="efN-dO-ttk">
-                                <rect key="frame" x="0.0" y="64" width="375" height="3587"/>
+                                <rect key="frame" x="0.0" y="44" width="375" height="3607"/>
                                 <subviews>
                                     <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="aOV-WO-dBB">
                                         <rect key="frame" x="0.0" y="0.0" width="375" height="3700"/>
@@ -933,7 +931,7 @@ Ann Otto is supposed to haunt the Artist House. She was never happy with Robert 
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
                             <scrollView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="pwd-Xx-rA2">
-                                <rect key="frame" x="0.0" y="64" width="375" height="2187"/>
+                                <rect key="frame" x="0.0" y="44" width="375" height="2207"/>
                                 <subviews>
                                     <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="oyj-bm-IXZ">
                                         <rect key="frame" x="0.0" y="0.0" width="375" height="2300"/>
@@ -1138,7 +1136,7 @@ During remodelling in 1982, a construction crew heard children laughing, then sc
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
                             <scrollView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="mvr-JL-8QS">
-                                <rect key="frame" x="0.0" y="64" width="375" height="2287"/>
+                                <rect key="frame" x="0.0" y="44" width="375" height="2307"/>
                                 <subviews>
                                     <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="EPA-Na-sFt">
                                         <rect key="frame" x="0.0" y="0.0" width="375" height="2400"/>
@@ -1177,7 +1175,7 @@ During remodelling in 1982, a construction crew heard children laughing, then sc
                                                 </connections>
                                             </slider>
                                             <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="St Pauls" translatesAutoresizingMaskIntoConstraints="NO" id="dPV-w6-B7D">
-                                                <rect key="frame" x="0.0" y="56" width="375" height="250"/>
+                                                <rect key="frame" x="0.0" y="56" width="375" height="250.00000000000006"/>
                                                 <constraints>
                                                     <constraint firstAttribute="width" secondItem="dPV-w6-B7D" secondAttribute="height" multiplier="3:2" id="zXa-xJ-gHH"/>
                                                 </constraints>
@@ -1368,7 +1366,7 @@ Even in death, Randolph is protective of his daughter. Now that she’s gone, he
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
                             <scrollView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="afC-Du-UwK">
-                                <rect key="frame" x="0.0" y="64" width="375" height="2037"/>
+                                <rect key="frame" x="0.0" y="44" width="375" height="2057"/>
                                 <subviews>
                                     <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Q2L-2d-VnJ">
                                         <rect key="frame" x="0.0" y="0.0" width="375" height="2150"/>
@@ -1580,7 +1578,7 @@ Upstairs, footsteps can be heard when no one is there…. furniture is moved aro
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
                             <scrollView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="lcn-XK-vAq">
-                                <rect key="frame" x="0.0" y="64" width="375" height="2287"/>
+                                <rect key="frame" x="0.0" y="44" width="375" height="2307"/>
                                 <subviews>
                                     <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Il0-EH-te4">
                                         <rect key="frame" x="0.0" y="0.0" width="375" height="2400"/>
@@ -1814,7 +1812,7 @@ According to witnesses, the ghost of Hemingway is dressed in Bermudas, loafers, 
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
                             <scrollView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="T2l-Gd-0hQ">
-                                <rect key="frame" x="0.0" y="64" width="375" height="2987"/>
+                                <rect key="frame" x="0.0" y="44" width="375" height="3007"/>
                                 <subviews>
                                     <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="BKy-hr-WWY">
                                         <rect key="frame" x="0.0" y="0.0" width="375" height="3100"/>
@@ -2066,7 +2064,7 @@ This woman’s tormented spirit still haunts Captain Tony’s. She roams the poo
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
                             <scrollView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="1Yh-NE-xb4">
-                                <rect key="frame" x="0.0" y="64" width="375" height="3587"/>
+                                <rect key="frame" x="0.0" y="44" width="375" height="3607"/>
                                 <subviews>
                                     <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MvK-cn-uZt">
                                         <rect key="frame" x="0.0" y="0.0" width="375" height="3700"/>
@@ -2105,7 +2103,7 @@ This woman’s tormented spirit still haunts Captain Tony’s. She roams the poo
                                                 </connections>
                                             </slider>
                                             <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Dean Lopez" translatesAutoresizingMaskIntoConstraints="NO" id="EX6-EG-iXl">
-                                                <rect key="frame" x="0.0" y="56" width="375" height="250"/>
+                                                <rect key="frame" x="0.0" y="56" width="375" height="250.00000000000006"/>
                                                 <constraints>
                                                     <constraint firstAttribute="width" secondItem="EX6-EG-iXl" secondAttribute="height" multiplier="3:2" id="PBd-yT-pzp"/>
                                                 </constraints>
@@ -2352,7 +2350,7 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
                             <mapView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" mapType="standard" showsUserLocation="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Xmc-tx-ueY">
-                                <rect key="frame" x="0.0" y="64" width="375" height="554"/>
+                                <rect key="frame" x="0.0" y="44" width="375" height="574"/>
                             </mapView>
                         </subviews>
                         <color key="backgroundColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
@@ -2408,7 +2406,7 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                     <tabBarItem key="tabBarItem" title="Info" image="info" id="acW-dT-cKf"/>
                     <toolbarItems/>
                     <navigationBar key="navigationBar" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" id="oPg-72-eMM">
-                        <rect key="frame" x="0.0" y="20" width="375" height="44"/>
+                        <rect key="frame" x="0.0" y="0.0" width="375" height="44"/>
                         <autoresizingMask key="autoresizingMask"/>
                     </navigationBar>
                     <nil name="viewControllers"/>
@@ -2427,7 +2425,7 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                     <tabBarItem key="tabBarItem" title="Map" image="map" id="cPa-gy-q4n"/>
                     <toolbarItems/>
                     <navigationBar key="navigationBar" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" id="DgU-5a-aaZ">
-                        <rect key="frame" x="0.0" y="20" width="375" height="44"/>
+                        <rect key="frame" x="0.0" y="0.0" width="375" height="44"/>
                         <autoresizingMask key="autoresizingMask"/>
                     </navigationBar>
                     <nil name="viewControllers"/>
@@ -2448,7 +2446,7 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
                             <scrollView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="y2K-Zz-un1">
-                                <rect key="frame" x="0.0" y="64" width="375" height="787"/>
+                                <rect key="frame" x="0.0" y="44" width="375" height="807"/>
                                 <subviews>
                                     <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="f7A-aI-ibh">
                                         <rect key="frame" x="0.0" y="0.0" width="375" height="900"/>
@@ -2571,14 +2569,14 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                             <tableViewSection id="9mJ-Rg-Ora">
                                 <cells>
                                     <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" preservesSuperviewLayoutMargins="YES" selectionStyle="default" indentationWidth="10" rowHeight="50" id="hBa-8s-ypZ">
-                                        <rect key="frame" x="0.0" y="0.0" width="375" height="50"/>
+                                        <rect key="frame" x="0.0" y="28" width="375" height="50"/>
                                         <autoresizingMask key="autoresizingMask"/>
                                         <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" preservesSuperviewLayoutMargins="YES" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="hBa-8s-ypZ" id="4cx-yf-xTG">
-                                            <rect key="frame" x="0.0" y="0.0" width="375" height="49.5"/>
+                                            <rect key="frame" x="0.0" y="0.0" width="375" height="50"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <subviews>
                                                 <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="la1-7R-4fc">
-                                                    <rect key="frame" x="0.0" y="0.0" width="375" height="50.5"/>
+                                                    <rect key="frame" x="0.0" y="0.0" width="375" height="50"/>
                                                     <constraints>
                                                         <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="375" id="FLX-KQ-oiV"/>
                                                         <constraint firstAttribute="height" constant="50" id="Sf0-pv-WKe"/>
@@ -2588,14 +2586,14 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                                                     </connections>
                                                 </button>
                                                 <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="list1" translatesAutoresizingMaskIntoConstraints="NO" id="SON-IW-LJg">
-                                                    <rect key="frame" x="2" y="2.5" width="46" height="46"/>
+                                                    <rect key="frame" x="2" y="2" width="46" height="46"/>
                                                     <constraints>
                                                         <constraint firstAttribute="height" constant="46" id="9bl-XU-viy"/>
                                                         <constraint firstAttribute="width" constant="46" id="nwZ-Oc-zGh"/>
                                                     </constraints>
                                                 </imageView>
                                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="1. La Concha Hotel" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="XwH-6c-hMe">
-                                                    <rect key="frame" x="56" y="2.5" width="304" height="21.5"/>
+                                                    <rect key="frame" x="56" y="2" width="304" height="21.5"/>
                                                     <fontDescription key="fontDescription" type="system" pointSize="18"/>
                                                     <nil key="textColor"/>
                                                     <nil key="highlightedColor"/>
@@ -2604,7 +2602,7 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                                                     </variation>
                                                 </label>
                                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="430 Duval Street" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="06E-qA-SsA">
-                                                    <rect key="frame" x="56" y="25" width="304" height="18"/>
+                                                    <rect key="frame" x="56" y="24.5" width="304" height="18"/>
                                                     <fontDescription key="fontDescription" type="system" pointSize="15"/>
                                                     <nil key="textColor"/>
                                                     <nil key="highlightedColor"/>
@@ -2629,14 +2627,14 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                                         </tableViewCellContentView>
                                     </tableViewCell>
                                     <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" preservesSuperviewLayoutMargins="YES" selectionStyle="default" indentationWidth="10" rowHeight="50" id="8kE-R0-Tc1">
-                                        <rect key="frame" x="0.0" y="50" width="375" height="50"/>
+                                        <rect key="frame" x="0.0" y="78" width="375" height="50"/>
                                         <autoresizingMask key="autoresizingMask"/>
                                         <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" preservesSuperviewLayoutMargins="YES" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="8kE-R0-Tc1" id="gTJ-nR-7rS">
-                                            <rect key="frame" x="0.0" y="0.0" width="375" height="49.5"/>
+                                            <rect key="frame" x="0.0" y="0.0" width="375" height="50"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <subviews>
                                                 <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="5vg-jc-dk2">
-                                                    <rect key="frame" x="0.0" y="0.0" width="375" height="50.5"/>
+                                                    <rect key="frame" x="0.0" y="0.0" width="375" height="50"/>
                                                     <constraints>
                                                         <constraint firstAttribute="height" constant="50" id="P6I-aP-GJB"/>
                                                         <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="375" id="wGU-UU-5bO"/>
@@ -2646,14 +2644,14 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                                                     </connections>
                                                 </button>
                                                 <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="list2" translatesAutoresizingMaskIntoConstraints="NO" id="hiU-iU-y2O">
-                                                    <rect key="frame" x="2" y="2.5" width="46" height="46"/>
+                                                    <rect key="frame" x="2" y="2" width="46" height="46"/>
                                                     <constraints>
                                                         <constraint firstAttribute="width" constant="46" id="eVF-bT-l6b"/>
                                                         <constraint firstAttribute="height" constant="46" id="qVy-fz-8wZ"/>
                                                     </constraints>
                                                 </imageView>
                                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="2. Key West Cemetery" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="DY9-nw-T9y">
-                                                    <rect key="frame" x="56" y="2.5" width="304" height="21.5"/>
+                                                    <rect key="frame" x="56" y="2" width="304" height="21.5"/>
                                                     <fontDescription key="fontDescription" type="system" pointSize="18"/>
                                                     <nil key="textColor"/>
                                                     <nil key="highlightedColor"/>
@@ -2662,7 +2660,7 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                                                     </variation>
                                                 </label>
                                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="701 Passover Lane" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="tt0-Nk-ZpR">
-                                                    <rect key="frame" x="56" y="25" width="304" height="18"/>
+                                                    <rect key="frame" x="56" y="24.5" width="304" height="18"/>
                                                     <fontDescription key="fontDescription" type="system" pointSize="15"/>
                                                     <nil key="textColor"/>
                                                     <nil key="highlightedColor"/>
@@ -2687,14 +2685,14 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                                         </tableViewCellContentView>
                                     </tableViewCell>
                                     <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" preservesSuperviewLayoutMargins="YES" selectionStyle="default" indentationWidth="10" rowHeight="50" id="fRC-Qo-75j">
-                                        <rect key="frame" x="0.0" y="100" width="375" height="50"/>
+                                        <rect key="frame" x="0.0" y="128" width="375" height="50"/>
                                         <autoresizingMask key="autoresizingMask"/>
                                         <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" preservesSuperviewLayoutMargins="YES" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="fRC-Qo-75j" id="dtC-iC-WjH">
-                                            <rect key="frame" x="0.0" y="0.0" width="375" height="49.5"/>
+                                            <rect key="frame" x="0.0" y="0.0" width="375" height="50"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <subviews>
                                                 <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="5m2-nI-rag">
-                                                    <rect key="frame" x="0.0" y="0.0" width="375" height="50.5"/>
+                                                    <rect key="frame" x="0.0" y="0.0" width="375" height="50"/>
                                                     <constraints>
                                                         <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="375" id="RZ5-eL-VIM"/>
                                                         <constraint firstAttribute="height" constant="50" id="nSd-Bs-eYX"/>
@@ -2704,14 +2702,14 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                                                     </connections>
                                                 </button>
                                                 <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="list3" translatesAutoresizingMaskIntoConstraints="NO" id="FlD-t5-7cs">
-                                                    <rect key="frame" x="2" y="2.5" width="46" height="46"/>
+                                                    <rect key="frame" x="2" y="2" width="46" height="46"/>
                                                     <constraints>
                                                         <constraint firstAttribute="width" constant="46" id="0HI-Rp-JkP"/>
                                                         <constraint firstAttribute="height" constant="46" id="hbr-VP-VE1"/>
                                                     </constraints>
                                                 </imageView>
                                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="3. Dean-Lopez Funeral Home" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="VQE-6k-mFO">
-                                                    <rect key="frame" x="56" y="2.5" width="304" height="21.5"/>
+                                                    <rect key="frame" x="56" y="2" width="304" height="21.5"/>
                                                     <fontDescription key="fontDescription" type="system" pointSize="18"/>
                                                     <nil key="textColor"/>
                                                     <nil key="highlightedColor"/>
@@ -2720,7 +2718,7 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                                                     </variation>
                                                 </label>
                                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="418 Simonton Street" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="gqG-aF-H5l">
-                                                    <rect key="frame" x="56" y="25" width="304" height="18"/>
+                                                    <rect key="frame" x="56" y="24.5" width="304" height="18"/>
                                                     <fontDescription key="fontDescription" type="system" pointSize="15"/>
                                                     <nil key="textColor"/>
                                                     <nil key="highlightedColor"/>
@@ -2745,14 +2743,14 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                                         </tableViewCellContentView>
                                     </tableViewCell>
                                     <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" preservesSuperviewLayoutMargins="YES" selectionStyle="default" indentationWidth="10" rowHeight="50" id="1SX-OC-w8D">
-                                        <rect key="frame" x="0.0" y="150" width="375" height="50"/>
+                                        <rect key="frame" x="0.0" y="178" width="375" height="50"/>
                                         <autoresizingMask key="autoresizingMask"/>
                                         <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" preservesSuperviewLayoutMargins="YES" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="1SX-OC-w8D" id="Eqv-3t-hy8">
-                                            <rect key="frame" x="0.0" y="0.0" width="375" height="49.5"/>
+                                            <rect key="frame" x="0.0" y="0.0" width="375" height="50"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <subviews>
                                                 <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="b07-9d-ONA">
-                                                    <rect key="frame" x="0.0" y="0.0" width="375" height="50.5"/>
+                                                    <rect key="frame" x="0.0" y="0.0" width="375" height="50"/>
                                                     <constraints>
                                                         <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="375" id="T04-Tf-wxF"/>
                                                         <constraint firstAttribute="height" constant="50" id="tlP-ES-fVf"/>
@@ -2762,14 +2760,14 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                                                     </connections>
                                                 </button>
                                                 <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="list4" translatesAutoresizingMaskIntoConstraints="NO" id="qO8-1Q-vqn">
-                                                    <rect key="frame" x="2" y="2.5" width="46" height="46"/>
+                                                    <rect key="frame" x="2" y="2" width="46" height="46"/>
                                                     <constraints>
                                                         <constraint firstAttribute="width" constant="46" id="iLr-hb-m3h"/>
                                                         <constraint firstAttribute="height" constant="46" id="lC7-3s-56W"/>
                                                     </constraints>
                                                 </imageView>
                                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="4. The Artist House" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Un6-3H-Ims">
-                                                    <rect key="frame" x="56" y="2.5" width="304" height="21.5"/>
+                                                    <rect key="frame" x="56" y="2" width="304" height="21.5"/>
                                                     <fontDescription key="fontDescription" type="system" pointSize="18"/>
                                                     <nil key="textColor"/>
                                                     <nil key="highlightedColor"/>
@@ -2778,7 +2776,7 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                                                     </variation>
                                                 </label>
                                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="534 Eaton Street" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="nHZ-1k-h1f">
-                                                    <rect key="frame" x="56" y="25" width="304" height="18"/>
+                                                    <rect key="frame" x="56" y="24.5" width="304" height="18"/>
                                                     <fontDescription key="fontDescription" type="system" pointSize="15"/>
                                                     <nil key="textColor"/>
                                                     <nil key="highlightedColor"/>
@@ -2803,14 +2801,14 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                                         </tableViewCellContentView>
                                     </tableViewCell>
                                     <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" preservesSuperviewLayoutMargins="YES" selectionStyle="default" indentationWidth="10" rowHeight="50" id="eFd-29-w4A">
-                                        <rect key="frame" x="0.0" y="200" width="375" height="50"/>
+                                        <rect key="frame" x="0.0" y="228" width="375" height="50"/>
                                         <autoresizingMask key="autoresizingMask"/>
                                         <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" preservesSuperviewLayoutMargins="YES" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="eFd-29-w4A" id="4cP-Af-qj7">
-                                            <rect key="frame" x="0.0" y="0.0" width="375" height="49.5"/>
+                                            <rect key="frame" x="0.0" y="0.0" width="375" height="50"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <subviews>
                                                 <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="gGf-3e-KyI">
-                                                    <rect key="frame" x="0.0" y="0.0" width="375" height="50.5"/>
+                                                    <rect key="frame" x="0.0" y="0.0" width="375" height="50"/>
                                                     <constraints>
                                                         <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="375" id="JJc-d2-PqA"/>
                                                         <constraint firstAttribute="height" constant="50" id="OhR-WZ-MFY"/>
@@ -2820,14 +2818,14 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                                                     </connections>
                                                 </button>
                                                 <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="list5" translatesAutoresizingMaskIntoConstraints="NO" id="0pe-NZ-ywB">
-                                                    <rect key="frame" x="2" y="2.5" width="46" height="46"/>
+                                                    <rect key="frame" x="2" y="2" width="46" height="46"/>
                                                     <constraints>
                                                         <constraint firstAttribute="height" constant="46" id="iCh-Nx-8fy"/>
                                                         <constraint firstAttribute="width" constant="46" id="sJX-K9-Xze"/>
                                                     </constraints>
                                                 </imageView>
                                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="5. Key West Theater" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="xXF-WB-JUR">
-                                                    <rect key="frame" x="56" y="2.5" width="304" height="21.5"/>
+                                                    <rect key="frame" x="56" y="2" width="304" height="21.5"/>
                                                     <fontDescription key="fontDescription" type="system" pointSize="18"/>
                                                     <nil key="textColor"/>
                                                     <nil key="highlightedColor"/>
@@ -2836,7 +2834,7 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                                                     </variation>
                                                 </label>
                                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="524 Eaton Street" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Aha-XJ-VKn">
-                                                    <rect key="frame" x="56" y="25" width="304" height="18"/>
+                                                    <rect key="frame" x="56" y="24.5" width="304" height="18"/>
                                                     <fontDescription key="fontDescription" type="system" pointSize="15"/>
                                                     <nil key="textColor"/>
                                                     <nil key="highlightedColor"/>
@@ -2861,14 +2859,14 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                                         </tableViewCellContentView>
                                     </tableViewCell>
                                     <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" preservesSuperviewLayoutMargins="YES" selectionStyle="default" indentationWidth="10" rowHeight="50" id="laf-Bt-DOl">
-                                        <rect key="frame" x="0.0" y="250" width="375" height="50"/>
+                                        <rect key="frame" x="0.0" y="278" width="375" height="50"/>
                                         <autoresizingMask key="autoresizingMask"/>
                                         <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" preservesSuperviewLayoutMargins="YES" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="laf-Bt-DOl" id="YMy-Yc-3yn">
-                                            <rect key="frame" x="0.0" y="0.0" width="375" height="49.5"/>
+                                            <rect key="frame" x="0.0" y="0.0" width="375" height="50"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <subviews>
                                                 <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Sbb-7c-Rrq">
-                                                    <rect key="frame" x="0.0" y="0.0" width="375" height="50.5"/>
+                                                    <rect key="frame" x="0.0" y="0.0" width="375" height="50"/>
                                                     <constraints>
                                                         <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="375" id="LnU-on-nS9"/>
                                                         <constraint firstAttribute="height" constant="50" id="vzv-k0-RxF"/>
@@ -2878,14 +2876,14 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                                                     </connections>
                                                 </button>
                                                 <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="list6" translatesAutoresizingMaskIntoConstraints="NO" id="r1C-K6-NLx">
-                                                    <rect key="frame" x="2" y="2.5" width="46" height="46"/>
+                                                    <rect key="frame" x="2" y="2" width="46" height="46"/>
                                                     <constraints>
                                                         <constraint firstAttribute="height" constant="46" id="3Zg-ge-Fc5"/>
                                                         <constraint firstAttribute="width" constant="46" id="fXr-Fz-3rU"/>
                                                     </constraints>
                                                 </imageView>
                                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="6. St Paul's Church" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="XUG-26-JWV">
-                                                    <rect key="frame" x="56" y="2.5" width="304" height="21.5"/>
+                                                    <rect key="frame" x="56" y="2" width="304" height="21.5"/>
                                                     <fontDescription key="fontDescription" type="system" pointSize="18"/>
                                                     <nil key="textColor"/>
                                                     <nil key="highlightedColor"/>
@@ -2894,7 +2892,7 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                                                     </variation>
                                                 </label>
                                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="401 Duval Street" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="sKk-2e-ilt">
-                                                    <rect key="frame" x="56" y="25" width="304" height="18"/>
+                                                    <rect key="frame" x="56" y="24.5" width="304" height="18"/>
                                                     <fontDescription key="fontDescription" type="system" pointSize="15"/>
                                                     <nil key="textColor"/>
                                                     <nil key="highlightedColor"/>
@@ -2919,14 +2917,14 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                                         </tableViewCellContentView>
                                     </tableViewCell>
                                     <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" preservesSuperviewLayoutMargins="YES" selectionStyle="default" indentationWidth="10" rowHeight="50" id="9yw-lL-kuN">
-                                        <rect key="frame" x="0.0" y="300" width="375" height="50"/>
+                                        <rect key="frame" x="0.0" y="328" width="375" height="50"/>
                                         <autoresizingMask key="autoresizingMask"/>
                                         <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" preservesSuperviewLayoutMargins="YES" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="9yw-lL-kuN" id="ARB-z4-X6w">
-                                            <rect key="frame" x="0.0" y="0.0" width="375" height="49.5"/>
+                                            <rect key="frame" x="0.0" y="0.0" width="375" height="50"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <subviews>
                                                 <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="z8I-Wb-ejc">
-                                                    <rect key="frame" x="0.0" y="0.0" width="375" height="50.5"/>
+                                                    <rect key="frame" x="0.0" y="0.0" width="375" height="50"/>
                                                     <constraints>
                                                         <constraint firstAttribute="height" constant="50" id="4mV-pm-gXZ"/>
                                                         <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="375" id="DIX-tf-SP0"/>
@@ -2936,14 +2934,14 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                                                     </connections>
                                                 </button>
                                                 <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="list7" translatesAutoresizingMaskIntoConstraints="NO" id="6nn-ac-2as">
-                                                    <rect key="frame" x="2" y="2.5" width="46" height="46"/>
+                                                    <rect key="frame" x="2" y="2" width="46" height="46"/>
                                                     <constraints>
                                                         <constraint firstAttribute="height" constant="46" id="3Zo-Yw-ehJ"/>
                                                         <constraint firstAttribute="width" constant="46" id="iHx-0u-9Vo"/>
                                                     </constraints>
                                                 </imageView>
                                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="7. Hard Rock Cafe" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="XHw-0b-qNs">
-                                                    <rect key="frame" x="56" y="2.5" width="304" height="21.5"/>
+                                                    <rect key="frame" x="56" y="2" width="304" height="21.5"/>
                                                     <fontDescription key="fontDescription" type="system" pointSize="18"/>
                                                     <nil key="textColor"/>
                                                     <nil key="highlightedColor"/>
@@ -2952,7 +2950,7 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                                                     </variation>
                                                 </label>
                                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="313 Duval Street" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="IhK-rl-mF7">
-                                                    <rect key="frame" x="56" y="25" width="304" height="18"/>
+                                                    <rect key="frame" x="56" y="24.5" width="304" height="18"/>
                                                     <fontDescription key="fontDescription" type="system" pointSize="15"/>
                                                     <nil key="textColor"/>
                                                     <nil key="highlightedColor"/>
@@ -2977,14 +2975,14 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                                         </tableViewCellContentView>
                                     </tableViewCell>
                                     <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" preservesSuperviewLayoutMargins="YES" selectionStyle="default" indentationWidth="10" rowHeight="50" id="30W-kB-06t">
-                                        <rect key="frame" x="0.0" y="350" width="375" height="50"/>
+                                        <rect key="frame" x="0.0" y="378" width="375" height="50"/>
                                         <autoresizingMask key="autoresizingMask"/>
                                         <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" preservesSuperviewLayoutMargins="YES" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="30W-kB-06t" id="cU5-Tf-Zrp">
-                                            <rect key="frame" x="0.0" y="0.0" width="375" height="49.5"/>
+                                            <rect key="frame" x="0.0" y="0.0" width="375" height="50"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <subviews>
                                                 <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="h6q-di-MLW">
-                                                    <rect key="frame" x="0.0" y="0.0" width="375" height="50.5"/>
+                                                    <rect key="frame" x="0.0" y="0.0" width="375" height="50"/>
                                                     <constraints>
                                                         <constraint firstAttribute="height" constant="50" id="56O-gX-EY3"/>
                                                         <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="375" id="TCV-ie-PNu"/>
@@ -2994,14 +2992,14 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                                                     </connections>
                                                 </button>
                                                 <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="list8" translatesAutoresizingMaskIntoConstraints="NO" id="EHN-Na-Qec">
-                                                    <rect key="frame" x="2" y="2.5" width="46" height="46"/>
+                                                    <rect key="frame" x="2" y="2" width="46" height="46"/>
                                                     <constraints>
                                                         <constraint firstAttribute="height" constant="46" id="QIB-5E-7lc"/>
                                                         <constraint firstAttribute="width" constant="46" id="TeQ-f0-Za9"/>
                                                     </constraints>
                                                 </imageView>
                                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="8. Sloppy Joe's" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="INH-SE-91l">
-                                                    <rect key="frame" x="56" y="2.5" width="304" height="21.5"/>
+                                                    <rect key="frame" x="56" y="2" width="304" height="21.5"/>
                                                     <fontDescription key="fontDescription" type="system" pointSize="18"/>
                                                     <nil key="textColor"/>
                                                     <nil key="highlightedColor"/>
@@ -3010,7 +3008,7 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                                                     </variation>
                                                 </label>
                                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="201 Duval Street" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="MSn-Ob-gsc">
-                                                    <rect key="frame" x="56" y="25" width="304" height="18"/>
+                                                    <rect key="frame" x="56" y="24.5" width="304" height="18"/>
                                                     <fontDescription key="fontDescription" type="system" pointSize="15"/>
                                                     <nil key="textColor"/>
                                                     <nil key="highlightedColor"/>
@@ -3035,14 +3033,14 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                                         </tableViewCellContentView>
                                     </tableViewCell>
                                     <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" preservesSuperviewLayoutMargins="YES" selectionStyle="default" indentationWidth="10" rowHeight="50" id="7Zf-oZ-KQv">
-                                        <rect key="frame" x="0.0" y="400" width="375" height="50"/>
+                                        <rect key="frame" x="0.0" y="428" width="375" height="50"/>
                                         <autoresizingMask key="autoresizingMask"/>
                                         <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" preservesSuperviewLayoutMargins="YES" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="7Zf-oZ-KQv" id="hEm-ZF-pL7">
-                                            <rect key="frame" x="0.0" y="0.0" width="375" height="49.5"/>
+                                            <rect key="frame" x="0.0" y="0.0" width="375" height="50"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <subviews>
                                                 <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="DZY-pR-3a8">
-                                                    <rect key="frame" x="0.0" y="0.0" width="375" height="50.5"/>
+                                                    <rect key="frame" x="0.0" y="0.0" width="375" height="50"/>
                                                     <constraints>
                                                         <constraint firstAttribute="height" constant="50" id="EyX-ro-0QA"/>
                                                         <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="375" id="iEo-6c-NTo"/>
@@ -3052,14 +3050,14 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                                                     </connections>
                                                 </button>
                                                 <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="list9" translatesAutoresizingMaskIntoConstraints="NO" id="5ph-xR-etP">
-                                                    <rect key="frame" x="2" y="2.5" width="46" height="46"/>
+                                                    <rect key="frame" x="2" y="2" width="46" height="46"/>
                                                     <constraints>
                                                         <constraint firstAttribute="height" constant="46" id="CJP-Qv-Ang"/>
                                                         <constraint firstAttribute="width" constant="46" id="lG5-Sq-SnX"/>
                                                     </constraints>
                                                 </imageView>
                                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="9. Captain Tony's Saloon" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="tcl-Sp-QlQ">
-                                                    <rect key="frame" x="56" y="2.5" width="304" height="21.5"/>
+                                                    <rect key="frame" x="56" y="2" width="304" height="21.5"/>
                                                     <fontDescription key="fontDescription" type="system" pointSize="18"/>
                                                     <nil key="textColor"/>
                                                     <nil key="highlightedColor"/>
@@ -3068,7 +3066,7 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                                                     </variation>
                                                 </label>
                                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="428 Greene Street" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="zbG-ki-r15">
-                                                    <rect key="frame" x="56" y="25" width="304" height="18"/>
+                                                    <rect key="frame" x="56" y="24.5" width="304" height="18"/>
                                                     <fontDescription key="fontDescription" type="system" pointSize="15"/>
                                                     <nil key="textColor"/>
                                                     <nil key="highlightedColor"/>
@@ -3113,7 +3111,7 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                     <tabBarItem key="tabBarItem" title="List" image="list" id="qjc-Gn-itj"/>
                     <toolbarItems/>
                     <navigationBar key="navigationBar" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" id="gsO-yM-y8M">
-                        <rect key="frame" x="0.0" y="20" width="375" height="44"/>
+                        <rect key="frame" x="0.0" y="0.0" width="375" height="44"/>
                         <autoresizingMask key="autoresizingMask"/>
                     </navigationBar>
                     <nil name="viewControllers"/>
@@ -3134,7 +3132,7 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
                             <scrollView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="8an-VZ-pXh">
-                                <rect key="frame" x="0.0" y="64" width="375" height="1187"/>
+                                <rect key="frame" x="0.0" y="44" width="375" height="1207"/>
                                 <subviews>
                                     <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="qck-yL-6DU">
                                         <rect key="frame" x="0.0" y="0.0" width="375" height="1300"/>
@@ -3201,9 +3199,9 @@ Copyright 2019</string>
                                             </label>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="hef-bP-n5m">
                                                 <rect key="frame" x="8" y="762.5" width="359" height="234"/>
-                                                <mutableString key="text">Disclaimer: The voluntary participation by the participant and/or minor children under their care in any tour offered by our company agree to hold harmless and release Rothrock Group, LLC and its agents from any and all liability. The participants understand that this is a walking tour which can be strenuous, and agree that they are in adequate physical and mental condition to participate. Additionally, Rothrock Group, LLC, cannot be held responsible for the safety of the locations presented in the tour.
+                                                <string key="text">Disclaimer: The voluntary participation by the participant and/or minor children under their care in any tour offered by our company agree to hold harmless and release Rothrock Group, LLC and its agents from any and all liability. The participants understand that this is a walking tour which can be strenuous, and agree that they are in adequate physical and mental condition to participate. Additionally, Rothrock Group, LLC, cannot be held responsible for the safety of the locations presented in the tour.
 
-(c) Rothrock Group, LLC. All rights reserved. No part of this tour may be reproduced or transmitted in any form without express permission from Rothrock Group, LLC.</mutableString>
+(c) Rothrock Group, LLC. All rights reserved. No part of this tour may be reproduced or transmitted in any form without express permission from Rothrock Group, LLC.</string>
                                                 <fontDescription key="fontDescription" type="italicSystem" pointSize="14"/>
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
@@ -3276,7 +3274,7 @@ Copyright 2019</string>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
                             <scrollView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="gxS-bB-Ehu">
-                                <rect key="frame" x="0.0" y="64" width="375" height="787"/>
+                                <rect key="frame" x="0.0" y="44" width="375" height="807"/>
                                 <subviews>
                                     <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="IrO-Bl-uHh">
                                         <rect key="frame" x="0.0" y="0.0" width="375" height="900"/>
@@ -3350,61 +3348,61 @@ Ernest Hemingway's house at 907 Whitehead is a museum. Open 9-5 daily. Paid admi
         </scene>
     </scenes>
     <resources>
-        <image name="Angel" width="321" height="480"/>
-        <image name="Artist House" width="640" height="427"/>
-        <image name="Capt Tonys" width="640" height="426"/>
-        <image name="Carl" width="299" height="375"/>
-        <image name="Cemetery angel" width="440" height="440"/>
-        <image name="Dean Lopez" width="640" height="428"/>
-        <image name="Diane" width="320" height="320"/>
-        <image name="Elena, 7 years post" width="180" height="233"/>
-        <image name="Elena, in life" width="241" height="400"/>
-        <image name="Elena, on display" width="620" height="465"/>
-        <image name="Elvira" width="480" height="321"/>
-        <image name="Gene Otto" width="396" height="560"/>
-        <image name="Hanging tree" width="420" height="420"/>
-        <image name="Hard Rock" width="640" height="426"/>
-        <image name="Hard Rock bathroom" width="450" height="450"/>
-        <image name="Hemingway 1953" width="480" height="485"/>
-        <image name="Hemingway house" width="460" height="305"/>
-        <image name="I told you" width="331" height="331"/>
-        <image name="Key WEst theater" width="640" height="441"/>
-        <image name="Key West Cemetery" width="640" height="427"/>
-        <image name="Key West inside" width="640" height="270"/>
-        <image name="La Concha" width="640" height="426"/>
-        <image name="La Concha inside" width="480" height="320"/>
-        <image name="Maine crew" width="480" height="328"/>
-        <image name="Resting" width="420" height="420"/>
-        <image name="Robert" width="500" height="333"/>
-        <image name="Robert the doll" width="600" height="600"/>
-        <image name="Romer grave" width="345" height="460"/>
-        <image name="Sloppy Joes" width="640" height="427"/>
-        <image name="Sloppy Joes at night" width="640" height="427"/>
-        <image name="St Pauls" width="640" height="428"/>
-        <image name="St Pauls exterior" width="320" height="480"/>
-        <image name="Sunset" width="460" height="460"/>
-        <image name="The Washington" width="485" height="360"/>
-        <image name="Tony T" width="440" height="440"/>
-        <image name="Truman" width="404" height="599"/>
-        <image name="View from La Concha" width="480" height="320"/>
-        <image name="William Curry" width="283" height="343"/>
-        <image name="attic" width="410" height="409"/>
-        <image name="info" width="37.5" height="37.5"/>
-        <image name="launch" width="750" height="1334"/>
-        <image name="list" width="48" height="48"/>
-        <image name="list1" width="295.20001220703125" height="295.20001220703125"/>
-        <image name="list2" width="295.20001220703125" height="295.20001220703125"/>
-        <image name="list3" width="295.20001220703125" height="295.20001220703125"/>
-        <image name="list4" width="82" height="82"/>
-        <image name="list5" width="82" height="82"/>
-        <image name="list6" width="295.20001220703125" height="295.20001220703125"/>
-        <image name="list7" width="295.20001220703125" height="295.20001220703125"/>
-        <image name="list8" width="82" height="82"/>
-        <image name="list9" width="295.20001220703125" height="295.20001220703125"/>
-        <image name="map" width="48" height="48"/>
+        <image name="Angel" width="160.5" height="240"/>
+        <image name="Artist House" width="320" height="213.5"/>
+        <image name="Capt Tonys" width="320" height="213"/>
+        <image name="Carl" width="149.5" height="187.5"/>
+        <image name="Cemetery angel" width="220" height="220"/>
+        <image name="Dean Lopez" width="320" height="214"/>
+        <image name="Diane" width="160" height="160"/>
+        <image name="Elena, 7 years post" width="90" height="116.5"/>
+        <image name="Elena, in life" width="120.5" height="200"/>
+        <image name="Elena, on display" width="310" height="232.5"/>
+        <image name="Elvira" width="240" height="160.5"/>
+        <image name="Gene Otto" width="198" height="280"/>
+        <image name="Hanging tree" width="210" height="210"/>
+        <image name="Hard Rock" width="320" height="213"/>
+        <image name="Hard Rock bathroom" width="225" height="225"/>
+        <image name="Hemingway 1953" width="240" height="242.5"/>
+        <image name="Hemingway house" width="230" height="152.5"/>
+        <image name="I told you" width="165.5" height="165.5"/>
+        <image name="Key WEst theater" width="320" height="220.5"/>
+        <image name="Key West Cemetery" width="320" height="213.5"/>
+        <image name="Key West inside" width="320" height="135"/>
+        <image name="La Concha" width="320" height="213"/>
+        <image name="La Concha inside" width="240" height="160"/>
+        <image name="Maine crew" width="240" height="164"/>
+        <image name="Resting" width="210" height="210"/>
+        <image name="Robert" width="250" height="166.5"/>
+        <image name="Robert the doll" width="300" height="300"/>
+        <image name="Romer grave" width="172.5" height="230"/>
+        <image name="Sloppy Joes" width="320" height="213.5"/>
+        <image name="Sloppy Joes at night" width="320" height="213.5"/>
+        <image name="St Pauls" width="320" height="214"/>
+        <image name="St Pauls exterior" width="160" height="240"/>
+        <image name="Sunset" width="230" height="230"/>
+        <image name="The Washington" width="242.5" height="180"/>
+        <image name="Tony T" width="220" height="220"/>
+        <image name="Truman" width="202" height="299.5"/>
+        <image name="View from La Concha" width="240" height="160"/>
+        <image name="William Curry" width="141.5" height="171.5"/>
+        <image name="attic" width="205" height="204.5"/>
+        <image name="info" width="25" height="25"/>
+        <image name="launch" width="375" height="667"/>
+        <image name="list" width="24" height="24"/>
+        <image name="list1" width="41" height="41"/>
+        <image name="list2" width="41" height="41"/>
+        <image name="list3" width="41" height="41"/>
+        <image name="list4" width="41" height="41"/>
+        <image name="list5" width="41" height="41"/>
+        <image name="list6" width="41" height="41"/>
+        <image name="list7" width="41" height="41"/>
+        <image name="list8" width="41" height="41"/>
+        <image name="list9" width="41" height="41"/>
+        <image name="map" width="24" height="24"/>
     </resources>
     <inferredMetricsTieBreakers>
-        <segue reference="hQ8-jj-wIp"/>
+        <segue reference="WtH-BE-bO5"/>
         <segue reference="viq-vr-aeG"/>
         <segue reference="LHZ-8C-wvg"/>
         <segue reference="gFn-xT-DKj"/>
