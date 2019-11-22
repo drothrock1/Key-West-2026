@@ -1175,7 +1175,7 @@ During remodelling in 1982, a construction crew heard children laughing, then sc
                                                 </connections>
                                             </slider>
                                             <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="St Pauls" translatesAutoresizingMaskIntoConstraints="NO" id="dPV-w6-B7D">
-                                                <rect key="frame" x="0.0" y="56" width="375" height="250.00000000000006"/>
+                                                <rect key="frame" x="0.0" y="56" width="375" height="250"/>
                                                 <constraints>
                                                     <constraint firstAttribute="width" secondItem="dPV-w6-B7D" secondAttribute="height" multiplier="3:2" id="zXa-xJ-gHH"/>
                                                 </constraints>
@@ -2103,7 +2103,7 @@ This woman’s tormented spirit still haunts Captain Tony’s. She roams the poo
                                                 </connections>
                                             </slider>
                                             <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Dean Lopez" translatesAutoresizingMaskIntoConstraints="NO" id="EX6-EG-iXl">
-                                                <rect key="frame" x="0.0" y="56" width="375" height="250.00000000000006"/>
+                                                <rect key="frame" x="0.0" y="56" width="375" height="250"/>
                                                 <constraints>
                                                     <constraint firstAttribute="width" secondItem="EX6-EG-iXl" secondAttribute="height" multiplier="3:2" id="PBd-yT-pzp"/>
                                                 </constraints>

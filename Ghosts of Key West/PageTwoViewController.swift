@@ -20,6 +20,9 @@ class PageTwoViewController: UIViewController {
     override func viewDidLoad() {
         super.viewDidLoad()
         do {
+            let audioSession = AVAudioSession.sharedInstance()
+            try audioSession.setCategory(AVAudioSession.Category.playback)
+            try audioSession.setActive(true)
             audioPlayer = try AVAudioPlayer(contentsOf: URL.init(fileURLWithPath: Bundle.main.path(forResource: "audio2", ofType: "mp3")!))
             audioPlayer.prepareToPlay()
         }
