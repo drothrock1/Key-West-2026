@@ -190,13 +190,13 @@ The elevator had dinged, the outer door had opened, but the elevator car itself 
                                             </label>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="f0T-38-eV0">
                                                 <rect key="frame" x="8" y="1226.5" width="359" height="690"/>
-                                                <string key="text">Today, guests hear screams followed by a hollow thump in the elevator shaft. Sometimes the shadowy shape of a waiter guiding a full cart can been seen in the fifth floor hallway. The waiter completely ignores guests then disappears into the wall. At other times, mysterious party decorations appear…. then vanish. Cold sensations, taps on the shoulder, and service carts being relocated have all been common occurrences since the dreadful accident in 1983.
+                                                <string key="text">Today, guests hear screams followed by a hollow thump in the elevator shaft. Sometimes the shadowy shape of a waiter guiding a full cart can been seen in the fifth floor hallway. The waiter completely ignores guests then disappears into the wall. At other times, mysterious party decorations appear... then vanish. Cold sensations, taps on the shoulder, and service carts being relocated have all been common occurrences since the dreadful accident in 1983.
 
 Just a few years later, in the late 1980’s, another sordid event transpired here. It started when an oily, deceitful lawyer told his last lie.
 
 This lawyer was being investigated by the Feds for embezzlement and fraud. Knowing he would be caught soon, the lawyer created an elaborate plan to disguise his suicide as a homicide – to preserve his not only his reputation, but also his life insurance. With a hand-held recorder he videotaped himself ranting: he accused his poor secretary of masterminding the fraud, insisted he was a victim, and even claimed that assassins were pursuing him. He ranted right over the edge of the seventh floor balcony.
 
-The videotape survived – capturing flailing arms, screaming, and rushing wind - but the lawyer himself did not. Nor did his stories: the secretary was cleared,  and the life insurance was not paid to his family. </string>
+The videotape survived – capturing flailing arms, screaming, and rushing wind - but the lawyer himself did not. Nor did his stories: the secretary was cleared, and the life insurance was not paid to his family. </string>
                                                 <fontDescription key="fontDescription" type="system" pointSize="17"/>
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
@@ -764,7 +764,7 @@ Gene’s wife Ann never liked the doll, and after Gene died she locked Robert th
                                             </label>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="5pw-bh-FWF">
                                                 <rect key="frame" x="8" y="2554" width="359" height="243.5"/>
-                                                <string key="text">What could the seemingly-innocent doll be capable of? Could he cause the bumps and bruises that Gene was always getting? Could he do even more than that…? After all, Robert the Doll was the basis for the Chucky horror movies.
+                                                <string key="text">What could the seemingly-innocent doll be capable of? Could he cause the bumps and bruises that Gene was always getting? Could he do even more than that? After all, Robert the Doll was the basis for the Chucky horror movies.
 
 Now, Robert the Doll lives at the Fort East Martello Museum near the Key West airport. After things started going wrong in the museum, he was put in a thick plastic case and isn’t allowed out. </string>
                                                 <fontDescription key="fontDescription" type="system" pointSize="17"/>
@@ -1175,7 +1175,7 @@ During remodelling in 1982, a construction crew heard children laughing, then sc
                                                 </connections>
                                             </slider>
                                             <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="St Pauls" translatesAutoresizingMaskIntoConstraints="NO" id="dPV-w6-B7D">
-                                                <rect key="frame" x="0.0" y="56" width="375" height="250"/>
+                                                <rect key="frame" x="0.0" y="56" width="375" height="250.00000000000006"/>
                                                 <constraints>
                                                     <constraint firstAttribute="width" secondItem="dPV-w6-B7D" secondAttribute="height" multiplier="3:2" id="zXa-xJ-gHH"/>
                                                 </constraints>
@@ -1436,7 +1436,7 @@ Robert Curry was the son of Key West’s first millionaire, William Curry. Willi
                                             </label>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="XkJ-FL-7Mb">
                                                 <rect key="frame" x="8" y="1019" width="359" height="264"/>
-                                                <string key="text">William Curry was Florida’s richest man at the time of his death in 1896. William was a hard-working business man who made good investments. His son, Robert… not so much.
+                                                <string key="text">William Curry was Florida’s richest man at the time of his death in 1896. William was a hard-working business man who made good investments. His son, Robert - not so much.
 
 Robert was sickly as a child and had health problems throughout his life. William had this mansion built for Robert as a wedding present. Not long after, Robert inherited the family fortune. But under Robert’s poor management the fortune dwindled to nothing. Depressed, Robert shot himself in the second floor bathroom of this house. </string>
                                                 <fontDescription key="fontDescription" type="system" pointSize="17"/>
@@ -1462,7 +1462,7 @@ Robert was sickly as a child and had health problems throughout his life. Willia
                                                 <rect key="frame" x="8" y="1633" width="359" height="223.5"/>
                                                 <string key="text">The apparition sighted here matches Robert’s description: a slight, dark-haired man who wanders aimlessly. If he’s approached or questioned, he vanishes into thin air.
 
-Upstairs, footsteps can be heard when no one is there…. furniture is moved around…. and art work mysteriously falls off the walls. Is Robert just as miserable in death as he was in life? Is he still in his father’s shadow after all these years?</string>
+Upstairs, footsteps can be heard when no one is there... furniture is moved around... and art work mysteriously falls off the walls. Is Robert just as miserable in death as he was in life? Is he still in his father’s shadow after all these years?</string>
                                                 <fontDescription key="fontDescription" type="system" pointSize="17"/>
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
@@ -1672,7 +1672,7 @@ Hemingway was good friends and fishing buddies with the original owner, Sloppy J
                                             </label>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="XnW-VG-xLJ">
                                                 <rect key="frame" x="8" y="1536.5" width="359" height="284.5"/>
-                                                <string key="text">The jovial spirit is most often seen throwing back a drink or arm-wrestling an invisible competitor. Ocassionally he's been seen walking out the front door, only to disappear.
+                                                <string key="text">The jovial spirit is most often seen throwing back a drink or arm-wrestling an invisible competitor. Occasionally he's been seen walking out the front door, only to disappear.
 
 According to witnesses, the ghost of Hemingway is dressed in Bermudas, loafers, a beachy shirt, and his favorite belt. This belt, a present from his son, Jack, is a WWII German officer’s belt with a buckle inscribed ‘Gott Mit Uns’ (God is with us). According to legend, Jack gained his freedom from the POW camp where he was imprisoned by strangling a Nazi captain… with that belt.</string>
                                                 <fontDescription key="fontDescription" type="system" pointSize="17"/>
@@ -2103,16 +2103,16 @@ This woman’s tormented spirit still haunts Captain Tony’s. She roams the poo
                                                 </connections>
                                             </slider>
                                             <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Dean Lopez" translatesAutoresizingMaskIntoConstraints="NO" id="EX6-EG-iXl">
-                                                <rect key="frame" x="0.0" y="56" width="375" height="250"/>
+                                                <rect key="frame" x="0.0" y="56" width="375" height="250.00000000000006"/>
                                                 <constraints>
                                                     <constraint firstAttribute="width" secondItem="EX6-EG-iXl" secondAttribute="height" multiplier="3:2" id="PBd-yT-pzp"/>
                                                 </constraints>
                                             </imageView>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Jbu-hI-whw">
                                                 <rect key="frame" x="8" y="326" width="359" height="304.5"/>
-                                                <string key="text">This funeral home has an especially compelling, gruesome history. It is here where the body of Elena Milagro de Hoyos Mesa was kept on display. For several months in 1940, her dead body attracted thousands of visitors here.
+                                                <mutableString key="text">This funeral home has an especially compelling, gruesome history. It is here where the body of Elena Milagro de Hoyos Mesa was kept on display. For several months in 1940, her dead body attracted thousands of visitors here.
 
-Poor Elena. Her life was a short, tragic one: she died of tuberculosis in 1931, at the tender age of 23. It’s the years after her death, though, that are even more alarming…. Elena had had an admirer. He was 54 year-old Carl Tanzler, a German who moved to Florida then abandoned his wife and two daughters when he met Elena in Key West. </string>
+Poor Elena. Her life was a short, tragic one: she died of tuberculosis in 1931, at the tender age of 23. It’s the years after her death, though, that are even more alarming... Elena had had an admirer. He was 54 year-old Carl Tanzler, a German who moved to Florida then abandoned his wife and two daughters when he met Elena in Key West. </mutableString>
                                                 <fontDescription key="fontDescription" type="system" pointSize="17"/>
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
@@ -2206,7 +2206,7 @@ It was this waxy corpse that was featured here at the Dean-Lopez Funeral Home in
                                             </label>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Myp-zH-twc">
                                                 <rect key="frame" x="8" y="3121" width="359" height="243.5"/>
-                                                <string key="text">Elena’s body was re-interred in Key West Cemetery, this time in an unmarked grave, underground. Supposedly, Tanzler didn’t know of her whereabouts and she remained there…
+                                                <string key="text">Elena’s body was re-interred in Key West Cemetery, this time in an unmarked grave, underground. Supposedly, Tanzler didn’t know of her whereabouts and she remained there...
 
 Carl Tanzler died in 1952 and his body was discovered three weeks after his death. Amazingly, there was a life-sized wax effigy of Elena in his room. No one knows whether this effigy had remnants of her real body or not. Police had it destroyed, and any secrets it held will remain so.</string>
                                                 <fontDescription key="fontDescription" type="system" pointSize="17"/>
