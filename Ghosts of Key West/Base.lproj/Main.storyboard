@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="15400" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="49e-Tb-3d3">
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="15702" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="49e-Tb-3d3">
     <device id="retina4_7" orientation="portrait" appearance="light"/>
     <dependencies>
         <deployment identifier="iOS"/>
-        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="15404"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="15704"/>
         <capability name="Safe area layout guides" minToolsVersion="9.0"/>
         <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
     </dependencies>
@@ -251,7 +251,7 @@ Authorities are quick to respond, even though they know it may just be a ghost. 
                                                 </variation>
                                             </label>
                                         </subviews>
-                                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor" cocoaTouchSystemColor="whiteColor"/>
                                         <constraints>
                                             <constraint firstAttribute="trailing" secondItem="f0T-38-eV0" secondAttribute="trailing" constant="8" id="0L5-A5-M2q"/>
                                             <constraint firstAttribute="trailing" secondItem="jJf-rf-gG4" secondAttribute="trailing" constant="10" id="0va-Mx-2Ay">
@@ -329,7 +329,7 @@ Authorities are quick to respond, even though they know it may just be a ghost. 
                                 </constraints>
                             </scrollView>
                         </subviews>
-                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor" cocoaTouchSystemColor="whiteColor"/>
                         <constraints>
                             <constraint firstItem="DZH-R1-Tcp" firstAttribute="top" secondItem="7Tf-cD-ZNB" secondAttribute="top" id="0B5-Aw-Fee"/>
                             <constraint firstItem="DZH-R1-Tcp" firstAttribute="leading" secondItem="7Tf-cD-ZNB" secondAttribute="leading" id="Rp1-Wh-7Hy"/>
@@ -514,7 +514,7 @@ The most often sighted apparition in this cemetery, though, is that of an elderl
                                                 </variation>
                                             </label>
                                         </subviews>
-                                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor" cocoaTouchSystemColor="whiteColor"/>
                                         <constraints>
                                             <constraint firstAttribute="trailing" secondItem="6c0-Wi-hic" secondAttribute="trailing" constant="15" id="1x4-os-yqZ"/>
                                             <constraint firstItem="p3S-nm-2c0" firstAttribute="top" secondItem="mL4-uU-f6c" secondAttribute="bottom" constant="20" id="2CZ-M3-Iq9"/>
@@ -614,7 +614,7 @@ The most often sighted apparition in this cemetery, though, is that of an elderl
                                 </constraints>
                             </scrollView>
                         </subviews>
-                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor" cocoaTouchSystemColor="whiteColor"/>
                         <constraints>
                             <constraint firstItem="Fga-E4-kWc" firstAttribute="leading" secondItem="7Zd-Cs-cml" secondAttribute="leading" id="Snl-TF-6bS"/>
                             <constraint firstItem="NZC-na-P1c" firstAttribute="width" secondItem="vsx-fZ-7OK" secondAttribute="width" id="Ya2-d4-XBm"/>
@@ -725,19 +725,19 @@ Giggling was heard from the attic playroom when it ought to have been empty. Oth
                                                 </variation>
                                             </label>
                                             <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Gene Otto" translatesAutoresizingMaskIntoConstraints="NO" id="5rB-zj-Hjt">
-                                                <rect key="frame" x="40" y="1264.5" width="295" height="417"/>
+                                                <rect key="frame" x="60" y="1264.5" width="255" height="360.5"/>
                                                 <constraints>
                                                     <constraint firstAttribute="width" secondItem="5rB-zj-Hjt" secondAttribute="height" multiplier="99:140" id="7bt-E5-xny"/>
                                                 </constraints>
                                             </imageView>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Gene Otto" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="XwT-k4-z9V">
-                                                <rect key="frame" x="158" y="1681.5" width="59" height="15"/>
+                                                <rect key="frame" x="158" y="1625" width="59" height="15"/>
                                                 <fontDescription key="fontDescription" type="system" pointSize="12"/>
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                             </label>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="lPM-PN-qGA">
-                                                <rect key="frame" x="8" y="1716.5" width="359" height="527.5"/>
+                                                <rect key="frame" x="8" y="1660" width="359" height="527.5"/>
                                                 <string key="text">Then Gene began to complain of mysterious problems: he had bumps and bruises in unlikely spots, he was repeatedly locked in his own room, his prized possessions turned up missing or broken, and he appeared to be suffering from a lack of sleep – given the dark, haunting circles under his eyes. Gene blamed Robert the Doll for these strange occurrences. Adults were understandably suspicious, but sometimes it appeared there could be no other explanation.
 
 Gene grew up to be an ill-tempered recluse, and lived here in the Artist House until his death in 1974. Robert the Doll was always close by. Over time, Gene learned not to suggest the doll was alive. But he always had a tormented, fearful appearance – the appearance of someone who is being bullied.
@@ -751,19 +751,19 @@ Gene’s wife Ann never liked the doll, and after Gene died she locked Robert th
                                                 </variation>
                                             </label>
                                             <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="attic" translatesAutoresizingMaskIntoConstraints="NO" id="kBL-c3-Bod">
-                                                <rect key="frame" x="60" y="2264" width="255" height="255"/>
+                                                <rect key="frame" x="60" y="2207.5" width="255" height="255"/>
                                                 <constraints>
                                                     <constraint firstAttribute="width" secondItem="kBL-c3-Bod" secondAttribute="height" multiplier="1:1" id="Hhv-ee-70Z"/>
                                                 </constraints>
                                             </imageView>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Artist House attic" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="4s9-OT-U7X">
-                                                <rect key="frame" x="138" y="2519" width="99" height="15"/>
+                                                <rect key="frame" x="138" y="2462.5" width="99" height="15"/>
                                                 <fontDescription key="fontDescription" type="system" pointSize="12"/>
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                             </label>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="5pw-bh-FWF">
-                                                <rect key="frame" x="8" y="2554" width="359" height="243.5"/>
+                                                <rect key="frame" x="8" y="2497.5" width="359" height="243.5"/>
                                                 <string key="text">What could the seemingly-innocent doll be capable of? Could he cause the bumps and bruises that Gene was always getting? Could he do even more than that? After all, Robert the Doll was the basis for the Chucky horror movies.
 
 Now, Robert the Doll lives at the Fort East Martello Museum near the Key West airport. After things started going wrong in the museum, he was put in a thick plastic case and isn’t allowed out. </string>
@@ -775,19 +775,19 @@ Now, Robert the Doll lives at the Fort East Martello Museum near the Key West ai
                                                 </variation>
                                             </label>
                                             <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Robert" translatesAutoresizingMaskIntoConstraints="NO" id="5aK-fP-fqS">
-                                                <rect key="frame" x="20" y="2817.5" width="335" height="223.5"/>
+                                                <rect key="frame" x="20" y="2761" width="335" height="223"/>
                                                 <constraints>
                                                     <constraint firstAttribute="width" secondItem="5aK-fP-fqS" secondAttribute="height" multiplier="500:333" id="j1C-6d-mvt"/>
                                                 </constraints>
                                             </imageView>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Robert in the museum" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Lh3-oE-ewh">
-                                                <rect key="frame" x="125" y="3041" width="125" height="15"/>
+                                                <rect key="frame" x="125" y="2984" width="125" height="15"/>
                                                 <fontDescription key="fontDescription" type="system" pointSize="12"/>
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                             </label>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="zYz-Rk-QTL">
-                                                <rect key="frame" x="8" y="3076" width="359" height="325"/>
+                                                <rect key="frame" x="8" y="3019" width="359" height="325"/>
                                                 <string key="text">Robert has been known to move slightly in his case, laugh menacingly, move his toy lion from one knee to the other, tap on his case, and prevent his photo from being taken – photos may come out black if you don’t ask him nicely.  His intense dark eyes give visitors the creeps, as they seem to follow you.
 
 Ann Otto is supposed to haunt the Artist House. She was never happy with Robert the Doll, or her husband’s obsession with Robert, while she was alive. In death, however, she’s a benevolent spirit often seen in the back bedroom of the second floor. Locals say she is just trying to keep that evil doll out of her house.</string>
@@ -799,7 +799,7 @@ Ann Otto is supposed to haunt the Artist House. She was never happy with Robert 
                                                 </variation>
                                             </label>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Directions: Continue on Eaton, and the Key West Theater is on the left. " textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="n7R-Qr-sBy">
-                                                <rect key="frame" x="15" y="3421" width="345" height="41"/>
+                                                <rect key="frame" x="15" y="3364" width="345" height="41"/>
                                                 <fontDescription key="fontDescription" type="italicSystem" pointSize="17"/>
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
@@ -808,7 +808,7 @@ Ann Otto is supposed to haunt the Artist House. She was never happy with Robert 
                                                 </variation>
                                             </label>
                                         </subviews>
-                                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor" cocoaTouchSystemColor="whiteColor"/>
                                         <constraints>
                                             <constraint firstItem="tbb-h2-l5v" firstAttribute="top" secondItem="1FG-wN-VtF" secondAttribute="bottom" constant="20" id="2Mb-EF-A0f"/>
                                             <constraint firstAttribute="trailing" secondItem="RwQ-13-pON" secondAttribute="trailing" constant="40" id="3lk-WL-nji">
@@ -820,7 +820,7 @@ Ann Otto is supposed to haunt the Artist House. She was never happy with Robert 
                                             </constraint>
                                             <constraint firstAttribute="trailing" secondItem="lPM-PN-qGA" secondAttribute="trailing" constant="8" id="8a7-N7-tUZ"/>
                                             <constraint firstItem="kBL-c3-Bod" firstAttribute="centerX" secondItem="aOV-WO-dBB" secondAttribute="centerX" id="9yF-TG-0Ta"/>
-                                            <constraint firstAttribute="trailing" secondItem="5rB-zj-Hjt" secondAttribute="trailing" constant="40" id="APT-IR-PhT">
+                                            <constraint firstAttribute="trailing" secondItem="5rB-zj-Hjt" secondAttribute="trailing" constant="60" id="APT-IR-PhT">
                                                 <variation key="heightClass=regular-widthClass=regular" constant="260"/>
                                             </constraint>
                                             <constraint firstItem="5pw-bh-FWF" firstAttribute="top" secondItem="4s9-OT-U7X" secondAttribute="bottom" constant="20" id="AQT-hq-5gQ"/>
@@ -852,7 +852,7 @@ Ann Otto is supposed to haunt the Artist House. She was never happy with Robert 
                                                 <variation key="heightClass=regular-widthClass=regular" constant="180"/>
                                             </constraint>
                                             <constraint firstItem="1FG-wN-VtF" firstAttribute="top" secondItem="bRx-3M-aEM" secondAttribute="bottom" constant="8" id="Tdf-Ie-ONh"/>
-                                            <constraint firstItem="5rB-zj-Hjt" firstAttribute="leading" secondItem="aOV-WO-dBB" secondAttribute="leading" constant="40" id="UtS-Hw-KlY">
+                                            <constraint firstItem="5rB-zj-Hjt" firstAttribute="leading" secondItem="aOV-WO-dBB" secondAttribute="leading" constant="60" id="UtS-Hw-KlY">
                                                 <variation key="heightClass=regular-widthClass=regular" constant="260"/>
                                             </constraint>
                                             <constraint firstAttribute="trailing" secondItem="1FG-wN-VtF" secondAttribute="trailing" id="VFP-VI-wnp">
@@ -901,7 +901,7 @@ Ann Otto is supposed to haunt the Artist House. She was never happy with Robert 
                                 </constraints>
                             </scrollView>
                         </subviews>
-                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor" cocoaTouchSystemColor="whiteColor"/>
                         <constraints>
                             <constraint firstItem="efN-dO-ttk" firstAttribute="bottom" secondItem="MDC-6m-Ug5" secondAttribute="bottom" id="Nbe-rY-Gds"/>
                             <constraint firstItem="efN-dO-ttk" firstAttribute="trailing" secondItem="MDC-6m-Ug5" secondAttribute="trailing" id="Rbb-Q3-huT"/>
@@ -1041,7 +1041,7 @@ During remodelling in 1982, a construction crew heard children laughing, then sc
                                                 </variation>
                                             </label>
                                         </subviews>
-                                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor" cocoaTouchSystemColor="whiteColor"/>
                                         <constraints>
                                             <constraint firstAttribute="trailing" secondItem="Kol-Ea-Ckg" secondAttribute="trailing" constant="8" id="8dq-nC-5sH"/>
                                             <constraint firstItem="CJB-cx-BEM" firstAttribute="centerX" secondItem="oyj-bm-IXZ" secondAttribute="centerX" id="AQp-18-PSc"/>
@@ -1106,7 +1106,7 @@ During remodelling in 1982, a construction crew heard children laughing, then sc
                                 </constraints>
                             </scrollView>
                         </subviews>
-                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor" cocoaTouchSystemColor="whiteColor"/>
                         <constraints>
                             <constraint firstItem="oyj-bm-IXZ" firstAttribute="width" secondItem="e2k-am-xXA" secondAttribute="width" id="11b-5g-5EP"/>
                             <constraint firstItem="pwd-Xx-rA2" firstAttribute="top" secondItem="5p7-L3-2Mj" secondAttribute="top" id="LfY-bw-LXI"/>
@@ -1175,7 +1175,7 @@ During remodelling in 1982, a construction crew heard children laughing, then sc
                                                 </connections>
                                             </slider>
                                             <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="St Pauls" translatesAutoresizingMaskIntoConstraints="NO" id="dPV-w6-B7D">
-                                                <rect key="frame" x="0.0" y="56" width="375" height="250.00000000000006"/>
+                                                <rect key="frame" x="0.0" y="56" width="375" height="250"/>
                                                 <constraints>
                                                     <constraint firstAttribute="width" secondItem="dPV-w6-B7D" secondAttribute="height" multiplier="3:2" id="zXa-xJ-gHH"/>
                                                 </constraints>
@@ -1258,7 +1258,7 @@ Even in death, Randolph is protective of his daughter. Now that she’s gone, he
                                                 </variation>
                                             </label>
                                         </subviews>
-                                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor" cocoaTouchSystemColor="whiteColor"/>
                                         <constraints>
                                             <constraint firstItem="bIt-qx-ARg" firstAttribute="centerX" secondItem="EPA-Na-sFt" secondAttribute="centerX" id="0an-Oc-cve"/>
                                             <constraint firstItem="KvE-FE-BSu" firstAttribute="centerX" secondItem="EPA-Na-sFt" secondAttribute="centerX" id="19K-rz-l3k"/>
@@ -1336,7 +1336,7 @@ Even in death, Randolph is protective of his daughter. Now that she’s gone, he
                                 </constraints>
                             </scrollView>
                         </subviews>
-                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor" cocoaTouchSystemColor="whiteColor"/>
                         <constraints>
                             <constraint firstItem="mvr-JL-8QS" firstAttribute="bottom" secondItem="Aj5-0Z-lWn" secondAttribute="bottom" id="6vl-in-NFI"/>
                             <constraint firstItem="mvr-JL-8QS" firstAttribute="trailing" secondItem="Aj5-0Z-lWn" secondAttribute="trailing" id="ai9-IG-mJN"/>
@@ -1480,7 +1480,7 @@ Upstairs, footsteps can be heard when no one is there... furniture is moved arou
                                                 </variation>
                                             </label>
                                         </subviews>
-                                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor" cocoaTouchSystemColor="whiteColor"/>
                                         <constraints>
                                             <constraint firstItem="dMN-BI-OTG" firstAttribute="centerX" secondItem="Q2L-2d-VnJ" secondAttribute="centerX" id="0ag-UO-9bJ"/>
                                             <constraint firstAttribute="trailing" secondItem="ErZ-eF-dQZ" secondAttribute="trailing" id="3fR-8M-4zG">
@@ -1548,7 +1548,7 @@ Upstairs, footsteps can be heard when no one is there... furniture is moved arou
                                 </constraints>
                             </scrollView>
                         </subviews>
-                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor" cocoaTouchSystemColor="whiteColor"/>
                         <constraints>
                             <constraint firstItem="Q2L-2d-VnJ" firstAttribute="width" secondItem="OzI-Lu-z4d" secondAttribute="width" id="6e4-YW-HD1"/>
                             <constraint firstItem="afC-Du-UwK" firstAttribute="trailing" secondItem="bHm-OX-TFx" secondAttribute="trailing" id="95o-wp-U8O"/>
@@ -1704,7 +1704,7 @@ According to witnesses, the ghost of Hemingway is dressed in Bermudas, loafers, 
                                                 </variation>
                                             </label>
                                         </subviews>
-                                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor" cocoaTouchSystemColor="whiteColor"/>
                                         <constraints>
                                             <constraint firstItem="XnW-VG-xLJ" firstAttribute="top" secondItem="TpE-f4-JBc" secondAttribute="bottom" constant="20" id="2JD-5V-O8o"/>
                                             <constraint firstItem="AhR-1A-E7E" firstAttribute="leading" secondItem="Il0-EH-te4" secondAttribute="leading" constant="10" id="7je-5W-8G2">
@@ -1782,7 +1782,7 @@ According to witnesses, the ghost of Hemingway is dressed in Bermudas, loafers, 
                                 </constraints>
                             </scrollView>
                         </subviews>
-                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor" cocoaTouchSystemColor="whiteColor"/>
                         <constraints>
                             <constraint firstItem="lcn-XK-vAq" firstAttribute="bottom" secondItem="umD-7e-BVa" secondAttribute="bottom" id="HQU-wt-m40"/>
                             <constraint firstItem="lcn-XK-vAq" firstAttribute="trailing" secondItem="umD-7e-BVa" secondAttribute="trailing" id="ag2-yO-irf"/>
@@ -1953,7 +1953,7 @@ This woman’s tormented spirit still haunts Captain Tony’s. She roams the poo
                                                 </variation>
                                             </label>
                                         </subviews>
-                                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor" cocoaTouchSystemColor="whiteColor"/>
                                         <constraints>
                                             <constraint firstItem="BVX-kD-Y5x" firstAttribute="centerX" secondItem="BKy-hr-WWY" secondAttribute="centerX" id="0HB-ZO-ihk"/>
                                             <constraint firstItem="XWg-kT-tnv" firstAttribute="top" secondItem="qMi-jc-gP9" secondAttribute="bottom" constant="20" id="2Ya-xh-pGC"/>
@@ -2034,7 +2034,7 @@ This woman’s tormented spirit still haunts Captain Tony’s. She roams the poo
                                 </constraints>
                             </scrollView>
                         </subviews>
-                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor" cocoaTouchSystemColor="whiteColor"/>
                         <constraints>
                             <constraint firstItem="T2l-Gd-0hQ" firstAttribute="bottom" secondItem="q4Y-cj-oFE" secondAttribute="bottom" id="1sk-fD-0Fk"/>
                             <constraint firstItem="T2l-Gd-0hQ" firstAttribute="top" secondItem="q4Y-cj-oFE" secondAttribute="top" id="EOp-p5-z0a"/>
@@ -2103,16 +2103,16 @@ This woman’s tormented spirit still haunts Captain Tony’s. She roams the poo
                                                 </connections>
                                             </slider>
                                             <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Dean Lopez" translatesAutoresizingMaskIntoConstraints="NO" id="EX6-EG-iXl">
-                                                <rect key="frame" x="0.0" y="56" width="375" height="250.00000000000006"/>
+                                                <rect key="frame" x="0.0" y="56" width="375" height="250"/>
                                                 <constraints>
                                                     <constraint firstAttribute="width" secondItem="EX6-EG-iXl" secondAttribute="height" multiplier="3:2" id="PBd-yT-pzp"/>
                                                 </constraints>
                                             </imageView>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Jbu-hI-whw">
                                                 <rect key="frame" x="8" y="326" width="359" height="304.5"/>
-                                                <mutableString key="text">This funeral home has an especially compelling, gruesome history. It is here where the body of Elena Milagro de Hoyos Mesa was kept on display. For several months in 1940, her dead body attracted thousands of visitors here.
+                                                <string key="text">This funeral home has an especially compelling, gruesome history. It is here where the body of Elena Milagro de Hoyos Mesa was kept on display. For several months in 1940, her dead body attracted thousands of visitors here.
 
-Poor Elena. Her life was a short, tragic one: she died of tuberculosis in 1931, at the tender age of 23. It’s the years after her death, though, that are even more alarming... Elena had had an admirer. He was 54 year-old Carl Tanzler, a German who moved to Florida then abandoned his wife and two daughters when he met Elena in Key West. </mutableString>
+Poor Elena. Her life was a short, tragic one: she died of tuberculosis in 1931, at the tender age of 23. It’s the years after her death, though, that are even more alarming... Elena had had an admirer. He was 54 year-old Carl Tanzler, a German who moved to Florida then abandoned his wife and two daughters when he met Elena in Key West. </string>
                                                 <fontDescription key="fontDescription" type="system" pointSize="17"/>
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
@@ -2226,7 +2226,7 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                                                 </variation>
                                             </label>
                                         </subviews>
-                                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor" cocoaTouchSystemColor="whiteColor"/>
                                         <constraints>
                                             <constraint firstItem="scN-u5-ZsX" firstAttribute="top" secondItem="EtV-S3-RZt" secondAttribute="bottom" constant="20" id="1C6-3p-E6O"/>
                                             <constraint firstItem="rUX-uQ-iYp" firstAttribute="leading" secondItem="dgb-Eh-Uk1" secondAttribute="trailing" constant="8" id="2Me-LN-tpD"/>
@@ -2320,7 +2320,7 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                                 </constraints>
                             </scrollView>
                         </subviews>
-                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor" cocoaTouchSystemColor="whiteColor"/>
                         <constraints>
                             <constraint firstItem="1Yh-NE-xb4" firstAttribute="trailing" secondItem="cWH-Z5-Hly" secondAttribute="trailing" id="4Wv-HF-rDt"/>
                             <constraint firstItem="MvK-cn-uZt" firstAttribute="width" secondItem="Mu2-SO-5Bv" secondAttribute="width" id="Ed8-95-TAo"/>
@@ -2509,7 +2509,7 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                                                 </variation>
                                             </label>
                                         </subviews>
-                                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor" cocoaTouchSystemColor="whiteColor"/>
                                         <constraints>
                                             <constraint firstAttribute="trailing" secondItem="7rZ-zP-UnJ" secondAttribute="trailing" constant="15" id="4cs-Or-8tC"/>
                                             <constraint firstItem="pN8-e5-eBd" firstAttribute="top" secondItem="n8h-3B-TqC" secondAttribute="bottom" constant="20" id="5x7-PW-FIs"/>
@@ -2541,7 +2541,7 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                                 </constraints>
                             </scrollView>
                         </subviews>
-                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor" cocoaTouchSystemColor="whiteColor"/>
                         <constraints>
                             <constraint firstItem="f7A-aI-ibh" firstAttribute="width" secondItem="hlN-xZ-RgB" secondAttribute="width" id="0R3-Qe-Iad"/>
                             <constraint firstItem="y2K-Zz-un1" firstAttribute="trailing" secondItem="8Vm-T7-1v7" secondAttribute="trailing" id="T7W-nM-wVt"/>
@@ -3210,7 +3210,7 @@ Copyright 2019</string>
                                                 </variation>
                                             </label>
                                         </subviews>
-                                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor" cocoaTouchSystemColor="whiteColor"/>
                                         <constraints>
                                             <constraint firstItem="mSX-6n-2Io" firstAttribute="leading" secondItem="qck-yL-6DU" secondAttribute="leading" constant="80" id="054-1c-4wa">
                                                 <variation key="heightClass=regular-widthClass=regular" constant="300"/>
@@ -3249,7 +3249,7 @@ Copyright 2019</string>
                                 </constraints>
                             </scrollView>
                         </subviews>
-                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor" cocoaTouchSystemColor="whiteColor"/>
                         <constraints>
                             <constraint firstItem="8an-VZ-pXh" firstAttribute="top" secondItem="r9E-oh-nO8" secondAttribute="top" id="4vV-hH-vGA"/>
                             <constraint firstItem="8an-VZ-pXh" firstAttribute="trailing" secondItem="r9E-oh-nO8" secondAttribute="trailing" id="N5H-uM-1gS"/>
@@ -3310,7 +3310,7 @@ Ernest Hemingway's house at 907 Whitehead is a museum. Open 9-5 daily. Paid admi
                                                 </variation>
                                             </label>
                                         </subviews>
-                                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor" cocoaTouchSystemColor="whiteColor"/>
                                         <constraints>
                                             <constraint firstAttribute="height" constant="900" id="8O3-VX-lqC"/>
                                             <constraint firstItem="iCX-I8-TPb" firstAttribute="leading" secondItem="IrO-Bl-uHh" secondAttribute="leading" constant="8" id="DEV-lW-zog"/>
@@ -3322,6 +3322,7 @@ Ernest Hemingway's house at 907 Whitehead is a museum. Open 9-5 daily. Paid admi
                                         </constraints>
                                     </view>
                                 </subviews>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor" cocoaTouchSystemColor="whiteColor"/>
                                 <constraints>
                                     <constraint firstItem="IrO-Bl-uHh" firstAttribute="top" secondItem="gxS-bB-Ehu" secondAttribute="top" id="Dfy-yZ-Q6s"/>
                                     <constraint firstAttribute="trailing" secondItem="IrO-Bl-uHh" secondAttribute="trailing" id="NPC-vm-PZ0"/>
@@ -3330,7 +3331,7 @@ Ernest Hemingway's house at 907 Whitehead is a museum. Open 9-5 daily. Paid admi
                                 </constraints>
                             </scrollView>
                         </subviews>
-                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor" cocoaTouchSystemColor="whiteColor"/>
                         <constraints>
                             <constraint firstItem="gxS-bB-Ehu" firstAttribute="leading" secondItem="pbh-r2-Qgi" secondAttribute="leading" id="6VF-fH-x0I"/>
                             <constraint firstItem="gxS-bB-Ehu" firstAttribute="bottom" secondItem="pbh-r2-Qgi" secondAttribute="bottom" id="8wz-5T-tOi"/>

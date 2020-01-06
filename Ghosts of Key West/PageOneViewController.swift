@@ -38,6 +38,14 @@ class PageOneViewController: UIViewController {
     @IBAction func play(_ sender: Any) {
         audioPlayer.play()
     }
+        
+      // Alternate, to toggle play and pause-
+      //  if (audioPlayer.isPlaying) {
+      //      audioPlayer.pause() }
+      //  else {
+      //      audioPlayer.play() }
+            
+    
     
     @IBAction func pause(_ sender: Any) {
         audioPlayer.pause()
