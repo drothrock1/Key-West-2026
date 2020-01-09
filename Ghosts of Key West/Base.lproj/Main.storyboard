@@ -19,84 +19,78 @@
                             <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="launch" translatesAutoresizingMaskIntoConstraints="NO" id="SnA-K0-OUC">
                                 <rect key="frame" x="0.0" y="44" width="375" height="574"/>
                             </imageView>
-                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="top" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="9jb-LY-nN1">
-                                <rect key="frame" x="10" y="84" width="226" height="227"/>
-                                <subviews>
-                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="8za-se-JEE">
-                                        <rect key="frame" x="0.0" y="0.0" width="226" height="39"/>
-                                        <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="22"/>
-                                        <state key="normal" title="Start Tour - Map View  ">
-                                            <color key="titleColor" cocoaTouchSystemColor="darkTextColor"/>
-                                        </state>
-                                        <variation key="heightClass=regular-widthClass=regular">
-                                            <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="32"/>
-                                        </variation>
-                                        <connections>
-                                            <segue destination="8rJ-Kc-sve" kind="show" id="viq-vr-aeG"/>
-                                        </connections>
-                                    </button>
-                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="XCU-rc-oaB">
-                                        <rect key="frame" x="0.0" y="47" width="223" height="39"/>
-                                        <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="22"/>
-                                        <state key="normal" title="Start Tour - List View   ">
-                                            <color key="titleColor" cocoaTouchSystemColor="darkTextColor"/>
-                                        </state>
-                                        <variation key="heightClass=regular-widthClass=regular">
-                                            <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="32"/>
-                                        </variation>
-                                        <connections>
-                                            <segue destination="W0y-qB-dyt" kind="show" id="hQ8-jj-wIp"/>
-                                        </connections>
-                                    </button>
-                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="XP5-j9-l2r">
-                                        <rect key="frame" x="0.0" y="94" width="214" height="39"/>
-                                        <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="22"/>
-                                        <state key="normal" title="Tips &amp; General Info     ">
-                                            <color key="titleColor" cocoaTouchSystemColor="darkTextColor"/>
-                                        </state>
-                                        <variation key="heightClass=regular-widthClass=regular">
-                                            <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="32"/>
-                                        </variation>
-                                        <connections>
-                                            <segue destination="7Zy-Wj-s3N" kind="show" id="0gm-B8-4WB"/>
-                                        </connections>
-                                    </button>
-                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="e51-qq-saN">
-                                        <rect key="frame" x="0.0" y="141" width="128" height="39"/>
-                                        <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="22"/>
-                                        <state key="normal" title="Help                 ">
-                                            <color key="titleColor" cocoaTouchSystemColor="darkTextColor"/>
-                                        </state>
-                                        <variation key="heightClass=regular-widthClass=regular">
-                                            <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="32"/>
-                                        </variation>
-                                        <connections>
-                                            <segue destination="647-0H-5hb" kind="show" id="JfO-9c-3Bb"/>
-                                        </connections>
-                                    </button>
-                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="eA8-la-ojF">
-                                        <rect key="frame" x="0.0" y="188" width="123" height="39"/>
-                                        <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="22"/>
-                                        <state key="normal" title="About             ">
-                                            <color key="titleColor" cocoaTouchSystemColor="darkTextColor"/>
-                                        </state>
-                                        <variation key="heightClass=regular-widthClass=regular">
-                                            <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="32"/>
-                                        </variation>
-                                        <connections>
-                                            <segue destination="dLZ-Eh-UPM" kind="show" id="Gt1-Ys-D1j"/>
-                                        </connections>
-                                    </button>
-                                </subviews>
-                            </stackView>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="IZN-jx-Dnk">
+                                <rect key="frame" x="0.0" y="74" width="375" height="50"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="375" id="CKN-D7-Q9b"/>
+                                    <constraint firstAttribute="height" constant="50" id="uun-9Y-ELW"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="21"/>
+                                <inset key="titleEdgeInsets" minX="20" minY="0.0" maxX="0.0" maxY="0.0"/>
+                                <inset key="imageEdgeInsets" minX="4" minY="0.0" maxX="0.0" maxY="0.0"/>
+                                <state key="normal" title="Map View" image="map">
+                                    <color key="titleColor" cocoaTouchSystemColor="darkTextColor"/>
+                                </state>
+                                <variation key="heightClass=regular-widthClass=regular">
+                                    <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="25"/>
+                                </variation>
+                                <connections>
+                                    <segue destination="8rJ-Kc-sve" kind="show" id="eNp-kH-Wbe"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="DgM-dZ-1gR">
+                                <rect key="frame" x="0.0" y="124" width="375" height="50"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="375" id="AUU-rx-NBX"/>
+                                    <constraint firstAttribute="height" constant="50" id="Vjr-42-RRj"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="21"/>
+                                <inset key="titleEdgeInsets" minX="20" minY="0.0" maxX="0.0" maxY="0.0"/>
+                                <inset key="imageEdgeInsets" minX="4" minY="0.0" maxX="0.0" maxY="0.0"/>
+                                <state key="normal" title="List View" image="list">
+                                    <color key="titleColor" cocoaTouchSystemColor="darkTextColor"/>
+                                </state>
+                                <variation key="heightClass=regular-widthClass=regular">
+                                    <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="25"/>
+                                </variation>
+                                <connections>
+                                    <segue destination="W0y-qB-dyt" kind="show" id="hxI-Bc-mjS"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="tCo-Cd-OH0">
+                                <rect key="frame" x="0.0" y="174" width="375" height="50"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="375" id="Xen-Sj-3lr"/>
+                                    <constraint firstAttribute="height" constant="50" id="sLo-bg-a8V"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="21"/>
+                                <inset key="titleEdgeInsets" minX="20" minY="0.0" maxX="0.0" maxY="0.0"/>
+                                <inset key="imageEdgeInsets" minX="4" minY="0.0" maxX="0.0" maxY="0.0"/>
+                                <state key="normal" title="General Info" image="info">
+                                    <color key="titleColor" cocoaTouchSystemColor="darkTextColor"/>
+                                </state>
+                                <variation key="heightClass=regular-widthClass=regular">
+                                    <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="25"/>
+                                </variation>
+                                <connections>
+                                    <segue destination="7Zy-Wj-s3N" kind="show" id="g5p-S7-oem"/>
+                                </connections>
+                            </button>
                         </subviews>
                         <color key="backgroundColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
                         <constraints>
-                            <constraint firstItem="9jb-LY-nN1" firstAttribute="leading" secondItem="PQr-Ze-W5v" secondAttribute="leading" constant="10" id="4uP-Ci-Yle"/>
+                            <constraint firstItem="IZN-jx-Dnk" firstAttribute="leading" secondItem="PQr-Ze-W5v" secondAttribute="leading" id="1eQ-Bv-Wmz"/>
                             <constraint firstItem="SnA-K0-OUC" firstAttribute="bottom" secondItem="PQr-Ze-W5v" secondAttribute="bottom" id="8tm-xQ-OTJ"/>
-                            <constraint firstItem="9jb-LY-nN1" firstAttribute="top" secondItem="PQr-Ze-W5v" secondAttribute="top" constant="40" id="asQ-QF-ljN"/>
+                            <constraint firstItem="IZN-jx-Dnk" firstAttribute="top" secondItem="PQr-Ze-W5v" secondAttribute="top" constant="30" id="LLV-7W-aLl"/>
+                            <constraint firstItem="tCo-Cd-OH0" firstAttribute="leading" secondItem="PQr-Ze-W5v" secondAttribute="leading" id="PVf-OB-yyL"/>
+                            <constraint firstItem="PQr-Ze-W5v" firstAttribute="trailing" secondItem="tCo-Cd-OH0" secondAttribute="trailing" id="U6g-tQ-WLd"/>
                             <constraint firstItem="SnA-K0-OUC" firstAttribute="top" secondItem="PQr-Ze-W5v" secondAttribute="top" id="bCm-oq-pPc"/>
+                            <constraint firstItem="DgM-dZ-1gR" firstAttribute="top" secondItem="IZN-jx-Dnk" secondAttribute="bottom" id="kFG-kh-qHt"/>
+                            <constraint firstItem="tCo-Cd-OH0" firstAttribute="top" secondItem="DgM-dZ-1gR" secondAttribute="bottom" id="kdo-b7-LYX"/>
+                            <constraint firstItem="DgM-dZ-1gR" firstAttribute="leading" secondItem="PQr-Ze-W5v" secondAttribute="leading" id="kem-Eh-Gsr"/>
                             <constraint firstItem="SnA-K0-OUC" firstAttribute="trailing" secondItem="PQr-Ze-W5v" secondAttribute="trailing" id="nYQ-gy-7VK"/>
+                            <constraint firstItem="PQr-Ze-W5v" firstAttribute="trailing" secondItem="DgM-dZ-1gR" secondAttribute="trailing" id="wDI-Oy-ZEc"/>
+                            <constraint firstItem="IZN-jx-Dnk" firstAttribute="trailing" secondItem="PQr-Ze-W5v" secondAttribute="trailing" id="xCn-xQ-Zf5"/>
                             <constraint firstItem="SnA-K0-OUC" firstAttribute="leading" secondItem="PQr-Ze-W5v" secondAttribute="leading" id="xWk-HF-dUq"/>
                         </constraints>
                         <viewLayoutGuide key="safeArea" id="PQr-Ze-W5v"/>
@@ -105,7 +99,7 @@
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="W5J-7L-Pyd" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="1688.8" y="-320.68965517241384"/>
+            <point key="canvasLocation" x="870" y="-760"/>
         </scene>
         <!--La Concha Hotel-->
         <scene sceneID="yuI-v7-c3d">
@@ -127,8 +121,11 @@
                                                     <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="50" id="QJ8-fk-8Bo"/>
                                                     <constraint firstAttribute="height" constant="40" id="VdY-fr-VZf"/>
                                                 </constraints>
-                                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="18"/>
                                                 <state key="normal" title="Play"/>
+                                                <variation key="heightClass=regular-widthClass=regular">
+                                                    <fontDescription key="fontDescription" type="system" pointSize="21"/>
+                                                </variation>
                                                 <connections>
                                                     <action selector="play:" destination="ACe-7g-F2x" eventType="touchUpInside" id="TJb-xs-L9F"/>
                                                 </connections>
@@ -139,8 +136,11 @@
                                                     <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="50" id="I2p-lN-Yga"/>
                                                     <constraint firstAttribute="height" constant="40" id="aqO-CS-Dds"/>
                                                 </constraints>
-                                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="18"/>
                                                 <state key="normal" title="Pause"/>
+                                                <variation key="heightClass=regular-widthClass=regular">
+                                                    <fontDescription key="fontDescription" type="system" pointSize="21"/>
+                                                </variation>
                                                 <connections>
                                                     <action selector="pause:" destination="ACe-7g-F2x" eventType="touchUpInside" id="lyS-FU-njz"/>
                                                 </connections>
@@ -173,7 +173,7 @@ The elevator had dinged, the outer door had opened, but the elevator car itself 
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                                 <variation key="heightClass=regular-widthClass=regular">
-                                                    <fontDescription key="fontDescription" type="system" pointSize="25"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="21"/>
                                                 </variation>
                                             </label>
                                             <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="La Concha inside" translatesAutoresizingMaskIntoConstraints="NO" id="jJf-rf-gG4">
@@ -201,7 +201,7 @@ The videotape survived – capturing flailing arms, screaming, and rushing wind 
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                                 <variation key="heightClass=regular-widthClass=regular">
-                                                    <fontDescription key="fontDescription" type="system" pointSize="25"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="21"/>
                                                 </variation>
                                             </label>
                                             <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Sunset" translatesAutoresizingMaskIntoConstraints="NO" id="Q7s-gn-A86">
@@ -225,7 +225,7 @@ Authorities are quick to respond, even though they know it may just be a ghost. 
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                                 <variation key="heightClass=regular-widthClass=regular">
-                                                    <fontDescription key="fontDescription" type="system" pointSize="25"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="21"/>
                                                 </variation>
                                             </label>
                                             <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="View from La Concha" translatesAutoresizingMaskIntoConstraints="NO" id="qen-5a-f7n">
@@ -247,7 +247,7 @@ Authorities are quick to respond, even though they know it may just be a ghost. 
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                                 <variation key="heightClass=regular-widthClass=regular">
-                                                    <fontDescription key="fontDescription" type="italicSystem" pointSize="25"/>
+                                                    <fontDescription key="fontDescription" type="italicSystem" pointSize="21"/>
                                                 </variation>
                                             </label>
                                         </subviews>
@@ -278,7 +278,7 @@ Authorities are quick to respond, even though they know it may just be a ghost. 
                                             <constraint firstItem="bQV-aD-AbY" firstAttribute="top" secondItem="jJf-rf-gG4" secondAttribute="bottom" id="R6U-6W-GLf"/>
                                             <constraint firstItem="RvY-kb-ffm" firstAttribute="leading" secondItem="6up-hT-IEi" secondAttribute="trailing" constant="8" id="RGn-zD-iyD"/>
                                             <constraint firstAttribute="height" constant="3100" id="RmS-yV-6dh">
-                                                <variation key="heightClass=regular-widthClass=regular" constant="4000"/>
+                                                <variation key="heightClass=regular-widthClass=regular" constant="3300"/>
                                             </constraint>
                                             <constraint firstItem="bQV-aD-AbY" firstAttribute="centerX" secondItem="s6w-O8-r2R" secondAttribute="centerX" id="RyF-bT-t8Q"/>
                                             <constraint firstItem="qen-5a-f7n" firstAttribute="top" secondItem="LuM-x2-NKA" secondAttribute="bottom" constant="20" id="Skf-yl-5YA"/>
@@ -339,6 +339,7 @@ Authorities are quick to respond, even though they know it may just be a ghost. 
                         </constraints>
                         <viewLayoutGuide key="safeArea" id="7Tf-cD-ZNB"/>
                     </view>
+                    <navigationItem key="navigationItem" title="La Concha Hotel" id="h21-tD-U1g"/>
                     <size key="freeformSize" width="375" height="3200"/>
                     <connections>
                         <outlet property="pause" destination="EDk-h9-cQ0" id="sKg-rQ-F9b"/>
@@ -348,7 +349,7 @@ Authorities are quick to respond, even though they know it may just be a ghost. 
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="Fxv-2H-Rl2" userLabel="First Responder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="2378" y="809"/>
+            <point key="canvasLocation" x="2714" y="567"/>
         </scene>
         <!--Key West Cemetery-->
         <scene sceneID="BW9-8H-lh2">
@@ -370,8 +371,11 @@ Authorities are quick to respond, even though they know it may just be a ghost. 
                                                     <constraint firstAttribute="height" constant="40" id="bmM-DY-GSQ"/>
                                                     <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="50" id="ye6-UW-Tsn"/>
                                                 </constraints>
-                                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="18"/>
                                                 <state key="normal" title="Play"/>
+                                                <variation key="heightClass=regular-widthClass=regular">
+                                                    <fontDescription key="fontDescription" type="system" pointSize="21"/>
+                                                </variation>
                                                 <connections>
                                                     <action selector="play:" destination="tOD-fb-ehW" eventType="touchUpInside" id="POC-pp-Uw7"/>
                                                 </connections>
@@ -382,8 +386,11 @@ Authorities are quick to respond, even though they know it may just be a ghost. 
                                                     <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="50" id="Hcb-NX-ODp"/>
                                                     <constraint firstAttribute="height" constant="40" id="jh0-K0-PMm"/>
                                                 </constraints>
-                                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="18"/>
                                                 <state key="normal" title="Pause"/>
+                                                <variation key="heightClass=regular-widthClass=regular">
+                                                    <fontDescription key="fontDescription" type="system" pointSize="21"/>
+                                                </variation>
                                                 <connections>
                                                     <action selector="pause:" destination="tOD-fb-ehW" eventType="touchUpInside" id="2X0-cr-TDt"/>
                                                 </connections>
@@ -412,7 +419,7 @@ For instance, the marker on B. P. “Pearl” Robert’s grave states “I told 
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                                 <variation key="heightClass=regular-widthClass=regular">
-                                                    <fontDescription key="fontDescription" type="system" pointSize="25"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="21"/>
                                                 </variation>
                                             </label>
                                             <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="I told you" translatesAutoresizingMaskIntoConstraints="NO" id="xxP-IN-JCW">
@@ -440,7 +447,7 @@ For instance, the marker on B. P. “Pearl” Robert’s grave states “I told 
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                                 <variation key="heightClass=regular-widthClass=regular">
-                                                    <fontDescription key="fontDescription" type="system" pointSize="25"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="21"/>
                                                 </variation>
                                             </label>
                                             <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Romer grave" translatesAutoresizingMaskIntoConstraints="NO" id="cQd-0g-mQv">
@@ -464,7 +471,7 @@ Over 100,000 people are buried in these few acres. In fact, in Key West the dead
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                                 <variation key="heightClass=regular-widthClass=regular">
-                                                    <fontDescription key="fontDescription" type="system" pointSize="25"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="21"/>
                                                 </variation>
                                             </label>
                                             <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Maine crew" translatesAutoresizingMaskIntoConstraints="NO" id="rfe-q7-afv">
@@ -488,7 +495,7 @@ The most often sighted apparition in this cemetery, though, is that of an elderl
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                                 <variation key="heightClass=regular-widthClass=regular">
-                                                    <fontDescription key="fontDescription" type="system" pointSize="25"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="21"/>
                                                 </variation>
                                             </label>
                                             <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Angel" translatesAutoresizingMaskIntoConstraints="NO" id="p3S-nm-2c0">
@@ -510,7 +517,7 @@ The most often sighted apparition in this cemetery, though, is that of an elderl
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                                 <variation key="heightClass=regular-widthClass=regular">
-                                                    <fontDescription key="fontDescription" type="italicSystem" pointSize="25"/>
+                                                    <fontDescription key="fontDescription" type="italicSystem" pointSize="21"/>
                                                 </variation>
                                             </label>
                                         </subviews>
@@ -571,7 +578,7 @@ The most often sighted apparition in this cemetery, though, is that of an elderl
                                             <constraint firstItem="8DM-AD-fq6" firstAttribute="leading" secondItem="NZC-na-P1c" secondAttribute="leading" constant="8" id="eA9-Vc-Sss"/>
                                             <constraint firstItem="fII-rM-cUf" firstAttribute="leading" secondItem="NZC-na-P1c" secondAttribute="leading" constant="8" id="euK-rW-lir"/>
                                             <constraint firstAttribute="height" constant="3800" id="fbV-aa-61f">
-                                                <variation key="heightClass=regular-widthClass=regular" constant="4900"/>
+                                                <variation key="heightClass=regular-widthClass=regular" constant="4500"/>
                                             </constraint>
                                             <constraint firstItem="7uj-x1-YfP" firstAttribute="top" secondItem="hXN-vg-whM" secondAttribute="bottom" constant="8" id="h4p-hM-CTg"/>
                                             <constraint firstItem="7uj-x1-YfP" firstAttribute="leading" secondItem="NZC-na-P1c" secondAttribute="leading" id="h8k-h2-D1r">
@@ -624,6 +631,7 @@ The most often sighted apparition in this cemetery, though, is that of an elderl
                         </constraints>
                         <viewLayoutGuide key="safeArea" id="7Zd-Cs-cml"/>
                     </view>
+                    <navigationItem key="navigationItem" title="Key West Cemetery" id="C5Q-bY-COH"/>
                     <size key="freeformSize" width="375" height="3800"/>
                     <connections>
                         <outlet property="pause" destination="2NR-G0-H8T" id="xP6-Vm-Esr"/>
@@ -633,7 +641,7 @@ The most often sighted apparition in this cemetery, though, is that of an elderl
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="I9Z-B7-o2W" userLabel="First Responder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="3084" y="1079"/>
+            <point key="canvasLocation" x="3482" y="837"/>
         </scene>
         <!--The Artist House-->
         <scene sceneID="OdG-aL-vGW">
@@ -655,8 +663,11 @@ The most often sighted apparition in this cemetery, though, is that of an elderl
                                                     <constraint firstAttribute="height" constant="40" id="QcO-QU-RWa"/>
                                                     <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="50" id="b1e-py-mc1"/>
                                                 </constraints>
-                                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="18"/>
                                                 <state key="normal" title="Play"/>
+                                                <variation key="heightClass=regular-widthClass=regular">
+                                                    <fontDescription key="fontDescription" type="system" pointSize="21"/>
+                                                </variation>
                                                 <connections>
                                                     <action selector="play:" destination="Ezi-Py-CFB" eventType="touchUpInside" id="Ik2-RE-wIm"/>
                                                 </connections>
@@ -667,8 +678,11 @@ The most often sighted apparition in this cemetery, though, is that of an elderl
                                                     <constraint firstAttribute="height" constant="40" id="MrO-lc-veC"/>
                                                     <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="50" id="hin-aP-Ntr"/>
                                                 </constraints>
-                                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="18"/>
                                                 <state key="normal" title="Pause"/>
+                                                <variation key="heightClass=regular-widthClass=regular">
+                                                    <fontDescription key="fontDescription" type="system" pointSize="21"/>
+                                                </variation>
                                                 <connections>
                                                     <action selector="pause:" destination="Ezi-Py-CFB" eventType="touchUpInside" id="CfD-Cj-P6N"/>
                                                 </connections>
@@ -697,7 +711,7 @@ The doll was made to look like Gene, with human hair (possibly his) and eerie bu
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                                 <variation key="heightClass=regular-widthClass=regular">
-                                                    <fontDescription key="fontDescription" type="system" pointSize="25"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="21"/>
                                                 </variation>
                                             </label>
                                             <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Robert the doll" translatesAutoresizingMaskIntoConstraints="NO" id="RwQ-13-pON">
@@ -721,7 +735,7 @@ Giggling was heard from the attic playroom when it ought to have been empty. Oth
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                                 <variation key="heightClass=regular-widthClass=regular">
-                                                    <fontDescription key="fontDescription" type="system" pointSize="25"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="21"/>
                                                 </variation>
                                             </label>
                                             <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Gene Otto" translatesAutoresizingMaskIntoConstraints="NO" id="5rB-zj-Hjt">
@@ -747,7 +761,7 @@ Gene’s wife Ann never liked the doll, and after Gene died she locked Robert th
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                                 <variation key="heightClass=regular-widthClass=regular">
-                                                    <fontDescription key="fontDescription" type="system" pointSize="25"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="21"/>
                                                 </variation>
                                             </label>
                                             <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="attic" translatesAutoresizingMaskIntoConstraints="NO" id="kBL-c3-Bod">
@@ -771,7 +785,7 @@ Now, Robert the Doll lives at the Fort East Martello Museum near the Key West ai
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                                 <variation key="heightClass=regular-widthClass=regular">
-                                                    <fontDescription key="fontDescription" type="system" pointSize="25"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="21"/>
                                                 </variation>
                                             </label>
                                             <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Robert" translatesAutoresizingMaskIntoConstraints="NO" id="5aK-fP-fqS">
@@ -795,7 +809,7 @@ Ann Otto is supposed to haunt the Artist House. She was never happy with Robert 
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                                 <variation key="heightClass=regular-widthClass=regular">
-                                                    <fontDescription key="fontDescription" type="system" pointSize="25"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="21"/>
                                                 </variation>
                                             </label>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Directions: Continue on Eaton, and the Key West Theater is on the left. " textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="n7R-Qr-sBy">
@@ -804,7 +818,7 @@ Ann Otto is supposed to haunt the Artist House. She was never happy with Robert 
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                                 <variation key="heightClass=regular-widthClass=regular">
-                                                    <fontDescription key="fontDescription" type="italicSystem" pointSize="25"/>
+                                                    <fontDescription key="fontDescription" type="italicSystem" pointSize="21"/>
                                                 </variation>
                                             </label>
                                         </subviews>
@@ -876,7 +890,7 @@ Ann Otto is supposed to haunt the Artist House. She was never happy with Robert 
                                             <constraint firstItem="bRx-3M-aEM" firstAttribute="leading" secondItem="aOV-WO-dBB" secondAttribute="leading" constant="8" id="mUB-ZV-NIn"/>
                                             <constraint firstAttribute="trailing" secondItem="v2B-j1-V3X" secondAttribute="trailing" constant="8" id="pX9-ZG-DTe"/>
                                             <constraint firstAttribute="height" constant="3700" id="r0d-4i-aNb">
-                                                <variation key="heightClass=regular-widthClass=regular" constant="4700"/>
+                                                <variation key="heightClass=regular-widthClass=regular" constant="4200"/>
                                             </constraint>
                                             <constraint firstItem="bRx-3M-aEM" firstAttribute="top" secondItem="aOV-WO-dBB" secondAttribute="top" constant="8" id="rTJ-f1-VQy"/>
                                             <constraint firstItem="XwT-k4-z9V" firstAttribute="top" secondItem="5rB-zj-Hjt" secondAttribute="bottom" id="rmd-SH-PGh"/>
@@ -911,6 +925,7 @@ Ann Otto is supposed to haunt the Artist House. She was never happy with Robert 
                         </constraints>
                         <viewLayoutGuide key="safeArea" id="MDC-6m-Ug5"/>
                     </view>
+                    <navigationItem key="navigationItem" title="The Artist House" id="Hvd-jR-BFX"/>
                     <size key="freeformSize" width="375" height="3700"/>
                     <connections>
                         <outlet property="pause" destination="v2B-j1-V3X" id="uoL-m5-VUX"/>
@@ -920,7 +935,7 @@ Ann Otto is supposed to haunt the Artist House. She was never happy with Robert 
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="bBP-Qe-IYb" userLabel="First Responder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="4469.6000000000004" y="982.30884557721151"/>
+            <point key="canvasLocation" x="4967" y="810"/>
         </scene>
         <!--Key West Theater-->
         <scene sceneID="mRv-Dn-pFw">
@@ -942,8 +957,11 @@ Ann Otto is supposed to haunt the Artist House. She was never happy with Robert 
                                                     <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="50" id="Bex-3d-GsQ"/>
                                                     <constraint firstAttribute="height" constant="40" id="bZz-mA-Ax3"/>
                                                 </constraints>
-                                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="18"/>
                                                 <state key="normal" title="Play"/>
+                                                <variation key="heightClass=regular-widthClass=regular">
+                                                    <fontDescription key="fontDescription" type="system" pointSize="21"/>
+                                                </variation>
                                                 <connections>
                                                     <action selector="play:" destination="TV6-zo-mHo" eventType="touchUpInside" id="H0y-Zl-zAQ"/>
                                                 </connections>
@@ -954,8 +972,11 @@ Ann Otto is supposed to haunt the Artist House. She was never happy with Robert 
                                                     <constraint firstAttribute="height" constant="40" id="Y7g-mZ-RWr"/>
                                                     <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="50" id="ghY-U5-MU1"/>
                                                 </constraints>
-                                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="18"/>
                                                 <state key="normal" title="Pause"/>
+                                                <variation key="heightClass=regular-widthClass=regular">
+                                                    <fontDescription key="fontDescription" type="system" pointSize="21"/>
+                                                </variation>
                                                 <connections>
                                                     <action selector="pause:" destination="TV6-zo-mHo" eventType="touchUpInside" id="h1k-tS-HFH"/>
                                                 </connections>
@@ -982,7 +1003,7 @@ Ann Otto is supposed to haunt the Artist House. She was never happy with Robert 
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                                 <variation key="heightClass=regular-widthClass=regular">
-                                                    <fontDescription key="fontDescription" type="system" pointSize="25"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="21"/>
                                                 </variation>
                                             </label>
                                             <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Truman" translatesAutoresizingMaskIntoConstraints="NO" id="jgh-HL-bKH">
@@ -999,24 +1020,24 @@ Ann Otto is supposed to haunt the Artist House. She was never happy with Robert 
                                             </label>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Muu-1e-ytF">
                                                 <rect key="frame" x="8" y="811.5" width="359" height="913"/>
-                                                <string key="text">The original Baptist church on this site was set on fire in the 1830's. It was a small wooden structure, and quickly burned to the ground. That deadly fire is the source of the haunted activity here today.
+                                                <mutableString key="text">The original Baptist church on this site was set on fire in the 1830's. It was a small wooden structure, and quickly burned to the ground. That deadly fire is the source of the haunted activity here today.
 
 The pastor of St. Paul’s, across the street, found out his wife was having an affair. Not only was she cheating on him - but with a Baptist deacon, in the Baptist church! Though the pastor was normally mild-mannered, he snapped, and flew into a jealous rage.
 
 The pastor followed his wife to the Baptist church and locked her in. He piled papers and old furniture in the hallway and doused them with gasoline. He struck a match and made his escape. Within a couple of minutes the building was engulfed in flames. The pastor’s plan was successful; his revenge taken.
 
-The problem was… the pastor’s wife was teaching Sunday school at the time. Not only did he lock in his wife, but he inadvertently locked in 17 innocent children as well. All of them were burned alive. Later that day, the pastor was lynched by the townspeople and hanged.
+The problem was, the pastor’s wife was teaching Sunday school at the time. Not only did he lock in his wife, but he inadvertently locked in 17 innocent children as well. All of them were burned alive. Later that day, the pastor was lynched by the townspeople and hanged.
 
 Today, visitors hear children playing… children who aren’t there. Sometimes they also hear children screaming. So many people have heard the kids that one of the local ghost tours won’t go near the building anymore.
 
 Walk under the awning, close to the front doors. Do you feel heat, or smell smoke? Tour-goers have felt burning sensations and found actual burns on their skin later.
 
-During remodelling in 1982, a construction crew heard children laughing, then screaming and crying. The crew ran from the building and never returned, even leaving their valuable tools behind.</string>
+During remodelling in 1982, a construction crew heard children laughing, then screaming and crying. The crew ran from the building and never returned, even leaving their valuable tools behind.</mutableString>
                                                 <fontDescription key="fontDescription" type="system" pointSize="17"/>
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                                 <variation key="heightClass=regular-widthClass=regular">
-                                                    <fontDescription key="fontDescription" type="system" pointSize="25"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="21"/>
                                                 </variation>
                                             </label>
                                             <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Key West inside" translatesAutoresizingMaskIntoConstraints="NO" id="jeV-0x-pJj">
@@ -1037,7 +1058,7 @@ During remodelling in 1982, a construction crew heard children laughing, then sc
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                                 <variation key="heightClass=regular-widthClass=regular">
-                                                    <fontDescription key="fontDescription" type="italicSystem" pointSize="25"/>
+                                                    <fontDescription key="fontDescription" type="italicSystem" pointSize="21"/>
                                                 </variation>
                                             </label>
                                         </subviews>
@@ -1069,7 +1090,7 @@ During remodelling in 1982, a construction crew heard children laughing, then sc
                                             <constraint firstItem="CJB-cx-BEM" firstAttribute="leading" secondItem="tOz-C9-dFK" secondAttribute="trailing" constant="8" id="frf-vx-y5O"/>
                                             <constraint firstItem="tOz-C9-dFK" firstAttribute="leading" secondItem="oyj-bm-IXZ" secondAttribute="leading" constant="8" id="h70-wt-jYL"/>
                                             <constraint firstAttribute="height" constant="2300" id="hRI-ZQ-GXs">
-                                                <variation key="heightClass=regular-widthClass=regular" constant="3200"/>
+                                                <variation key="heightClass=regular-widthClass=regular" constant="2700"/>
                                             </constraint>
                                             <constraint firstItem="jgh-HL-bKH" firstAttribute="top" secondItem="DGt-e5-J69" secondAttribute="bottom" constant="20" id="hzC-DI-G91"/>
                                             <constraint firstItem="jgh-HL-bKH" firstAttribute="centerX" secondItem="oyj-bm-IXZ" secondAttribute="centerX" id="lQM-W1-SAu"/>
@@ -1116,6 +1137,7 @@ During remodelling in 1982, a construction crew heard children laughing, then sc
                         </constraints>
                         <viewLayoutGuide key="safeArea" id="5p7-L3-2Mj"/>
                     </view>
+                    <navigationItem key="navigationItem" title="Key West Theater" id="Hfk-jJ-93h"/>
                     <size key="freeformSize" width="375" height="2300"/>
                     <connections>
                         <outlet property="pause" destination="Kol-Ea-Ckg" id="vac-5E-5y5"/>
@@ -1125,7 +1147,7 @@ During remodelling in 1982, a construction crew heard children laughing, then sc
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="H7n-jC-7U8" userLabel="First Responder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="5124" y="414"/>
+            <point key="canvasLocation" x="5652" y="180"/>
         </scene>
         <!--St Paul's Church-->
         <scene sceneID="P51-Pv-C87">
@@ -1147,8 +1169,11 @@ During remodelling in 1982, a construction crew heard children laughing, then sc
                                                     <constraint firstAttribute="height" constant="40" id="DPC-cG-MYA"/>
                                                     <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="50" id="u8u-m4-1V8"/>
                                                 </constraints>
-                                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="18"/>
                                                 <state key="normal" title="Play"/>
+                                                <variation key="heightClass=regular-widthClass=regular">
+                                                    <fontDescription key="fontDescription" type="system" pointSize="21"/>
+                                                </variation>
                                                 <connections>
                                                     <action selector="play:" destination="6Hs-oT-PoQ" eventType="touchUpInside" id="fYA-L4-VWo"/>
                                                 </connections>
@@ -1159,8 +1184,11 @@ During remodelling in 1982, a construction crew heard children laughing, then sc
                                                     <constraint firstAttribute="height" constant="40" id="Kmg-2P-kSA"/>
                                                     <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="50" id="w0O-8f-wgm"/>
                                                 </constraints>
-                                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="18"/>
                                                 <state key="normal" title="Pause"/>
+                                                <variation key="heightClass=regular-widthClass=regular">
+                                                    <fontDescription key="fontDescription" type="system" pointSize="21"/>
+                                                </variation>
                                                 <connections>
                                                     <action selector="pause:" destination="6Hs-oT-PoQ" eventType="touchUpInside" id="hZt-nh-dbR"/>
                                                 </connections>
@@ -1187,7 +1215,7 @@ During remodelling in 1982, a construction crew heard children laughing, then sc
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                                 <variation key="heightClass=regular-widthClass=regular">
-                                                    <fontDescription key="fontDescription" type="system" pointSize="25"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="21"/>
                                                 </variation>
                                             </label>
                                             <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="St Pauls exterior" translatesAutoresizingMaskIntoConstraints="NO" id="bgG-TK-53P">
@@ -1209,7 +1237,7 @@ During remodelling in 1982, a construction crew heard children laughing, then sc
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                                 <variation key="heightClass=regular-widthClass=regular">
-                                                    <fontDescription key="fontDescription" type="system" pointSize="25"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="21"/>
                                                 </variation>
                                             </label>
                                             <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="The Washington" translatesAutoresizingMaskIntoConstraints="NO" id="mHp-TL-G76">
@@ -1233,7 +1261,7 @@ Even in death, Randolph is protective of his daughter. Now that she’s gone, he
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                                 <variation key="heightClass=regular-widthClass=regular">
-                                                    <fontDescription key="fontDescription" type="system" pointSize="25"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="21"/>
                                                 </variation>
                                             </label>
                                             <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Cemetery angel" translatesAutoresizingMaskIntoConstraints="NO" id="KvE-FE-BSu">
@@ -1254,7 +1282,7 @@ Even in death, Randolph is protective of his daughter. Now that she’s gone, he
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                                 <variation key="heightClass=regular-widthClass=regular">
-                                                    <fontDescription key="fontDescription" type="italicSystem" pointSize="25"/>
+                                                    <fontDescription key="fontDescription" type="italicSystem" pointSize="21"/>
                                                 </variation>
                                             </label>
                                         </subviews>
@@ -1320,7 +1348,7 @@ Even in death, Randolph is protective of his daughter. Now that she’s gone, he
                                             <constraint firstItem="p23-Qv-O0a" firstAttribute="top" secondItem="KvE-FE-BSu" secondAttribute="bottom" id="t2p-55-4Kp"/>
                                             <constraint firstItem="Owa-ma-5DU" firstAttribute="leading" secondItem="dpH-qR-Vq0" secondAttribute="trailing" constant="8" id="vaL-kr-6BB"/>
                                             <constraint firstAttribute="height" constant="2400" id="vo1-OK-oID">
-                                                <variation key="heightClass=regular-widthClass=regular" constant="3300"/>
+                                                <variation key="heightClass=regular-widthClass=regular" constant="3000"/>
                                             </constraint>
                                             <constraint firstAttribute="trailing" secondItem="KvE-FE-BSu" secondAttribute="trailing" constant="60" id="zCz-3l-9L9">
                                                 <variation key="heightClass=regular-widthClass=regular" constant="240"/>
@@ -1346,6 +1374,7 @@ Even in death, Randolph is protective of his daughter. Now that she’s gone, he
                         </constraints>
                         <viewLayoutGuide key="safeArea" id="Aj5-0Z-lWn"/>
                     </view>
+                    <navigationItem key="navigationItem" title="St. Paul's Church" id="PIj-Cw-7ya"/>
                     <size key="freeformSize" width="375" height="2400"/>
                     <connections>
                         <outlet property="pause" destination="Owa-ma-5DU" id="MEc-yN-h7N"/>
@@ -1355,7 +1384,7 @@ Even in death, Randolph is protective of his daughter. Now that she’s gone, he
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="Nzw-zt-E2q" userLabel="First Responder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="5805.6000000000004" y="358.92053973013498"/>
+            <point key="canvasLocation" x="6354" y="225"/>
         </scene>
         <!--Hard Rock Cafe-->
         <scene sceneID="4CM-BF-3Y0">
@@ -1377,8 +1406,11 @@ Even in death, Randolph is protective of his daughter. Now that she’s gone, he
                                                     <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="50" id="Q8c-n8-jwS"/>
                                                     <constraint firstAttribute="height" constant="40" id="XXo-VM-4bj"/>
                                                 </constraints>
-                                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="18"/>
                                                 <state key="normal" title="Play"/>
+                                                <variation key="heightClass=regular-widthClass=regular">
+                                                    <fontDescription key="fontDescription" type="system" pointSize="21"/>
+                                                </variation>
                                                 <connections>
                                                     <action selector="play:" destination="AqT-bo-dq3" eventType="touchUpInside" id="FxE-bx-OPa"/>
                                                 </connections>
@@ -1389,8 +1421,11 @@ Even in death, Randolph is protective of his daughter. Now that she’s gone, he
                                                     <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="50" id="en3-ri-X9n"/>
                                                     <constraint firstAttribute="height" constant="40" id="sKQ-oC-zI6"/>
                                                 </constraints>
-                                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="18"/>
                                                 <state key="normal" title="Pause"/>
+                                                <variation key="heightClass=regular-widthClass=regular">
+                                                    <fontDescription key="fontDescription" type="system" pointSize="21"/>
+                                                </variation>
                                                 <connections>
                                                     <action selector="pause:" destination="AqT-bo-dq3" eventType="touchUpInside" id="MDM-Td-dqb"/>
                                                 </connections>
@@ -1419,7 +1454,7 @@ Robert Curry was the son of Key West’s first millionaire, William Curry. Willi
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                                 <variation key="heightClass=regular-widthClass=regular">
-                                                    <fontDescription key="fontDescription" type="system" pointSize="25"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="21"/>
                                                 </variation>
                                             </label>
                                             <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="William Curry" translatesAutoresizingMaskIntoConstraints="NO" id="NJC-02-zeD">
@@ -1443,7 +1478,7 @@ Robert was sickly as a child and had health problems throughout his life. Willia
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                                 <variation key="heightClass=regular-widthClass=regular">
-                                                    <fontDescription key="fontDescription" type="system" pointSize="25"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="21"/>
                                                 </variation>
                                             </label>
                                             <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Hard Rock bathroom" translatesAutoresizingMaskIntoConstraints="NO" id="fAN-nS-bZb">
@@ -1467,7 +1502,7 @@ Upstairs, footsteps can be heard when no one is there... furniture is moved arou
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                                 <variation key="heightClass=regular-widthClass=regular">
-                                                    <fontDescription key="fontDescription" type="system" pointSize="25"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="21"/>
                                                 </variation>
                                             </label>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Directions: Continue on Duval, and Sloppy Joe's is on your right at the corner of Duval and Greene streets." textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="3DX-hG-ySv">
@@ -1476,7 +1511,7 @@ Upstairs, footsteps can be heard when no one is there... furniture is moved arou
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                                 <variation key="heightClass=regular-widthClass=regular">
-                                                    <fontDescription key="fontDescription" type="italicSystem" pointSize="25"/>
+                                                    <fontDescription key="fontDescription" type="italicSystem" pointSize="21"/>
                                                 </variation>
                                             </label>
                                         </subviews>
@@ -1524,7 +1559,7 @@ Upstairs, footsteps can be heard when no one is there... furniture is moved arou
                                             <constraint firstItem="hIz-QN-B1N" firstAttribute="leading" secondItem="Q2L-2d-VnJ" secondAttribute="leading" constant="8" id="hve-Iu-PdA"/>
                                             <constraint firstItem="ETs-7L-A1g" firstAttribute="top" secondItem="Q2L-2d-VnJ" secondAttribute="top" constant="8" id="iWb-Go-3Cl"/>
                                             <constraint firstAttribute="height" constant="2150" id="lvg-Jo-ec8">
-                                                <variation key="heightClass=regular-widthClass=regular" constant="2800"/>
+                                                <variation key="heightClass=regular-widthClass=regular" constant="2600"/>
                                             </constraint>
                                             <constraint firstItem="ErZ-eF-dQZ" firstAttribute="top" secondItem="aDT-ZO-heJ" secondAttribute="bottom" constant="8" id="nZT-9Z-mI6"/>
                                             <constraint firstAttribute="trailing" secondItem="XkJ-FL-7Mb" secondAttribute="trailing" constant="8" id="oHk-Uv-vQ3"/>
@@ -1558,6 +1593,7 @@ Upstairs, footsteps can be heard when no one is there... furniture is moved arou
                         </constraints>
                         <viewLayoutGuide key="safeArea" id="bHm-OX-TFx"/>
                     </view>
+                    <navigationItem key="navigationItem" title="Hard Rock Cafe" id="hXA-wP-M34"/>
                     <size key="freeformSize" width="375" height="2150"/>
                     <connections>
                         <outlet property="pause" destination="aDT-ZO-heJ" id="whr-qH-o9f"/>
@@ -1567,7 +1603,7 @@ Upstairs, footsteps can be heard when no one is there... furniture is moved arou
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="D8j-6y-5Sa" userLabel="First Responder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="6504.8000000000002" y="284.25787106446779"/>
+            <point key="canvasLocation" x="7036" y="153"/>
         </scene>
         <!--Sloppy Joe's-->
         <scene sceneID="LK2-0Z-J7B">
@@ -1589,8 +1625,11 @@ Upstairs, footsteps can be heard when no one is there... furniture is moved arou
                                                     <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="50" id="2d2-V5-qEM"/>
                                                     <constraint firstAttribute="height" constant="40" id="Aek-8B-9gv"/>
                                                 </constraints>
-                                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="18"/>
                                                 <state key="normal" title="Play"/>
+                                                <variation key="heightClass=regular-widthClass=regular">
+                                                    <fontDescription key="fontDescription" type="system" pointSize="21"/>
+                                                </variation>
                                                 <connections>
                                                     <action selector="play:" destination="Dzn-3b-HwQ" eventType="touchUpInside" id="EkO-HB-6NZ"/>
                                                 </connections>
@@ -1601,8 +1640,11 @@ Upstairs, footsteps can be heard when no one is there... furniture is moved arou
                                                     <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="50" id="HIW-U4-KPS"/>
                                                     <constraint firstAttribute="height" constant="40" id="nY7-wX-vGA"/>
                                                 </constraints>
-                                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="18"/>
                                                 <state key="normal" title="Pause"/>
+                                                <variation key="heightClass=regular-widthClass=regular">
+                                                    <fontDescription key="fontDescription" type="system" pointSize="21"/>
+                                                </variation>
                                                 <connections>
                                                     <action selector="pause:" destination="Dzn-3b-HwQ" eventType="touchUpInside" id="kDN-0v-Duc"/>
                                                 </connections>
@@ -1631,7 +1673,7 @@ Hemingway bought the house at 907 Whitehead Street, in Key West, with his second
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                                 <variation key="heightClass=regular-widthClass=regular">
-                                                    <fontDescription key="fontDescription" type="system" pointSize="25"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="21"/>
                                                 </variation>
                                             </label>
                                             <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Hemingway house" translatesAutoresizingMaskIntoConstraints="NO" id="vsd-Ej-Dj5">
@@ -1655,7 +1697,7 @@ Hemingway was good friends and fishing buddies with the original owner, Sloppy J
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                                 <variation key="heightClass=regular-widthClass=regular">
-                                                    <fontDescription key="fontDescription" type="system" pointSize="25"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="21"/>
                                                 </variation>
                                             </label>
                                             <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Hemingway 1953" translatesAutoresizingMaskIntoConstraints="NO" id="CG5-ZS-MHf">
@@ -1679,7 +1721,7 @@ According to witnesses, the ghost of Hemingway is dressed in Bermudas, loafers, 
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                                 <variation key="heightClass=regular-widthClass=regular">
-                                                    <fontDescription key="fontDescription" type="system" pointSize="25"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="21"/>
                                                 </variation>
                                             </label>
                                             <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Sloppy Joes at night" translatesAutoresizingMaskIntoConstraints="NO" id="AhR-1A-E7E">
@@ -1700,7 +1742,7 @@ According to witnesses, the ghost of Hemingway is dressed in Bermudas, loafers, 
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                                 <variation key="heightClass=regular-widthClass=regular">
-                                                    <fontDescription key="fontDescription" type="italicSystem" pointSize="25"/>
+                                                    <fontDescription key="fontDescription" type="italicSystem" pointSize="21"/>
                                                 </variation>
                                             </label>
                                         </subviews>
@@ -1723,7 +1765,7 @@ According to witnesses, the ghost of Hemingway is dressed in Bermudas, loafers, 
                                                 <variation key="heightClass=regular-widthClass=regular" constant="180"/>
                                             </constraint>
                                             <constraint firstAttribute="height" constant="2400" id="LSX-Qw-1To">
-                                                <variation key="heightClass=regular-widthClass=regular" constant="3000"/>
+                                                <variation key="heightClass=regular-widthClass=regular" constant="2800"/>
                                             </constraint>
                                             <constraint firstItem="TpE-f4-JBc" firstAttribute="centerX" secondItem="Il0-EH-te4" secondAttribute="centerX" id="Lv7-24-Njb"/>
                                             <constraint firstItem="RJJ-Qz-taY" firstAttribute="top" secondItem="gYx-Of-Lah" secondAttribute="bottom" constant="20" id="NIv-BG-5U6"/>
@@ -1792,6 +1834,7 @@ According to witnesses, the ghost of Hemingway is dressed in Bermudas, loafers, 
                         </constraints>
                         <viewLayoutGuide key="safeArea" id="umD-7e-BVa"/>
                     </view>
+                    <navigationItem key="navigationItem" title="Sloppy Joe's" id="Ctn-dp-2Dm"/>
                     <size key="freeformSize" width="375" height="2400"/>
                     <connections>
                         <outlet property="pause" destination="uaI-vf-Z4b" id="wmw-h5-Gio"/>
@@ -1801,7 +1844,7 @@ According to witnesses, the ghost of Hemingway is dressed in Bermudas, loafers, 
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="hNp-VR-GJC" userLabel="First Responder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="7224.8000000000002" y="456.07196401799104"/>
+            <point key="canvasLocation" x="7726" y="225"/>
         </scene>
         <!--Captain Tony's Saloon-->
         <scene sceneID="069-LN-839">
@@ -1823,8 +1866,11 @@ According to witnesses, the ghost of Hemingway is dressed in Bermudas, loafers, 
                                                     <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="50" id="Y5e-yl-g8A"/>
                                                     <constraint firstAttribute="height" constant="40" id="gAl-fa-UWY"/>
                                                 </constraints>
-                                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="18"/>
                                                 <state key="normal" title="Play"/>
+                                                <variation key="heightClass=regular-widthClass=regular">
+                                                    <fontDescription key="fontDescription" type="system" pointSize="21"/>
+                                                </variation>
                                                 <connections>
                                                     <action selector="play:" destination="UTY-5F-a1U" eventType="touchUpInside" id="QFu-dK-NU9"/>
                                                 </connections>
@@ -1835,8 +1881,11 @@ According to witnesses, the ghost of Hemingway is dressed in Bermudas, loafers, 
                                                     <constraint firstAttribute="height" constant="40" id="eJl-mB-ujQ"/>
                                                     <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="50" id="tbh-TF-zW5"/>
                                                 </constraints>
-                                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="18"/>
                                                 <state key="normal" title="Pause"/>
+                                                <variation key="heightClass=regular-widthClass=regular">
+                                                    <fontDescription key="fontDescription" type="system" pointSize="21"/>
+                                                </variation>
                                                 <connections>
                                                     <action selector="pause:" destination="UTY-5F-a1U" eventType="touchUpInside" id="2qU-gL-Km6"/>
                                                 </connections>
@@ -1865,7 +1914,7 @@ Captain Tony is Tony Tarracino, who owned the saloon from 1961-1989. Though he d
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                                 <variation key="heightClass=regular-widthClass=regular">
-                                                    <fontDescription key="fontDescription" type="system" pointSize="25"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="21"/>
                                                 </variation>
                                             </label>
                                             <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Tony T" translatesAutoresizingMaskIntoConstraints="NO" id="XWg-kT-tnv">
@@ -1889,7 +1938,7 @@ When the saloon owner started to build over what had been the morgue area, he fo
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                                 <variation key="heightClass=regular-widthClass=regular">
-                                                    <fontDescription key="fontDescription" type="system" pointSize="25"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="21"/>
                                                 </variation>
                                             </label>
                                             <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Elvira" translatesAutoresizingMaskIntoConstraints="NO" id="LbG-O7-iac">
@@ -1913,7 +1962,7 @@ The hanging tree was typically used for murderers and pirates. But, the most not
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                                 <variation key="heightClass=regular-widthClass=regular">
-                                                    <fontDescription key="fontDescription" type="system" pointSize="25"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="21"/>
                                                 </variation>
                                             </label>
                                             <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Hanging tree" translatesAutoresizingMaskIntoConstraints="NO" id="qh7-dF-bap">
@@ -1939,7 +1988,7 @@ This woman’s tormented spirit still haunts Captain Tony’s. She roams the poo
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                                 <variation key="heightClass=regular-widthClass=regular">
-                                                    <fontDescription key="fontDescription" type="system" pointSize="25"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="21"/>
                                                 </variation>
                                             </label>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="7UY-eu-Mpb">
@@ -1949,7 +1998,7 @@ This woman’s tormented spirit still haunts Captain Tony’s. She roams the poo
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                                 <variation key="heightClass=regular-widthClass=regular">
-                                                    <fontDescription key="fontDescription" type="italicSystem" pointSize="25"/>
+                                                    <fontDescription key="fontDescription" type="italicSystem" pointSize="21"/>
                                                 </variation>
                                             </label>
                                         </subviews>
@@ -2002,7 +2051,7 @@ This woman’s tormented spirit still haunts Captain Tony’s. She roams the poo
                                             <constraint firstItem="f1w-CX-Fkn" firstAttribute="leading" secondItem="kjQ-jn-k0G" secondAttribute="trailing" constant="8" id="frq-7c-HoE"/>
                                             <constraint firstItem="f1w-CX-Fkn" firstAttribute="top" secondItem="BKy-hr-WWY" secondAttribute="top" constant="8" id="g00-40-J4H"/>
                                             <constraint firstAttribute="height" constant="3100" id="gnV-H7-XkC">
-                                                <variation key="heightClass=regular-widthClass=regular" constant="3900"/>
+                                                <variation key="heightClass=regular-widthClass=regular" constant="3400"/>
                                             </constraint>
                                             <constraint firstAttribute="trailing" secondItem="7UY-eu-Mpb" secondAttribute="trailing" constant="15" id="idH-XP-mQ7"/>
                                             <constraint firstItem="kjQ-jn-k0G" firstAttribute="centerX" secondItem="BKy-hr-WWY" secondAttribute="centerX" id="jFw-EM-aax"/>
@@ -2044,6 +2093,7 @@ This woman’s tormented spirit still haunts Captain Tony’s. She roams the poo
                         </constraints>
                         <viewLayoutGuide key="safeArea" id="q4Y-cj-oFE"/>
                     </view>
+                    <navigationItem key="navigationItem" title="Captain Tony's Saloon" id="rK1-c3-XbZ"/>
                     <size key="freeformSize" width="375" height="3100"/>
                     <connections>
                         <outlet property="pause" destination="f1w-CX-Fkn" id="cHr-Az-953"/>
@@ -2053,7 +2103,7 @@ This woman’s tormented spirit still haunts Captain Tony’s. She roams the poo
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="UPi-gc-MgD" userLabel="First Responder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="7917.6000000000004" y="521.73913043478262"/>
+            <point key="canvasLocation" x="8489" y="540"/>
         </scene>
         <!--Dean-Lopez Funeral Home-->
         <scene sceneID="zYF-6e-6Z1">
@@ -2075,8 +2125,11 @@ This woman’s tormented spirit still haunts Captain Tony’s. She roams the poo
                                                     <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="50" id="ipo-OQ-fki"/>
                                                     <constraint firstAttribute="height" constant="40" id="qZG-ng-PBg"/>
                                                 </constraints>
-                                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="18"/>
                                                 <state key="normal" title="Play"/>
+                                                <variation key="heightClass=regular-widthClass=regular">
+                                                    <fontDescription key="fontDescription" type="system" pointSize="21"/>
+                                                </variation>
                                                 <connections>
                                                     <action selector="play:" destination="DWV-Xi-S9z" eventType="touchUpInside" id="8JY-we-Bqq"/>
                                                 </connections>
@@ -2087,8 +2140,11 @@ This woman’s tormented spirit still haunts Captain Tony’s. She roams the poo
                                                     <constraint firstAttribute="height" constant="40" id="oYc-dD-AOI"/>
                                                     <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="50" id="xdn-u9-odO"/>
                                                 </constraints>
-                                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="18"/>
                                                 <state key="normal" title="Pause"/>
+                                                <variation key="heightClass=regular-widthClass=regular">
+                                                    <fontDescription key="fontDescription" type="system" pointSize="21"/>
+                                                </variation>
                                                 <connections>
                                                     <action selector="pause:" destination="DWV-Xi-S9z" eventType="touchUpInside" id="ehB-t6-Wwr"/>
                                                 </connections>
@@ -2117,7 +2173,7 @@ Poor Elena. Her life was a short, tragic one: she died of tuberculosis in 1931, 
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                                 <variation key="heightClass=regular-widthClass=regular">
-                                                    <fontDescription key="fontDescription" type="system" pointSize="25"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="21"/>
                                                 </variation>
                                             </label>
                                             <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Elena, in life" translatesAutoresizingMaskIntoConstraints="NO" id="C1s-Rk-S1r">
@@ -2139,7 +2195,7 @@ Poor Elena. Her life was a short, tragic one: she died of tuberculosis in 1931, 
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                                 <variation key="heightClass=regular-widthClass=regular">
-                                                    <fontDescription key="fontDescription" type="system" pointSize="25"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="21"/>
                                                 </variation>
                                             </label>
                                             <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Carl" translatesAutoresizingMaskIntoConstraints="NO" id="7QS-Ac-UGq">
@@ -2165,7 +2221,7 @@ As her body literally fell apart, he bent coat hangers to wire her bones back to
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                                 <variation key="heightClass=regular-widthClass=regular">
-                                                    <fontDescription key="fontDescription" type="system" pointSize="25"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="21"/>
                                                 </variation>
                                             </label>
                                             <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Elena, 7 years post" translatesAutoresizingMaskIntoConstraints="NO" id="HVP-B9-KmD">
@@ -2189,7 +2245,7 @@ It was this waxy corpse that was featured here at the Dean-Lopez Funeral Home in
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                                 <variation key="heightClass=regular-widthClass=regular">
-                                                    <fontDescription key="fontDescription" type="system" pointSize="25"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="21"/>
                                                 </variation>
                                             </label>
                                             <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Elena, on display" translatesAutoresizingMaskIntoConstraints="NO" id="PI1-tt-19F">
@@ -2213,7 +2269,7 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                                 <variation key="heightClass=regular-widthClass=regular">
-                                                    <fontDescription key="fontDescription" type="system" pointSize="25"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="21"/>
                                                 </variation>
                                             </label>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Directions: Continue on Simonton and take the first left on Eaton. The Artist House is on the left." textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="H8v-wf-6Gb">
@@ -2222,7 +2278,7 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                                 <variation key="heightClass=regular-widthClass=regular">
-                                                    <fontDescription key="fontDescription" type="italicSystem" pointSize="25"/>
+                                                    <fontDescription key="fontDescription" type="italicSystem" pointSize="21"/>
                                                 </variation>
                                             </label>
                                         </subviews>
@@ -2247,7 +2303,7 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                                             <constraint firstItem="UYt-rE-avU" firstAttribute="centerX" secondItem="MvK-cn-uZt" secondAttribute="centerX" id="D5F-pb-VRo"/>
                                             <constraint firstItem="Myp-zH-twc" firstAttribute="top" secondItem="UYt-rE-avU" secondAttribute="bottom" constant="20" id="GUd-jW-u0k"/>
                                             <constraint firstAttribute="height" constant="3700" id="Gdx-8E-goP">
-                                                <variation key="heightClass=regular-widthClass=regular" constant="4500"/>
+                                                <variation key="heightClass=regular-widthClass=regular" constant="4200"/>
                                             </constraint>
                                             <constraint firstItem="2Ug-Nb-HGN" firstAttribute="top" secondItem="8DN-KK-j5V" secondAttribute="bottom" constant="20" id="Hbs-HR-Own"/>
                                             <constraint firstItem="EX6-EG-iXl" firstAttribute="top" secondItem="dgb-Eh-Uk1" secondAttribute="bottom" constant="8" id="JC0-Oe-9Y9"/>
@@ -2330,6 +2386,7 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                         </constraints>
                         <viewLayoutGuide key="safeArea" id="cWH-Z5-Hly"/>
                     </view>
+                    <navigationItem key="navigationItem" title="Dean-Lopez Funeral Home" id="tke-dW-HlV"/>
                     <size key="freeformSize" width="375" height="3700"/>
                     <connections>
                         <outlet property="pause" destination="Unu-FF-7ef" id="SG8-WG-jre"/>
@@ -2339,7 +2396,7 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="S5d-Om-jPN" userLabel="First Responder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="3764" y="1027"/>
+            <point key="canvasLocation" x="4260" y="810"/>
         </scene>
         <!--Map-->
         <scene sceneID="wg7-f3-ORb">
@@ -2378,7 +2435,7 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="4Nw-L8-lE0" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="1688.8" y="359.37031484257875"/>
+            <point key="canvasLocation" x="1726" y="-338"/>
         </scene>
         <!--Tab Bar Controller-->
         <scene sceneID="yl2-sM-qoP">
@@ -2391,19 +2448,19 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                     </tabBar>
                     <connections>
                         <segue destination="xIk-YF-UxV" kind="relationship" relationship="viewControllers" id="u7Y-xg-7CH"/>
-                        <segue destination="UJU-Tl-I51" kind="relationship" relationship="viewControllers" id="lzU-1b-eKA"/>
-                        <segue destination="mWF-bH-YwF" kind="relationship" relationship="viewControllers" id="jjz-zP-w0R"/>
+                        <segue destination="cKZ-MR-Riv" kind="relationship" relationship="viewControllers" id="05T-Eu-JFl"/>
+                        <segue destination="JF3-8L-3a0" kind="relationship" relationship="viewControllers" id="LD5-3a-vjO"/>
                     </connections>
                 </tabBarController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="HuB-VB-40B" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="0.0" y="0.0"/>
+            <point key="canvasLocation" x="-254" y="-18"/>
         </scene>
-        <!--Info-->
+        <!--Home-->
         <scene sceneID="sWY-EQ-GlF">
             <objects>
                 <navigationController automaticallyAdjustsScrollViewInsets="NO" id="xIk-YF-UxV" sceneMemberID="viewController">
-                    <tabBarItem key="tabBarItem" title="Info" image="info" id="acW-dT-cKf"/>
+                    <tabBarItem key="tabBarItem" title="Home" image="home" id="acW-dT-cKf"/>
                     <toolbarItems/>
                     <navigationBar key="navigationBar" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" id="oPg-72-eMM">
                         <rect key="frame" x="0.0" y="0.0" width="375" height="44"/>
@@ -2416,26 +2473,7 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                 </navigationController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="kuS-gz-bE5" userLabel="First Responder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="749.60000000000002" y="-320.68965517241384"/>
-        </scene>
-        <!--Map-->
-        <scene sceneID="gc0-ZO-POA">
-            <objects>
-                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="UJU-Tl-I51" sceneMemberID="viewController">
-                    <tabBarItem key="tabBarItem" title="Map" image="map" id="cPa-gy-q4n"/>
-                    <toolbarItems/>
-                    <navigationBar key="navigationBar" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" id="DgU-5a-aaZ">
-                        <rect key="frame" x="0.0" y="0.0" width="375" height="44"/>
-                        <autoresizingMask key="autoresizingMask"/>
-                    </navigationBar>
-                    <nil name="viewControllers"/>
-                    <connections>
-                        <segue destination="8rJ-Kc-sve" kind="relationship" relationship="rootViewController" id="RUM-YD-wcz"/>
-                    </connections>
-                </navigationController>
-                <placeholder placeholderIdentifier="IBFirstResponder" id="H6v-Mw-Adr" userLabel="First Responder" sceneMemberID="firstResponder"/>
-            </objects>
-            <point key="canvasLocation" x="749.60000000000002" y="359.37031484257875"/>
+            <point key="canvasLocation" x="146" y="-748"/>
         </scene>
         <!--Help-->
         <scene sceneID="tPc-Mf-kxQ">
@@ -2452,60 +2490,60 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                                         <rect key="frame" x="0.0" y="0.0" width="375" height="900"/>
                                         <subviews>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Getting Started" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="7rZ-zP-UnJ">
-                                                <rect key="frame" x="8" y="20" width="352" height="21"/>
+                                                <rect key="frame" x="8" y="20" width="352" height="20.5"/>
                                                 <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="17"/>
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                                 <variation key="heightClass=regular-widthClass=regular">
-                                                    <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="25"/>
+                                                    <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="21"/>
                                                 </variation>
                                             </label>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="gth-0B-3j8">
-                                                <rect key="frame" x="8" y="51" width="359" height="142.5"/>
-                                                <string key="text">Select the Map or List button at the bottom of the screen. The recommended tour route follows the numbered sites sequentially, with directions at the bottom of each site. From the Map view, tap the 1 icon on the map, then tap the 'i' to open the site. From the List view, tap the photo to open the site. </string>
+                                                <rect key="frame" x="8" y="50.5" width="359" height="203"/>
+                                                <string key="text">Select Map view or List view from the home page to start the tour. The recommended tour route follows the numbered sites sequentially, with directions at the bottom of each site. From the Map view, tap the 1 icon on the map, then tap the 'i' to open the site. From the List view, tap the photo to open the site. Use your phone's settings (Display &amp; Brightness) if you'd prefer to see the tour in Light or Dark mode.  </string>
                                                 <fontDescription key="fontDescription" type="system" pointSize="17"/>
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                                 <variation key="heightClass=regular-widthClass=regular">
-                                                    <fontDescription key="fontDescription" type="system" pointSize="25"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="21"/>
                                                 </variation>
                                             </label>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Audio" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="qh3-5Y-5jS">
-                                                <rect key="frame" x="8" y="213.5" width="352" height="21"/>
+                                                <rect key="frame" x="8" y="273.5" width="352" height="20.5"/>
                                                 <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="17"/>
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                                 <variation key="heightClass=regular-widthClass=regular">
-                                                    <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="25"/>
+                                                    <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="21"/>
                                                 </variation>
                                             </label>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="n8h-3B-TqC">
-                                                <rect key="frame" x="8" y="244.5" width="359" height="142.5"/>
-                                                <string key="text">Use the Play and Pause buttons at the top of each site to control the audio. The progress bar in between can be used to advance or rewind the audio. To adjust the volume, use the ringer controls (on the side of your device). And if you're using the phone's speaker make sure your ringer is not set to Silent. </string>
+                                                <rect key="frame" x="8" y="304" width="359" height="142.5"/>
+                                                <string key="text">Use the Play and Pause buttons at the top of each site to control the audio. The progress bar in between can be used to advance or rewind the audio. To adjust the volume, use the ringer controls (on the side of your device). And if you're using the phone's speaker make sure your ringer is not set too low, or to Silent. </string>
                                                 <fontDescription key="fontDescription" type="system" pointSize="17"/>
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                                 <variation key="heightClass=regular-widthClass=regular">
-                                                    <fontDescription key="fontDescription" type="system" pointSize="25"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="21"/>
                                                 </variation>
                                             </label>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Map" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="pN8-e5-eBd">
-                                                <rect key="frame" x="8" y="407" width="352" height="21"/>
+                                                <rect key="frame" x="8" y="466.5" width="352" height="20.5"/>
                                                 <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="17"/>
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                                 <variation key="heightClass=regular-widthClass=regular">
-                                                    <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="25"/>
+                                                    <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="21"/>
                                                 </variation>
                                             </label>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="7El-1m-S7d">
-                                                <rect key="frame" x="8" y="438" width="359" height="162.5"/>
-                                                <string key="text">GPS tracking is set to ON, to help your naviagtion, and the pulsing blue dot shows your location.  No blue dot, or other GPS issues? Ensure location services are enabled in your device's settings. Note that GPS tracking can shorten your battery life -- if you're not using the GPS, you may prefer to disable location services.</string>
+                                                <rect key="frame" x="8" y="497" width="359" height="183"/>
+                                                <string key="text">GPS tracking is set to ON, to help your naviagtion, and the pulsing blue dot shows your location. No blue dot, or other GPS issues? Ensure location services are enabled in your device's settings. Note that GPS tracking can shorten your battery life -- if you're not using the GPS, you may prefer to disable location services. To zoom in on the map, pinch out or double tap. To zoom out, pinch in. </string>
                                                 <fontDescription key="fontDescription" type="system" pointSize="17"/>
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                                 <variation key="heightClass=regular-widthClass=regular">
-                                                    <fontDescription key="fontDescription" type="system" pointSize="25"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="21"/>
                                                 </variation>
                                             </label>
                                         </subviews>
@@ -2551,11 +2589,12 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                         </constraints>
                         <viewLayoutGuide key="safeArea" id="8Vm-T7-1v7"/>
                     </view>
+                    <navigationItem key="navigationItem" title="Help" id="24r-jB-JHd"/>
                     <size key="freeformSize" width="375" height="900"/>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="Bdb-Ui-rFQ" userLabel="First Responder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="17" y="1141"/>
+            <point key="canvasLocation" x="786" y="950"/>
         </scene>
         <!--List-->
         <scene sceneID="sda-IM-r1g">
@@ -2598,7 +2637,7 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                                                     <nil key="textColor"/>
                                                     <nil key="highlightedColor"/>
                                                     <variation key="heightClass=regular-widthClass=regular">
-                                                        <fontDescription key="fontDescription" type="system" pointSize="23"/>
+                                                        <fontDescription key="fontDescription" type="system" pointSize="21"/>
                                                     </variation>
                                                 </label>
                                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="430 Duval Street" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="06E-qA-SsA">
@@ -2656,7 +2695,7 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                                                     <nil key="textColor"/>
                                                     <nil key="highlightedColor"/>
                                                     <variation key="heightClass=regular-widthClass=regular">
-                                                        <fontDescription key="fontDescription" type="system" pointSize="23"/>
+                                                        <fontDescription key="fontDescription" type="system" pointSize="21"/>
                                                     </variation>
                                                 </label>
                                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="701 Passover Lane" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="tt0-Nk-ZpR">
@@ -2714,7 +2753,7 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                                                     <nil key="textColor"/>
                                                     <nil key="highlightedColor"/>
                                                     <variation key="heightClass=regular-widthClass=regular">
-                                                        <fontDescription key="fontDescription" type="system" pointSize="23"/>
+                                                        <fontDescription key="fontDescription" type="system" pointSize="21"/>
                                                     </variation>
                                                 </label>
                                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="418 Simonton Street" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="gqG-aF-H5l">
@@ -2772,7 +2811,7 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                                                     <nil key="textColor"/>
                                                     <nil key="highlightedColor"/>
                                                     <variation key="heightClass=regular-widthClass=regular">
-                                                        <fontDescription key="fontDescription" type="system" pointSize="23"/>
+                                                        <fontDescription key="fontDescription" type="system" pointSize="21"/>
                                                     </variation>
                                                 </label>
                                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="534 Eaton Street" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="nHZ-1k-h1f">
@@ -2830,7 +2869,7 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                                                     <nil key="textColor"/>
                                                     <nil key="highlightedColor"/>
                                                     <variation key="heightClass=regular-widthClass=regular">
-                                                        <fontDescription key="fontDescription" type="system" pointSize="23"/>
+                                                        <fontDescription key="fontDescription" type="system" pointSize="21"/>
                                                     </variation>
                                                 </label>
                                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="524 Eaton Street" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Aha-XJ-VKn">
@@ -2888,7 +2927,7 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                                                     <nil key="textColor"/>
                                                     <nil key="highlightedColor"/>
                                                     <variation key="heightClass=regular-widthClass=regular">
-                                                        <fontDescription key="fontDescription" type="system" pointSize="23"/>
+                                                        <fontDescription key="fontDescription" type="system" pointSize="21"/>
                                                     </variation>
                                                 </label>
                                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="401 Duval Street" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="sKk-2e-ilt">
@@ -2946,7 +2985,7 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                                                     <nil key="textColor"/>
                                                     <nil key="highlightedColor"/>
                                                     <variation key="heightClass=regular-widthClass=regular">
-                                                        <fontDescription key="fontDescription" type="system" pointSize="23"/>
+                                                        <fontDescription key="fontDescription" type="system" pointSize="21"/>
                                                     </variation>
                                                 </label>
                                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="313 Duval Street" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="IhK-rl-mF7">
@@ -3004,7 +3043,7 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                                                     <nil key="textColor"/>
                                                     <nil key="highlightedColor"/>
                                                     <variation key="heightClass=regular-widthClass=regular">
-                                                        <fontDescription key="fontDescription" type="system" pointSize="23"/>
+                                                        <fontDescription key="fontDescription" type="system" pointSize="21"/>
                                                     </variation>
                                                 </label>
                                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="201 Duval Street" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="MSn-Ob-gsc">
@@ -3062,7 +3101,7 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                                                     <nil key="textColor"/>
                                                     <nil key="highlightedColor"/>
                                                     <variation key="heightClass=regular-widthClass=regular">
-                                                        <fontDescription key="fontDescription" type="system" pointSize="23"/>
+                                                        <fontDescription key="fontDescription" type="system" pointSize="21"/>
                                                     </variation>
                                                 </label>
                                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="428 Greene Street" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="zbG-ki-r15">
@@ -3102,26 +3141,7 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                 </tableViewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="iU1-uA-JbJ" userLabel="First Responder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="1688.8" y="1049.3253373313344"/>
-        </scene>
-        <!--List-->
-        <scene sceneID="Qul-UW-eRp">
-            <objects>
-                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="mWF-bH-YwF" sceneMemberID="viewController">
-                    <tabBarItem key="tabBarItem" title="List" image="list" id="qjc-Gn-itj"/>
-                    <toolbarItems/>
-                    <navigationBar key="navigationBar" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" id="gsO-yM-y8M">
-                        <rect key="frame" x="0.0" y="0.0" width="375" height="44"/>
-                        <autoresizingMask key="autoresizingMask"/>
-                    </navigationBar>
-                    <nil name="viewControllers"/>
-                    <connections>
-                        <segue destination="W0y-qB-dyt" kind="relationship" relationship="rootViewController" id="WtH-BE-bO5"/>
-                    </connections>
-                </navigationController>
-                <placeholder placeholderIdentifier="IBFirstResponder" id="pbB-0c-ohO" userLabel="First Responder" sceneMemberID="firstResponder"/>
-            </objects>
-            <point key="canvasLocation" x="750" y="1036"/>
+            <point key="canvasLocation" x="1726" y="436"/>
         </scene>
         <!--About-->
         <scene sceneID="6fE-Mf-71X">
@@ -3143,7 +3163,7 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                                 <variation key="heightClass=regular-widthClass=regular">
-                                                    <fontDescription key="fontDescription" type="system" pointSize="25"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="21"/>
                                                 </variation>
                                             </label>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="kyH-Bc-R46">
@@ -3157,48 +3177,48 @@ Savannah, New Orleans, Charleston, St Augustine</string>
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                                 <variation key="heightClass=regular-widthClass=regular">
-                                                    <fontDescription key="fontDescription" type="system" pointSize="25"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="21"/>
                                                 </variation>
                                             </label>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Meet your guide!" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="O2a-1h-KST">
-                                                <rect key="frame" x="122.5" y="283.5" width="130" height="21"/>
+                                                <rect key="frame" x="123" y="283.5" width="129.5" height="20.5"/>
                                                 <fontDescription key="fontDescription" type="system" pointSize="17"/>
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                                 <variation key="heightClass=regular-widthClass=regular">
-                                                    <fontDescription key="fontDescription" type="system" pointSize="25"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="21"/>
                                                 </variation>
                                             </label>
                                             <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Diane" translatesAutoresizingMaskIntoConstraints="NO" id="mSX-6n-2Io">
-                                                <rect key="frame" x="80" y="314.5" width="215" height="215"/>
+                                                <rect key="frame" x="80" y="314" width="215" height="215"/>
                                                 <constraints>
                                                     <constraint firstAttribute="width" secondItem="mSX-6n-2Io" secondAttribute="height" multiplier="1:1" id="KRj-pE-csf"/>
                                                 </constraints>
                                             </imageView>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="olY-kP-HNQ">
-                                                <rect key="frame" x="8" y="549.5" width="359" height="122"/>
+                                                <rect key="frame" x="8" y="549" width="359" height="122"/>
                                                 <string key="text">Tour guide Diane Rothrock is responsible for the research, photographs, writing, narration and coding of Two Buck Tours. If you have any questions or comments, please visit our website at www.twobucktours.com, or email us at info@twobucktours.com.</string>
                                                 <fontDescription key="fontDescription" type="system" pointSize="17"/>
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                                 <variation key="heightClass=regular-widthClass=regular">
-                                                    <fontDescription key="fontDescription" type="system" pointSize="25"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="21"/>
                                                 </variation>
                                             </label>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ZGx-fg-cIb">
-                                                <rect key="frame" x="8" y="691.5" width="359" height="61"/>
+                                                <rect key="frame" x="8" y="691" width="359" height="61"/>
                                                 <string key="text">Ghosts of Key West
 Developed by Rothrock Group, LLC 
-Copyright 2019</string>
+Copyright 2020</string>
                                                 <fontDescription key="fontDescription" type="system" pointSize="17"/>
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                                 <variation key="heightClass=regular-widthClass=regular">
-                                                    <fontDescription key="fontDescription" type="system" pointSize="25"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="21"/>
                                                 </variation>
                                             </label>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="hef-bP-n5m">
-                                                <rect key="frame" x="8" y="762.5" width="359" height="234"/>
+                                                <rect key="frame" x="8" y="762" width="359" height="234"/>
                                                 <string key="text">Disclaimer: The voluntary participation by the participant and/or minor children under their care in any tour offered by our company agree to hold harmless and release Rothrock Group, LLC and its agents from any and all liability. The participants understand that this is a walking tour which can be strenuous, and agree that they are in adequate physical and mental condition to participate. Additionally, Rothrock Group, LLC, cannot be held responsible for the safety of the locations presented in the tour.
 
 (c) Rothrock Group, LLC. All rights reserved. No part of this tour may be reproduced or transmitted in any form without express permission from Rothrock Group, LLC.</string>
@@ -3213,7 +3233,7 @@ Copyright 2019</string>
                                         <color key="backgroundColor" systemColor="systemBackgroundColor" cocoaTouchSystemColor="whiteColor"/>
                                         <constraints>
                                             <constraint firstItem="mSX-6n-2Io" firstAttribute="leading" secondItem="qck-yL-6DU" secondAttribute="leading" constant="80" id="054-1c-4wa">
-                                                <variation key="heightClass=regular-widthClass=regular" constant="300"/>
+                                                <variation key="heightClass=regular-widthClass=regular" constant="320"/>
                                             </constraint>
                                             <constraint firstItem="CIS-xC-Et9" firstAttribute="leading" secondItem="qck-yL-6DU" secondAttribute="leading" constant="8" id="Cxb-DZ-X6x"/>
                                             <constraint firstAttribute="trailing" secondItem="ZGx-fg-cIb" secondAttribute="trailing" constant="8" id="F9i-KK-UaG"/>
@@ -3221,7 +3241,7 @@ Copyright 2019</string>
                                             <constraint firstItem="kyH-Bc-R46" firstAttribute="top" secondItem="CIS-xC-Et9" secondAttribute="bottom" constant="20" id="GIw-2K-bmB"/>
                                             <constraint firstItem="olY-kP-HNQ" firstAttribute="top" secondItem="mSX-6n-2Io" secondAttribute="bottom" constant="20" id="Hxo-Yp-9kV"/>
                                             <constraint firstAttribute="trailing" secondItem="mSX-6n-2Io" secondAttribute="trailing" constant="80" id="KT8-DM-Rxe">
-                                                <variation key="heightClass=regular-widthClass=regular" constant="300"/>
+                                                <variation key="heightClass=regular-widthClass=regular" constant="320"/>
                                             </constraint>
                                             <constraint firstItem="O2a-1h-KST" firstAttribute="centerX" secondItem="qck-yL-6DU" secondAttribute="centerX" id="LwZ-es-7fy"/>
                                             <constraint firstAttribute="trailing" secondItem="kyH-Bc-R46" secondAttribute="trailing" constant="8" id="Q1i-6f-yHz"/>
@@ -3259,16 +3279,17 @@ Copyright 2019</string>
                         </constraints>
                         <viewLayoutGuide key="safeArea" id="r9E-oh-nO8"/>
                     </view>
+                    <navigationItem key="navigationItem" title="About" id="NJu-9R-gQv"/>
                     <size key="freeformSize" width="375" height="1300"/>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="lrj-be-z8T" userLabel="First Responder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="750" y="2045"/>
+            <point key="canvasLocation" x="785" y="2012"/>
         </scene>
-        <!--Tip & General Info-->
+        <!--General Info-->
         <scene sceneID="DQt-Ln-Vj3">
             <objects>
-                <viewController title="Tip &amp; General Info" id="7Zy-Wj-s3N" customClass="TipsViewController" customModule="Ghosts_of_Key_West" customModuleProvider="target" sceneMemberID="viewController">
+                <viewController title="General Info" id="7Zy-Wj-s3N" customClass="TipsViewController" customModule="Ghosts_of_Key_West" customModuleProvider="target" sceneMemberID="viewController">
                     <view key="view" contentMode="scaleToFill" id="6zM-gH-7cb">
                         <rect key="frame" x="0.0" y="0.0" width="375" height="900"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
@@ -3286,27 +3307,27 @@ Copyright 2019</string>
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                                 <variation key="heightClass=regular-widthClass=regular">
-                                                    <fontDescription key="fontDescription" type="system" pointSize="25"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="21"/>
                                                 </variation>
                                             </label>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="iCX-I8-TPb">
-                                                <rect key="frame" x="8" y="182.5" width="359" height="406"/>
+                                                <rect key="frame" x="8" y="182.5" width="359" height="385.5"/>
                                                 <string key="text">Tips:
 
 Key West Cemetery offers tours twice a week. They also have free maps available in their office at Passover Lane and Angela Street. Free admission.
 
 The Artist House is now an upscale Bed &amp; Breakfast.
 
-Open containers are allowed in Key West. Ask the bartender for a to-go cup; some make good souvenirs.
-
 The Fort East Martello Museum, where Robert the Doll now resides, is near the airport. Open 9-5 daily. Paid admission.
 
-Ernest Hemingway's house at 907 Whitehead is a museum. Open 9-5 daily. Paid admission.</string>
+Ernest Hemingway's house at 907 Whitehead is a museum. Open 9-5 daily. Paid admission.
+
+Open containers are allowed in Key West. Ask the bartender for a to-go cup for your walk.</string>
                                                 <fontDescription key="fontDescription" type="italicSystem" pointSize="17"/>
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                                 <variation key="heightClass=regular-widthClass=regular">
-                                                    <fontDescription key="fontDescription" type="italicSystem" pointSize="25"/>
+                                                    <fontDescription key="fontDescription" type="italicSystem" pointSize="21"/>
                                                 </variation>
                                             </label>
                                         </subviews>
@@ -3341,11 +3362,52 @@ Ernest Hemingway's house at 907 Whitehead is a museum. Open 9-5 daily. Paid admi
                         </constraints>
                         <viewLayoutGuide key="safeArea" id="pbh-r2-Qgi"/>
                     </view>
+                    <navigationItem key="navigationItem" title="General Info" id="oCO-0x-5w9"/>
                     <size key="freeformSize" width="375" height="900"/>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="do4-Pa-kWx" userLabel="First Responder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="1703" y="1916"/>
+            <point key="canvasLocation" x="847" y="30"/>
+        </scene>
+        <!--Help-->
+        <scene sceneID="iPO-eE-xfB">
+            <objects>
+                <navigationController title="Help" automaticallyAdjustsScrollViewInsets="NO" id="cKZ-MR-Riv" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" title="Help" image="help" id="9hp-qF-ySw"/>
+                    <toolbarItems/>
+                    <navigationItem key="navigationItem" id="LsM-gp-hHf"/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" id="S76-NE-6k5">
+                        <rect key="frame" x="0.0" y="0.0" width="375" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="647-0H-5hb" kind="relationship" relationship="rootViewController" id="nIL-zN-mtG"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="hlQ-8A-JcA" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="78" y="846"/>
+        </scene>
+        <!--About-->
+        <scene sceneID="5lk-LW-4Vc">
+            <objects>
+                <navigationController title="About" automaticallyAdjustsScrollViewInsets="NO" id="JF3-8L-3a0" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" title="About" image="about" id="vqX-tX-fjW"/>
+                    <toolbarItems/>
+                    <navigationItem key="navigationItem" id="ifM-E6-1fT"/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" id="xLm-Nz-xdD">
+                        <rect key="frame" x="0.0" y="0.0" width="375" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="dLZ-Eh-UPM" kind="relationship" relationship="rootViewController" id="uUg-Zv-DAw"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="xD2-6g-ZZa" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="78" y="1728"/>
         </scene>
     </scenes>
     <resources>
@@ -3387,8 +3449,11 @@ Ernest Hemingway's house at 907 Whitehead is a museum. Open 9-5 daily. Paid admi
         <image name="Truman" width="202" height="299.5"/>
         <image name="View from La Concha" width="240" height="160"/>
         <image name="William Curry" width="141.5" height="171.5"/>
+        <image name="about" width="24" height="24"/>
         <image name="attic" width="205" height="204.5"/>
-        <image name="info" width="25" height="25"/>
+        <image name="help" width="24" height="24"/>
+        <image name="home" width="24" height="24"/>
+        <image name="info" width="24" height="24"/>
         <image name="launch" width="375" height="667"/>
         <image name="list" width="24" height="24"/>
         <image name="list1" width="41" height="41"/>
@@ -3403,8 +3468,6 @@ Ernest Hemingway's house at 907 Whitehead is a museum. Open 9-5 daily. Paid admi
         <image name="map" width="24" height="24"/>
     </resources>
     <inferredMetricsTieBreakers>
-        <segue reference="WtH-BE-bO5"/>
-        <segue reference="viq-vr-aeG"/>
         <segue reference="LHZ-8C-wvg"/>
         <segue reference="gFn-xT-DKj"/>
         <segue reference="fkl-G9-zAM"/>
