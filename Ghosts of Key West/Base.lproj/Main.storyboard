@@ -1020,7 +1020,7 @@ Ann Otto is supposed to haunt the Artist House. She was never happy with Robert 
                                             </label>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Muu-1e-ytF">
                                                 <rect key="frame" x="8" y="811.5" width="359" height="913"/>
-                                                <mutableString key="text">The original Baptist church on this site was set on fire in the 1830's. It was a small wooden structure, and quickly burned to the ground. That deadly fire is the source of the haunted activity here today.
+                                                <string key="text">The original Baptist church on this site was set on fire in the 1830's. It was a small wooden structure, and quickly burned to the ground. That deadly fire is the source of the haunted activity here today.
 
 The pastor of St. Paul’s, across the street, found out his wife was having an affair. Not only was she cheating on him - but with a Baptist deacon, in the Baptist church! Though the pastor was normally mild-mannered, he snapped, and flew into a jealous rage.
 
@@ -1032,7 +1032,7 @@ Today, visitors hear children playing… children who aren’t there. Sometimes 
 
 Walk under the awning, close to the front doors. Do you feel heat, or smell smoke? Tour-goers have felt burning sensations and found actual burns on their skin later.
 
-During remodelling in 1982, a construction crew heard children laughing, then screaming and crying. The crew ran from the building and never returned, even leaving their valuable tools behind.</mutableString>
+During remodelling in 1982, a construction crew heard children laughing, then screaming and crying. The crew ran from the building and never returned, even leaving their valuable tools behind.</string>
                                                 <fontDescription key="fontDescription" type="system" pointSize="17"/>
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
@@ -1203,7 +1203,7 @@ During remodelling in 1982, a construction crew heard children laughing, then sc
                                                 </connections>
                                             </slider>
                                             <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="St Pauls" translatesAutoresizingMaskIntoConstraints="NO" id="dPV-w6-B7D">
-                                                <rect key="frame" x="0.0" y="56" width="375" height="250"/>
+                                                <rect key="frame" x="0.0" y="56" width="375" height="250.00000000000006"/>
                                                 <constraints>
                                                     <constraint firstAttribute="width" secondItem="dPV-w6-B7D" secondAttribute="height" multiplier="3:2" id="zXa-xJ-gHH"/>
                                                 </constraints>
@@ -2159,7 +2159,7 @@ This woman’s tormented spirit still haunts Captain Tony’s. She roams the poo
                                                 </connections>
                                             </slider>
                                             <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Dean Lopez" translatesAutoresizingMaskIntoConstraints="NO" id="EX6-EG-iXl">
-                                                <rect key="frame" x="0.0" y="56" width="375" height="250"/>
+                                                <rect key="frame" x="0.0" y="56" width="375" height="250.00000000000006"/>
                                                 <constraints>
                                                     <constraint firstAttribute="width" secondItem="EX6-EG-iXl" secondAttribute="height" multiplier="3:2" id="PBd-yT-pzp"/>
                                                 </constraints>
