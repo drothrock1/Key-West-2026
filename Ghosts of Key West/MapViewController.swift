@@ -74,7 +74,7 @@ class MapViewController: UIViewController, CLLocationManagerDelegate, MKMapViewD
         
         //Site 6
         let locationSite6 = CLLocationCoordinate2DMake(24.5571, -81.8030)
-        let pin6 = customPin(pinTitle: "6. St Paul's Church", pinSubTitle: "401 Duval Street", location: locationSite6)
+        let pin6 = customPin(pinTitle: "6. St. Paul's Church", pinSubTitle: "401 Duval Street", location: locationSite6)
         self.map.addAnnotation(pin6)
         self.map.delegate = self
         

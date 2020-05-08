@@ -3,109 +3,109 @@
     {
       "size" : "20x20",
       "idiom" : "iphone",
-      "filename" : "Newicon40(e).png",
+      "filename" : "round_icon_kw_40.png",
       "scale" : "2x"
     },
     {
       "size" : "20x20",
       "idiom" : "iphone",
-      "filename" : "Newicon60(e).png",
+      "filename" : "round_icon_kw_60.png",
       "scale" : "3x"
     },
     {
       "size" : "29x29",
       "idiom" : "iphone",
-      "filename" : "Newicon58(e).png",
+      "filename" : "round_icon_kw_58.png",
       "scale" : "2x"
     },
     {
       "size" : "29x29",
       "idiom" : "iphone",
-      "filename" : "Newicon87(e).png",
+      "filename" : "round_icon_kw_87.png",
       "scale" : "3x"
     },
     {
       "size" : "40x40",
       "idiom" : "iphone",
-      "filename" : "Newicon80(e).png",
+      "filename" : "round_icon_kw_80.png",
       "scale" : "2x"
     },
     {
       "size" : "40x40",
       "idiom" : "iphone",
-      "filename" : "Newicon120(e).png",
+      "filename" : "round_icon_kw_120.png",
       "scale" : "3x"
     },
     {
       "size" : "60x60",
       "idiom" : "iphone",
-      "filename" : "Newicon120(e)-1.png",
+      "filename" : "round_icon_kw_120-1.png",
       "scale" : "2x"
     },
     {
       "size" : "60x60",
       "idiom" : "iphone",
-      "filename" : "Newicon180(e).png",
+      "filename" : "round_icon_kw_180.png",
       "scale" : "3x"
     },
     {
       "size" : "20x20",
       "idiom" : "ipad",
-      "filename" : "Newicon20(e).png",
+      "filename" : "round_icon_kw_20.png",
       "scale" : "1x"
     },
     {
       "size" : "20x20",
       "idiom" : "ipad",
-      "filename" : "Newicon40(e)-1.png",
+      "filename" : "round_icon_kw_40-1.png",
       "scale" : "2x"
     },
     {
       "size" : "29x29",
       "idiom" : "ipad",
-      "filename" : "Newicon29(e).png",
+      "filename" : "round_icon_kw_29.png",
       "scale" : "1x"
     },
     {
       "size" : "29x29",
       "idiom" : "ipad",
-      "filename" : "Newicon58(e)-1.png",
+      "filename" : "round_icon_kw_58-1.png",
       "scale" : "2x"
     },
     {
       "size" : "40x40",
       "idiom" : "ipad",
-      "filename" : "Newicon40(e)-2.png",
+      "filename" : "round_icon_kw_40-2.png",
       "scale" : "1x"
     },
     {
       "size" : "40x40",
       "idiom" : "ipad",
-      "filename" : "Newicon80(e)-1.png",
+      "filename" : "round_icon_kw_80-1.png",
       "scale" : "2x"
     },
     {
       "size" : "76x76",
       "idiom" : "ipad",
-      "filename" : "Newicon76(e).png",
+      "filename" : "round_icon_kw_76.png",
       "scale" : "1x"
     },
     {
       "size" : "76x76",
       "idiom" : "ipad",
-      "filename" : "Newicon152(e).png",
+      "filename" : "round_icon_kw_152.png",
       "scale" : "2x"
     },
     {
       "size" : "83.5x83.5",
       "idiom" : "ipad",
-      "filename" : "Newicon167(e).png",
+      "filename" : "round_icon_kw_167.png",
       "scale" : "2x"
     },
     {
       "size" : "1024x1024",
       "idiom" : "ios-marketing",
-      "filename" : "Newicon1024(e).png",
+      "filename" : "round_icon_kw_1024.png",
       "scale" : "1x"
     }
   ],

@@ -101,16 +101,16 @@
             </objects>
             <point key="canvasLocation" x="870" y="-760"/>
         </scene>
-        <!--La Concha Hotel-->
+        <!--1. La Concha Hotel-->
         <scene sceneID="yuI-v7-c3d">
             <objects>
-                <viewController title="La Concha Hotel" id="ACe-7g-F2x" customClass="PageOneViewController" customModule="Ghosts_of_Key_West" customModuleProvider="target" sceneMemberID="viewController">
+                <viewController title="1. La Concha Hotel" id="ACe-7g-F2x" customClass="PageOneViewController" customModule="Ghosts_of_Key_West" customModuleProvider="target" sceneMemberID="viewController">
                     <view key="view" contentMode="scaleToFill" id="sLH-hn-wpE">
-                        <rect key="frame" x="0.0" y="0.0" width="375" height="3200"/>
+                        <rect key="frame" x="0.0" y="0.0" width="375" height="3100"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
                             <scrollView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="DZH-R1-Tcp">
-                                <rect key="frame" x="0.0" y="44" width="375" height="3107"/>
+                                <rect key="frame" x="0.0" y="44" width="375" height="3007"/>
                                 <subviews>
                                     <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="s6w-O8-r2R">
                                         <rect key="frame" x="0.0" y="0.0" width="375" height="3100"/>
@@ -339,8 +339,8 @@ Authorities are quick to respond, even though they know it may just be a ghost. 
                         </constraints>
                         <viewLayoutGuide key="safeArea" id="7Tf-cD-ZNB"/>
                     </view>
-                    <navigationItem key="navigationItem" title="La Concha Hotel" id="h21-tD-U1g"/>
-                    <size key="freeformSize" width="375" height="3200"/>
+                    <navigationItem key="navigationItem" title="1. La Concha Hotel" id="h21-tD-U1g"/>
+                    <size key="freeformSize" width="375" height="3100"/>
                     <connections>
                         <outlet property="pause" destination="EDk-h9-cQ0" id="sKg-rQ-F9b"/>
                         <outlet property="play" destination="6up-hT-IEi" id="Pa8-QY-IAl"/>
@@ -351,10 +351,10 @@ Authorities are quick to respond, even though they know it may just be a ghost. 
             </objects>
             <point key="canvasLocation" x="2714" y="567"/>
         </scene>
-        <!--Key West Cemetery-->
+        <!--2. Key West Cemetery-->
         <scene sceneID="BW9-8H-lh2">
             <objects>
-                <viewController title="Key West Cemetery" id="tOD-fb-ehW" customClass="PageTwoViewController" customModule="Ghosts_of_Key_West" customModuleProvider="target" sceneMemberID="viewController">
+                <viewController title="2. Key West Cemetery" id="tOD-fb-ehW" customClass="PageTwoViewController" customModule="Ghosts_of_Key_West" customModuleProvider="target" sceneMemberID="viewController">
                     <view key="view" contentMode="scaleToFill" id="vsx-fZ-7OK">
                         <rect key="frame" x="0.0" y="0.0" width="375" height="3800"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
@@ -631,7 +631,7 @@ The most often sighted apparition in this cemetery, though, is that of an elderl
                         </constraints>
                         <viewLayoutGuide key="safeArea" id="7Zd-Cs-cml"/>
                     </view>
-                    <navigationItem key="navigationItem" title="Key West Cemetery" id="C5Q-bY-COH"/>
+                    <navigationItem key="navigationItem" title="2. Key West Cemetery" id="C5Q-bY-COH"/>
                     <size key="freeformSize" width="375" height="3800"/>
                     <connections>
                         <outlet property="pause" destination="2NR-G0-H8T" id="xP6-Vm-Esr"/>
@@ -643,19 +643,19 @@ The most often sighted apparition in this cemetery, though, is that of an elderl
             </objects>
             <point key="canvasLocation" x="3482" y="837"/>
         </scene>
-        <!--The Artist House-->
+        <!--4. The Artist House-->
         <scene sceneID="OdG-aL-vGW">
             <objects>
-                <viewController title="The Artist House" id="Ezi-Py-CFB" customClass="PageFourViewController" customModule="Ghosts_of_Key_West" customModuleProvider="target" sceneMemberID="viewController">
+                <viewController title="4. The Artist House" id="Ezi-Py-CFB" customClass="PageFourViewController" customModule="Ghosts_of_Key_West" customModuleProvider="target" sceneMemberID="viewController">
                     <view key="view" contentMode="scaleToFill" id="aFG-K4-MmB">
-                        <rect key="frame" x="0.0" y="0.0" width="375" height="3700"/>
+                        <rect key="frame" x="0.0" y="0.0" width="375" height="3600"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
                             <scrollView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="efN-dO-ttk">
-                                <rect key="frame" x="0.0" y="44" width="375" height="3607"/>
+                                <rect key="frame" x="0.0" y="44" width="375" height="3507"/>
                                 <subviews>
                                     <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="aOV-WO-dBB">
-                                        <rect key="frame" x="0.0" y="0.0" width="375" height="3700"/>
+                                        <rect key="frame" x="0.0" y="0.0" width="375" height="3600"/>
                                         <subviews>
                                             <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="bRx-3M-aEM">
                                                 <rect key="frame" x="8" y="8" width="50" height="40"/>
@@ -715,19 +715,19 @@ The doll was made to look like Gene, with human hair (possibly his) and eerie bu
                                                 </variation>
                                             </label>
                                             <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Robert the doll" translatesAutoresizingMaskIntoConstraints="NO" id="RwQ-13-pON">
-                                                <rect key="frame" x="40" y="650.5" width="295" height="295"/>
+                                                <rect key="frame" x="20" y="650.5" width="335" height="251.5"/>
                                                 <constraints>
-                                                    <constraint firstAttribute="width" secondItem="RwQ-13-pON" secondAttribute="height" multiplier="1:1" id="men-fg-o8g"/>
+                                                    <constraint firstAttribute="width" secondItem="RwQ-13-pON" secondAttribute="height" multiplier="48:36" id="men-fg-o8g"/>
                                                 </constraints>
                                             </imageView>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Robert the Doll" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="hKH-9Z-W8m">
-                                                <rect key="frame" x="144.5" y="945.5" width="86" height="15"/>
+                                                <rect key="frame" x="144.5" y="902" width="86" height="15"/>
                                                 <fontDescription key="fontDescription" type="system" pointSize="12"/>
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                             </label>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="wJc-A5-Eck">
-                                                <rect key="frame" x="8" y="980.5" width="359" height="264"/>
+                                                <rect key="frame" x="8" y="937" width="359" height="264"/>
                                                 <string key="text">It became apparent that the doll was ‘real’ to the boy – but did the doll truly have a life of its own?
 
 Giggling was heard from the attic playroom when it ought to have been empty. Other times, when Gene and his doll were in the playroom, the Ottos and their servants heard TWO distinct voices, often arguing. Upon investigation, it was always just the boy and his doll; no one else was around. When Gene got in to any trouble, or mischief, he would always say, “Robert did it!”</string>
@@ -739,19 +739,19 @@ Giggling was heard from the attic playroom when it ought to have been empty. Oth
                                                 </variation>
                                             </label>
                                             <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Gene Otto" translatesAutoresizingMaskIntoConstraints="NO" id="5rB-zj-Hjt">
-                                                <rect key="frame" x="60" y="1264.5" width="255" height="360.5"/>
+                                                <rect key="frame" x="70" y="1221" width="235" height="332"/>
                                                 <constraints>
                                                     <constraint firstAttribute="width" secondItem="5rB-zj-Hjt" secondAttribute="height" multiplier="99:140" id="7bt-E5-xny"/>
                                                 </constraints>
                                             </imageView>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Gene Otto" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="XwT-k4-z9V">
-                                                <rect key="frame" x="158" y="1625" width="59" height="15"/>
+                                                <rect key="frame" x="158" y="1553" width="59" height="15"/>
                                                 <fontDescription key="fontDescription" type="system" pointSize="12"/>
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                             </label>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="lPM-PN-qGA">
-                                                <rect key="frame" x="8" y="1660" width="359" height="527.5"/>
+                                                <rect key="frame" x="8" y="1588" width="359" height="527.5"/>
                                                 <string key="text">Then Gene began to complain of mysterious problems: he had bumps and bruises in unlikely spots, he was repeatedly locked in his own room, his prized possessions turned up missing or broken, and he appeared to be suffering from a lack of sleep – given the dark, haunting circles under his eyes. Gene blamed Robert the Doll for these strange occurrences. Adults were understandably suspicious, but sometimes it appeared there could be no other explanation.
 
 Gene grew up to be an ill-tempered recluse, and lived here in the Artist House until his death in 1974. Robert the Doll was always close by. Over time, Gene learned not to suggest the doll was alive. But he always had a tormented, fearful appearance – the appearance of someone who is being bullied.
@@ -765,19 +765,19 @@ Gene’s wife Ann never liked the doll, and after Gene died she locked Robert th
                                                 </variation>
                                             </label>
                                             <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="attic" translatesAutoresizingMaskIntoConstraints="NO" id="kBL-c3-Bod">
-                                                <rect key="frame" x="60" y="2207.5" width="255" height="255"/>
+                                                <rect key="frame" x="60" y="2135.5" width="255" height="255"/>
                                                 <constraints>
                                                     <constraint firstAttribute="width" secondItem="kBL-c3-Bod" secondAttribute="height" multiplier="1:1" id="Hhv-ee-70Z"/>
                                                 </constraints>
                                             </imageView>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Artist House attic" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="4s9-OT-U7X">
-                                                <rect key="frame" x="138" y="2462.5" width="99" height="15"/>
+                                                <rect key="frame" x="138" y="2390.5" width="99" height="15"/>
                                                 <fontDescription key="fontDescription" type="system" pointSize="12"/>
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                             </label>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="5pw-bh-FWF">
-                                                <rect key="frame" x="8" y="2497.5" width="359" height="243.5"/>
+                                                <rect key="frame" x="8" y="2425.5" width="359" height="243.5"/>
                                                 <string key="text">What could the seemingly-innocent doll be capable of? Could he cause the bumps and bruises that Gene was always getting? Could he do even more than that? After all, Robert the Doll was the basis for the Chucky horror movies.
 
 Now, Robert the Doll lives at the Fort East Martello Museum near the Key West airport. After things started going wrong in the museum, he was put in a thick plastic case and isn’t allowed out. </string>
@@ -789,19 +789,19 @@ Now, Robert the Doll lives at the Fort East Martello Museum near the Key West ai
                                                 </variation>
                                             </label>
                                             <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Robert" translatesAutoresizingMaskIntoConstraints="NO" id="5aK-fP-fqS">
-                                                <rect key="frame" x="20" y="2761" width="335" height="223"/>
+                                                <rect key="frame" x="20" y="2689" width="335" height="223"/>
                                                 <constraints>
                                                     <constraint firstAttribute="width" secondItem="5aK-fP-fqS" secondAttribute="height" multiplier="500:333" id="j1C-6d-mvt"/>
                                                 </constraints>
                                             </imageView>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Robert in the museum" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Lh3-oE-ewh">
-                                                <rect key="frame" x="125" y="2984" width="125" height="15"/>
+                                                <rect key="frame" x="125" y="2912" width="125" height="15"/>
                                                 <fontDescription key="fontDescription" type="system" pointSize="12"/>
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                             </label>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="zYz-Rk-QTL">
-                                                <rect key="frame" x="8" y="3019" width="359" height="325"/>
+                                                <rect key="frame" x="8" y="2947" width="359" height="325"/>
                                                 <string key="text">Robert has been known to move slightly in his case, laugh menacingly, move his toy lion from one knee to the other, tap on his case, and prevent his photo from being taken – photos may come out black if you don’t ask him nicely.  His intense dark eyes give visitors the creeps, as they seem to follow you.
 
 Ann Otto is supposed to haunt the Artist House. She was never happy with Robert the Doll, or her husband’s obsession with Robert, while she was alive. In death, however, she’s a benevolent spirit often seen in the back bedroom of the second floor. Locals say she is just trying to keep that evil doll out of her house.</string>
@@ -813,7 +813,7 @@ Ann Otto is supposed to haunt the Artist House. She was never happy with Robert 
                                                 </variation>
                                             </label>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Directions: Continue on Eaton, and the Key West Theater is on the left. " textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="n7R-Qr-sBy">
-                                                <rect key="frame" x="15" y="3364" width="345" height="41"/>
+                                                <rect key="frame" x="15" y="3292" width="345" height="41"/>
                                                 <fontDescription key="fontDescription" type="italicSystem" pointSize="17"/>
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
@@ -825,8 +825,8 @@ Ann Otto is supposed to haunt the Artist House. She was never happy with Robert 
                                         <color key="backgroundColor" systemColor="systemBackgroundColor" cocoaTouchSystemColor="whiteColor"/>
                                         <constraints>
                                             <constraint firstItem="tbb-h2-l5v" firstAttribute="top" secondItem="1FG-wN-VtF" secondAttribute="bottom" constant="20" id="2Mb-EF-A0f"/>
-                                            <constraint firstAttribute="trailing" secondItem="RwQ-13-pON" secondAttribute="trailing" constant="40" id="3lk-WL-nji">
-                                                <variation key="heightClass=regular-widthClass=regular" constant="220"/>
+                                            <constraint firstAttribute="trailing" secondItem="RwQ-13-pON" secondAttribute="trailing" constant="20" id="3lk-WL-nji">
+                                                <variation key="heightClass=regular-widthClass=regular" constant="180"/>
                                             </constraint>
                                             <constraint firstItem="Lh3-oE-ewh" firstAttribute="top" secondItem="5aK-fP-fqS" secondAttribute="bottom" id="4gg-sJ-Oza"/>
                                             <constraint firstAttribute="trailing" secondItem="kBL-c3-Bod" secondAttribute="trailing" constant="60" id="8Jd-Jr-U9f">
@@ -834,7 +834,7 @@ Ann Otto is supposed to haunt the Artist House. She was never happy with Robert 
                                             </constraint>
                                             <constraint firstAttribute="trailing" secondItem="lPM-PN-qGA" secondAttribute="trailing" constant="8" id="8a7-N7-tUZ"/>
                                             <constraint firstItem="kBL-c3-Bod" firstAttribute="centerX" secondItem="aOV-WO-dBB" secondAttribute="centerX" id="9yF-TG-0Ta"/>
-                                            <constraint firstAttribute="trailing" secondItem="5rB-zj-Hjt" secondAttribute="trailing" constant="60" id="APT-IR-PhT">
+                                            <constraint firstAttribute="trailing" secondItem="5rB-zj-Hjt" secondAttribute="trailing" constant="70" id="APT-IR-PhT">
                                                 <variation key="heightClass=regular-widthClass=regular" constant="260"/>
                                             </constraint>
                                             <constraint firstItem="5pw-bh-FWF" firstAttribute="top" secondItem="4s9-OT-U7X" secondAttribute="bottom" constant="20" id="AQT-hq-5gQ"/>
@@ -866,7 +866,7 @@ Ann Otto is supposed to haunt the Artist House. She was never happy with Robert 
                                                 <variation key="heightClass=regular-widthClass=regular" constant="180"/>
                                             </constraint>
                                             <constraint firstItem="1FG-wN-VtF" firstAttribute="top" secondItem="bRx-3M-aEM" secondAttribute="bottom" constant="8" id="Tdf-Ie-ONh"/>
-                                            <constraint firstItem="5rB-zj-Hjt" firstAttribute="leading" secondItem="aOV-WO-dBB" secondAttribute="leading" constant="60" id="UtS-Hw-KlY">
+                                            <constraint firstItem="5rB-zj-Hjt" firstAttribute="leading" secondItem="aOV-WO-dBB" secondAttribute="leading" constant="70" id="UtS-Hw-KlY">
                                                 <variation key="heightClass=regular-widthClass=regular" constant="260"/>
                                             </constraint>
                                             <constraint firstAttribute="trailing" secondItem="1FG-wN-VtF" secondAttribute="trailing" id="VFP-VI-wnp">
@@ -884,12 +884,12 @@ Ann Otto is supposed to haunt the Artist House. She was never happy with Robert 
                                                 <variation key="heightClass=regular-widthClass=regular" constant="240"/>
                                             </constraint>
                                             <constraint firstItem="dmh-x5-2ZW" firstAttribute="leading" secondItem="bRx-3M-aEM" secondAttribute="trailing" constant="8" id="jED-Tn-KDB"/>
-                                            <constraint firstItem="RwQ-13-pON" firstAttribute="leading" secondItem="aOV-WO-dBB" secondAttribute="leading" constant="40" id="m8I-1s-Xyg">
-                                                <variation key="heightClass=regular-widthClass=regular" constant="220"/>
+                                            <constraint firstItem="RwQ-13-pON" firstAttribute="leading" secondItem="aOV-WO-dBB" secondAttribute="leading" constant="20" id="m8I-1s-Xyg">
+                                                <variation key="heightClass=regular-widthClass=regular" constant="180"/>
                                             </constraint>
                                             <constraint firstItem="bRx-3M-aEM" firstAttribute="leading" secondItem="aOV-WO-dBB" secondAttribute="leading" constant="8" id="mUB-ZV-NIn"/>
                                             <constraint firstAttribute="trailing" secondItem="v2B-j1-V3X" secondAttribute="trailing" constant="8" id="pX9-ZG-DTe"/>
-                                            <constraint firstAttribute="height" constant="3700" id="r0d-4i-aNb">
+                                            <constraint firstAttribute="height" constant="3600" id="r0d-4i-aNb">
                                                 <variation key="heightClass=regular-widthClass=regular" constant="4200"/>
                                             </constraint>
                                             <constraint firstItem="bRx-3M-aEM" firstAttribute="top" secondItem="aOV-WO-dBB" secondAttribute="top" constant="8" id="rTJ-f1-VQy"/>
@@ -925,8 +925,8 @@ Ann Otto is supposed to haunt the Artist House. She was never happy with Robert 
                         </constraints>
                         <viewLayoutGuide key="safeArea" id="MDC-6m-Ug5"/>
                     </view>
-                    <navigationItem key="navigationItem" title="The Artist House" id="Hvd-jR-BFX"/>
-                    <size key="freeformSize" width="375" height="3700"/>
+                    <navigationItem key="navigationItem" title="4. The Artist House" id="Hvd-jR-BFX"/>
+                    <size key="freeformSize" width="375" height="3600"/>
                     <connections>
                         <outlet property="pause" destination="v2B-j1-V3X" id="uoL-m5-VUX"/>
                         <outlet property="play" destination="bRx-3M-aEM" id="pwI-j0-u7u"/>
@@ -937,19 +937,19 @@ Ann Otto is supposed to haunt the Artist House. She was never happy with Robert 
             </objects>
             <point key="canvasLocation" x="4967" y="810"/>
         </scene>
-        <!--Key West Theater-->
+        <!--5. Key West Theater-->
         <scene sceneID="mRv-Dn-pFw">
             <objects>
-                <viewController title="Key West Theater" id="TV6-zo-mHo" customClass="PageFiveViewController" customModule="Ghosts_of_Key_West" customModuleProvider="target" sceneMemberID="viewController">
+                <viewController title="5. Key West Theater" id="TV6-zo-mHo" customClass="PageFiveViewController" customModule="Ghosts_of_Key_West" customModuleProvider="target" sceneMemberID="viewController">
                     <view key="view" contentMode="scaleToFill" id="e2k-am-xXA">
-                        <rect key="frame" x="0.0" y="0.0" width="375" height="2300"/>
+                        <rect key="frame" x="0.0" y="0.0" width="375" height="2200"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
                             <scrollView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="pwd-Xx-rA2">
-                                <rect key="frame" x="0.0" y="44" width="375" height="2207"/>
+                                <rect key="frame" x="0.0" y="44" width="375" height="2107"/>
                                 <subviews>
                                     <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="oyj-bm-IXZ">
-                                        <rect key="frame" x="0.0" y="0.0" width="375" height="2300"/>
+                                        <rect key="frame" x="0.0" y="0.0" width="375" height="2200"/>
                                         <subviews>
                                             <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="tOz-C9-dFK">
                                                 <rect key="frame" x="8" y="8" width="50" height="40"/>
@@ -1089,8 +1089,8 @@ During remodelling in 1982, a construction crew heard children laughing, then sc
                                             <constraint firstItem="eQH-RM-c1s" firstAttribute="leading" secondItem="oyj-bm-IXZ" secondAttribute="leading" constant="15" id="fJ0-de-PeW"/>
                                             <constraint firstItem="CJB-cx-BEM" firstAttribute="leading" secondItem="tOz-C9-dFK" secondAttribute="trailing" constant="8" id="frf-vx-y5O"/>
                                             <constraint firstItem="tOz-C9-dFK" firstAttribute="leading" secondItem="oyj-bm-IXZ" secondAttribute="leading" constant="8" id="h70-wt-jYL"/>
-                                            <constraint firstAttribute="height" constant="2300" id="hRI-ZQ-GXs">
-                                                <variation key="heightClass=regular-widthClass=regular" constant="2700"/>
+                                            <constraint firstAttribute="height" constant="2200" id="hRI-ZQ-GXs">
+                                                <variation key="heightClass=regular-widthClass=regular" constant="2500"/>
                                             </constraint>
                                             <constraint firstItem="jgh-HL-bKH" firstAttribute="top" secondItem="DGt-e5-J69" secondAttribute="bottom" constant="20" id="hzC-DI-G91"/>
                                             <constraint firstItem="jgh-HL-bKH" firstAttribute="centerX" secondItem="oyj-bm-IXZ" secondAttribute="centerX" id="lQM-W1-SAu"/>
@@ -1137,8 +1137,8 @@ During remodelling in 1982, a construction crew heard children laughing, then sc
                         </constraints>
                         <viewLayoutGuide key="safeArea" id="5p7-L3-2Mj"/>
                     </view>
-                    <navigationItem key="navigationItem" title="Key West Theater" id="Hfk-jJ-93h"/>
-                    <size key="freeformSize" width="375" height="2300"/>
+                    <navigationItem key="navigationItem" title="5. Key West Theater" id="Hfk-jJ-93h"/>
+                    <size key="freeformSize" width="375" height="2200"/>
                     <connections>
                         <outlet property="pause" destination="Kol-Ea-Ckg" id="vac-5E-5y5"/>
                         <outlet property="play" destination="tOz-C9-dFK" id="lsM-Tg-0YY"/>
@@ -1149,19 +1149,19 @@ During remodelling in 1982, a construction crew heard children laughing, then sc
             </objects>
             <point key="canvasLocation" x="5652" y="180"/>
         </scene>
-        <!--St Paul's Church-->
+        <!--6. St. Paul's Church-->
         <scene sceneID="P51-Pv-C87">
             <objects>
-                <viewController title="St Paul's Church" id="6Hs-oT-PoQ" customClass="PageSixViewController" customModule="Ghosts_of_Key_West" customModuleProvider="target" sceneMemberID="viewController">
+                <viewController title="6. St. Paul's Church" id="6Hs-oT-PoQ" customClass="PageSixViewController" customModule="Ghosts_of_Key_West" customModuleProvider="target" sceneMemberID="viewController">
                     <view key="view" contentMode="scaleToFill" id="eZJ-We-9aa">
-                        <rect key="frame" x="0.0" y="0.0" width="375" height="2400"/>
+                        <rect key="frame" x="0.0" y="0.0" width="375" height="2300"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
                             <scrollView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="mvr-JL-8QS">
-                                <rect key="frame" x="0.0" y="44" width="375" height="2307"/>
+                                <rect key="frame" x="0.0" y="44" width="375" height="2207"/>
                                 <subviews>
                                     <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="EPA-Na-sFt">
-                                        <rect key="frame" x="0.0" y="0.0" width="375" height="2400"/>
+                                        <rect key="frame" x="0.0" y="0.0" width="375" height="2300"/>
                                         <subviews>
                                             <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="TQf-Ga-p14">
                                                 <rect key="frame" x="8" y="8" width="50" height="40"/>
@@ -1347,7 +1347,7 @@ Even in death, Randolph is protective of his daughter. Now that she’s gone, he
                                             <constraint firstAttribute="trailing" secondItem="t26-fm-b1j" secondAttribute="trailing" constant="8" id="shy-ea-miZ"/>
                                             <constraint firstItem="p23-Qv-O0a" firstAttribute="top" secondItem="KvE-FE-BSu" secondAttribute="bottom" id="t2p-55-4Kp"/>
                                             <constraint firstItem="Owa-ma-5DU" firstAttribute="leading" secondItem="dpH-qR-Vq0" secondAttribute="trailing" constant="8" id="vaL-kr-6BB"/>
-                                            <constraint firstAttribute="height" constant="2400" id="vo1-OK-oID">
+                                            <constraint firstAttribute="height" constant="2300" id="vo1-OK-oID">
                                                 <variation key="heightClass=regular-widthClass=regular" constant="3000"/>
                                             </constraint>
                                             <constraint firstAttribute="trailing" secondItem="KvE-FE-BSu" secondAttribute="trailing" constant="60" id="zCz-3l-9L9">
@@ -1374,8 +1374,8 @@ Even in death, Randolph is protective of his daughter. Now that she’s gone, he
                         </constraints>
                         <viewLayoutGuide key="safeArea" id="Aj5-0Z-lWn"/>
                     </view>
-                    <navigationItem key="navigationItem" title="St. Paul's Church" id="PIj-Cw-7ya"/>
-                    <size key="freeformSize" width="375" height="2400"/>
+                    <navigationItem key="navigationItem" title="6. St. Paul's Church" id="PIj-Cw-7ya"/>
+                    <size key="freeformSize" width="375" height="2300"/>
                     <connections>
                         <outlet property="pause" destination="Owa-ma-5DU" id="MEc-yN-h7N"/>
                         <outlet property="play" destination="TQf-Ga-p14" id="aJU-iJ-cZs"/>
@@ -1458,9 +1458,9 @@ Robert Curry was the son of Key West’s first millionaire, William Curry. Willi
                                                 </variation>
                                             </label>
                                             <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="William Curry" translatesAutoresizingMaskIntoConstraints="NO" id="NJC-02-zeD">
-                                                <rect key="frame" x="50" y="650.5" width="275" height="333.5"/>
+                                                <rect key="frame" x="60" y="650.5" width="255" height="333.5"/>
                                                 <constraints>
-                                                    <constraint firstAttribute="width" secondItem="NJC-02-zeD" secondAttribute="height" multiplier="47:57" id="koN-FY-f6d"/>
+                                                    <constraint firstAttribute="width" secondItem="NJC-02-zeD" secondAttribute="height" multiplier="367:480" id="koN-FY-f6d"/>
                                                 </constraints>
                                             </imageView>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="William Curry" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="yvM-cF-bPo">
@@ -1524,7 +1524,7 @@ Upstairs, footsteps can be heard when no one is there... furniture is moved arou
                                             <constraint firstAttribute="trailing" secondItem="hIz-QN-B1N" secondAttribute="trailing" constant="8" id="63B-72-zPa"/>
                                             <constraint firstItem="ErZ-eF-dQZ" firstAttribute="top" secondItem="ETs-7L-A1g" secondAttribute="bottom" constant="8" id="7tj-sE-TY2"/>
                                             <constraint firstAttribute="trailing" secondItem="3DX-hG-ySv" secondAttribute="trailing" constant="15" id="9FW-8d-ams"/>
-                                            <constraint firstItem="NJC-02-zeD" firstAttribute="leading" secondItem="Q2L-2d-VnJ" secondAttribute="leading" constant="50" id="9pL-4g-hq9">
+                                            <constraint firstItem="NJC-02-zeD" firstAttribute="leading" secondItem="Q2L-2d-VnJ" secondAttribute="leading" constant="60" id="9pL-4g-hq9">
                                                 <variation key="heightClass=regular-widthClass=regular" constant="260"/>
                                             </constraint>
                                             <constraint firstItem="91i-7N-yi1" firstAttribute="top" secondItem="Q2L-2d-VnJ" secondAttribute="top" constant="8" id="Ch0-5J-d88"/>
@@ -1545,7 +1545,7 @@ Upstairs, footsteps can be heard when no one is there... furniture is moved arou
                                             <constraint firstItem="fAN-nS-bZb" firstAttribute="top" secondItem="XkJ-FL-7Mb" secondAttribute="bottom" constant="20" id="YZF-Jm-wOL"/>
                                             <constraint firstItem="aDT-ZO-heJ" firstAttribute="leading" secondItem="ETs-7L-A1g" secondAttribute="trailing" constant="8" id="ZsA-zO-yl4"/>
                                             <constraint firstItem="ETs-7L-A1g" firstAttribute="leading" secondItem="91i-7N-yi1" secondAttribute="trailing" constant="8" id="aiK-ew-neL"/>
-                                            <constraint firstAttribute="trailing" secondItem="NJC-02-zeD" secondAttribute="trailing" constant="50" id="bCu-TO-jE7">
+                                            <constraint firstAttribute="trailing" secondItem="NJC-02-zeD" secondAttribute="trailing" constant="60" id="bCu-TO-jE7">
                                                 <variation key="heightClass=regular-widthClass=regular" constant="260"/>
                                             </constraint>
                                             <constraint firstItem="XkJ-FL-7Mb" firstAttribute="leading" secondItem="Q2L-2d-VnJ" secondAttribute="leading" constant="8" id="ciR-2j-YNP"/>
@@ -1559,7 +1559,7 @@ Upstairs, footsteps can be heard when no one is there... furniture is moved arou
                                             <constraint firstItem="hIz-QN-B1N" firstAttribute="leading" secondItem="Q2L-2d-VnJ" secondAttribute="leading" constant="8" id="hve-Iu-PdA"/>
                                             <constraint firstItem="ETs-7L-A1g" firstAttribute="top" secondItem="Q2L-2d-VnJ" secondAttribute="top" constant="8" id="iWb-Go-3Cl"/>
                                             <constraint firstAttribute="height" constant="2150" id="lvg-Jo-ec8">
-                                                <variation key="heightClass=regular-widthClass=regular" constant="2600"/>
+                                                <variation key="heightClass=regular-widthClass=regular" constant="2520"/>
                                             </constraint>
                                             <constraint firstItem="ErZ-eF-dQZ" firstAttribute="top" secondItem="aDT-ZO-heJ" secondAttribute="bottom" constant="8" id="nZT-9Z-mI6"/>
                                             <constraint firstAttribute="trailing" secondItem="XkJ-FL-7Mb" secondAttribute="trailing" constant="8" id="oHk-Uv-vQ3"/>
@@ -1593,7 +1593,7 @@ Upstairs, footsteps can be heard when no one is there... furniture is moved arou
                         </constraints>
                         <viewLayoutGuide key="safeArea" id="bHm-OX-TFx"/>
                     </view>
-                    <navigationItem key="navigationItem" title="Hard Rock Cafe" id="hXA-wP-M34"/>
+                    <navigationItem key="navigationItem" title="7. Hard Rock Cafe" id="hXA-wP-M34"/>
                     <size key="freeformSize" width="375" height="2150"/>
                     <connections>
                         <outlet property="pause" destination="aDT-ZO-heJ" id="whr-qH-o9f"/>
@@ -1677,19 +1677,19 @@ Hemingway bought the house at 907 Whitehead Street, in Key West, with his second
                                                 </variation>
                                             </label>
                                             <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Hemingway house" translatesAutoresizingMaskIntoConstraints="NO" id="vsd-Ej-Dj5">
-                                                <rect key="frame" x="10" y="589.5" width="355" height="234.5"/>
+                                                <rect key="frame" x="10" y="589.5" width="355" height="236.5"/>
                                                 <constraints>
-                                                    <constraint firstAttribute="width" secondItem="vsd-Ej-Dj5" secondAttribute="height" multiplier="115:76" id="fn1-L3-UUn"/>
+                                                    <constraint firstAttribute="width" secondItem="vsd-Ej-Dj5" secondAttribute="height" multiplier="48:32" id="fn1-L3-UUn"/>
                                                 </constraints>
                                             </imageView>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Hemingway house" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Tla-sF-asl">
-                                                <rect key="frame" x="135.5" y="824" width="104" height="15"/>
+                                                <rect key="frame" x="135.5" y="826" width="104" height="15"/>
                                                 <fontDescription key="fontDescription" type="system" pointSize="12"/>
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                             </label>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="tdh-K6-c06">
-                                                <rect key="frame" x="8" y="859" width="359" height="325"/>
+                                                <rect key="frame" x="8" y="861" width="359" height="325"/>
                                                 <string key="text">While still married to Pauline, Hemingway met his third wife here at Sloppy Joe’s. They carried on a secret affair for four years before Hemingway divorced Pauline and married Martha Gellhorn.
 
 Hemingway was good friends and fishing buddies with the original owner, Sloppy Joe Russell. The two shared many meals and enjoyed more than their share of scotch here. Ernest Hemingway, aka ‘Papa’, had a favorite barstool at Sloppy Joe’s. Bartenders can show you which one it is. After he took a shotgun to his own head in 1961, it is at this barstool where you are most likely to catch a glimpse of Hemingway’s ghost.</string>
@@ -1701,22 +1701,22 @@ Hemingway was good friends and fishing buddies with the original owner, Sloppy J
                                                 </variation>
                                             </label>
                                             <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Hemingway 1953" translatesAutoresizingMaskIntoConstraints="NO" id="CG5-ZS-MHf">
-                                                <rect key="frame" x="40" y="1204" width="295" height="297.5"/>
+                                                <rect key="frame" x="40" y="1206" width="295" height="297.5"/>
                                                 <constraints>
                                                     <constraint firstAttribute="width" secondItem="CG5-ZS-MHf" secondAttribute="height" multiplier="120:121" id="uf9-Dr-p87"/>
                                                 </constraints>
                                             </imageView>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Ernest Hemingway, 1953" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="TpE-f4-JBc">
-                                                <rect key="frame" x="117.5" y="1501.5" width="140" height="15"/>
+                                                <rect key="frame" x="117.5" y="1503.5" width="140" height="15"/>
                                                 <fontDescription key="fontDescription" type="system" pointSize="12"/>
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                             </label>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="XnW-VG-xLJ">
-                                                <rect key="frame" x="8" y="1536.5" width="359" height="284.5"/>
-                                                <string key="text">The jovial spirit is most often seen throwing back a drink or arm-wrestling an invisible competitor. Occasionally he's been seen walking out the front door, only to disappear.
+                                                <rect key="frame" x="8" y="1538.5" width="359" height="284.5"/>
+                                                <mutableString key="text">The jovial spirit is most often seen throwing back a drink or arm-wrestling an invisible competitor. Occasionally he's been seen walking out the front door, only to disappear.
 
-According to witnesses, the ghost of Hemingway is dressed in Bermudas, loafers, a beachy shirt, and his favorite belt. This belt, a present from his son, Jack, is a WWII German officer’s belt with a buckle inscribed ‘Gott Mit Uns’ (God is with us). According to legend, Jack gained his freedom from the POW camp where he was imprisoned by strangling a Nazi captain… with that belt.</string>
+According to witnesses, the ghost of Hemingway is dressed in Bermudas, loafers, a beachy shirt, and his favorite belt. This belt, a present from his son, Jack, is a WWII German officer’s belt with a buckle inscribed ‘Gott Mit Uns’ (God is with us). According to legend, Jack gained his freedom from the POW camp where he was imprisoned by strangling a Nazi captain -- with that belt.</mutableString>
                                                 <fontDescription key="fontDescription" type="system" pointSize="17"/>
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
@@ -1725,19 +1725,19 @@ According to witnesses, the ghost of Hemingway is dressed in Bermudas, loafers, 
                                                 </variation>
                                             </label>
                                             <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Sloppy Joes at night" translatesAutoresizingMaskIntoConstraints="NO" id="AhR-1A-E7E">
-                                                <rect key="frame" x="10" y="1841" width="355" height="236.5"/>
+                                                <rect key="frame" x="10" y="1843" width="355" height="236.5"/>
                                                 <constraints>
                                                     <constraint firstAttribute="width" secondItem="AhR-1A-E7E" secondAttribute="height" multiplier="320:213" id="8Vj-TF-hhK"/>
                                                 </constraints>
                                             </imageView>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Sloppy Joe's at night" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="gYx-Of-Lah">
-                                                <rect key="frame" x="128" y="2077.5" width="119" height="15"/>
+                                                <rect key="frame" x="128" y="2079.5" width="119" height="15"/>
                                                 <fontDescription key="fontDescription" type="system" pointSize="12"/>
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                             </label>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Directions: Continue on Duval. Take the third left on Greene Street. Captain Tony's is on the left." textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="RJJ-Qz-taY">
-                                                <rect key="frame" x="15" y="2112.5" width="345" height="61"/>
+                                                <rect key="frame" x="15" y="2114.5" width="345" height="61"/>
                                                 <fontDescription key="fontDescription" type="italicSystem" pointSize="17"/>
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
@@ -1834,7 +1834,7 @@ According to witnesses, the ghost of Hemingway is dressed in Bermudas, loafers, 
                         </constraints>
                         <viewLayoutGuide key="safeArea" id="umD-7e-BVa"/>
                     </view>
-                    <navigationItem key="navigationItem" title="Sloppy Joe's" id="Ctn-dp-2Dm"/>
+                    <navigationItem key="navigationItem" title="8. Sloppy Joe's" id="Ctn-dp-2Dm"/>
                     <size key="freeformSize" width="375" height="2400"/>
                     <connections>
                         <outlet property="pause" destination="uaI-vf-Z4b" id="wmw-h5-Gio"/>
@@ -1851,14 +1851,14 @@ According to witnesses, the ghost of Hemingway is dressed in Bermudas, loafers, 
             <objects>
                 <viewController title="Captain Tony's Saloon" id="UTY-5F-a1U" customClass="PageNineViewController" customModule="Ghosts_of_Key_West" customModuleProvider="target" sceneMemberID="viewController">
                     <view key="view" contentMode="scaleToFill" id="Sdi-do-c8N">
-                        <rect key="frame" x="0.0" y="0.0" width="375" height="3100"/>
+                        <rect key="frame" x="0.0" y="0.0" width="375" height="3000"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
                             <scrollView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="T2l-Gd-0hQ">
-                                <rect key="frame" x="0.0" y="44" width="375" height="3007"/>
+                                <rect key="frame" x="0.0" y="44" width="375" height="2907"/>
                                 <subviews>
                                     <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="BKy-hr-WWY">
-                                        <rect key="frame" x="0.0" y="0.0" width="375" height="3100"/>
+                                        <rect key="frame" x="0.0" y="0.0" width="375" height="3000"/>
                                         <subviews>
                                             <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="S9E-Ly-beX">
                                                 <rect key="frame" x="8" y="8" width="50" height="40"/>
@@ -2050,8 +2050,8 @@ This woman’s tormented spirit still haunts Captain Tony’s. She roams the poo
                                             <constraint firstItem="gRi-KY-MwB" firstAttribute="top" secondItem="kjQ-jn-k0G" secondAttribute="bottom" constant="8" id="cmi-HM-YCz"/>
                                             <constraint firstItem="f1w-CX-Fkn" firstAttribute="leading" secondItem="kjQ-jn-k0G" secondAttribute="trailing" constant="8" id="frq-7c-HoE"/>
                                             <constraint firstItem="f1w-CX-Fkn" firstAttribute="top" secondItem="BKy-hr-WWY" secondAttribute="top" constant="8" id="g00-40-J4H"/>
-                                            <constraint firstAttribute="height" constant="3100" id="gnV-H7-XkC">
-                                                <variation key="heightClass=regular-widthClass=regular" constant="3400"/>
+                                            <constraint firstAttribute="height" constant="3000" id="gnV-H7-XkC">
+                                                <variation key="heightClass=regular-widthClass=regular" constant="3300"/>
                                             </constraint>
                                             <constraint firstAttribute="trailing" secondItem="7UY-eu-Mpb" secondAttribute="trailing" constant="15" id="idH-XP-mQ7"/>
                                             <constraint firstItem="kjQ-jn-k0G" firstAttribute="centerX" secondItem="BKy-hr-WWY" secondAttribute="centerX" id="jFw-EM-aax"/>
@@ -2093,8 +2093,8 @@ This woman’s tormented spirit still haunts Captain Tony’s. She roams the poo
                         </constraints>
                         <viewLayoutGuide key="safeArea" id="q4Y-cj-oFE"/>
                     </view>
-                    <navigationItem key="navigationItem" title="Captain Tony's Saloon" id="rK1-c3-XbZ"/>
-                    <size key="freeformSize" width="375" height="3100"/>
+                    <navigationItem key="navigationItem" title="9. Captain Tony's Saloon" id="rK1-c3-XbZ"/>
+                    <size key="freeformSize" width="375" height="3000"/>
                     <connections>
                         <outlet property="pause" destination="f1w-CX-Fkn" id="cHr-Az-953"/>
                         <outlet property="play" destination="S9E-Ly-beX" id="SAP-K9-Tqg"/>
@@ -2105,19 +2105,19 @@ This woman’s tormented spirit still haunts Captain Tony’s. She roams the poo
             </objects>
             <point key="canvasLocation" x="8489" y="540"/>
         </scene>
-        <!--Dean-Lopez Funeral Home-->
+        <!--3. Dean-Lopez Funeral Home-->
         <scene sceneID="zYF-6e-6Z1">
             <objects>
-                <viewController title="Dean-Lopez Funeral Home" id="DWV-Xi-S9z" customClass="PageThreeViewController" customModule="Ghosts_of_Key_West" customModuleProvider="target" sceneMemberID="viewController">
+                <viewController title="3. Dean-Lopez Funeral Home" id="DWV-Xi-S9z" customClass="PageThreeViewController" customModule="Ghosts_of_Key_West" customModuleProvider="target" sceneMemberID="viewController">
                     <view key="view" contentMode="scaleToFill" id="Mu2-SO-5Bv">
-                        <rect key="frame" x="0.0" y="0.0" width="375" height="3700"/>
+                        <rect key="frame" x="0.0" y="0.0" width="375" height="3600"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
                             <scrollView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="1Yh-NE-xb4">
-                                <rect key="frame" x="0.0" y="44" width="375" height="3607"/>
+                                <rect key="frame" x="0.0" y="44" width="375" height="3507"/>
                                 <subviews>
                                     <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MvK-cn-uZt">
-                                        <rect key="frame" x="0.0" y="0.0" width="375" height="3700"/>
+                                        <rect key="frame" x="0.0" y="0.0" width="375" height="3600"/>
                                         <subviews>
                                             <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="dgb-Eh-Uk1">
                                                 <rect key="frame" x="8" y="8" width="50" height="40"/>
@@ -2225,19 +2225,19 @@ As her body literally fell apart, he bent coat hangers to wire her bones back to
                                                 </variation>
                                             </label>
                                             <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Elena, 7 years post" translatesAutoresizingMaskIntoConstraints="NO" id="HVP-B9-KmD">
-                                                <rect key="frame" x="70" y="2215.5" width="235" height="305.5"/>
+                                                <rect key="frame" x="60" y="2215.5" width="255" height="322"/>
                                                 <constraints>
-                                                    <constraint firstAttribute="width" secondItem="HVP-B9-KmD" secondAttribute="height" multiplier="10:13" id="fX2-vk-Jmu"/>
+                                                    <constraint firstAttribute="width" secondItem="HVP-B9-KmD" secondAttribute="height" multiplier="285:360" id="fX2-vk-Jmu"/>
                                                 </constraints>
                                             </imageView>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Elena, 7 years post mortem" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="EtV-S3-RZt">
-                                                <rect key="frame" x="110" y="2521" width="155" height="15"/>
+                                                <rect key="frame" x="110" y="2537.5" width="155" height="15"/>
                                                 <fontDescription key="fontDescription" type="system" pointSize="12"/>
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                             </label>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="scN-u5-ZsX">
-                                                <rect key="frame" x="8" y="2556" width="359" height="243.5"/>
+                                                <rect key="frame" x="8" y="2572.5" width="359" height="243.5"/>
                                                 <string key="text">Elena’s sister finally became suspicious of Tanzler and had authorities investigate his home. Prominently displayed in his bed they discovered the grotesquely restored body of Elena.
 
 It was this waxy corpse that was featured here at the Dean-Lopez Funeral Home in 1940. Flocks of school children visited Elena on field trips; curious old folks arrived by the busload. In all, over 6800 people came to see the morbid site.</string>
@@ -2249,19 +2249,19 @@ It was this waxy corpse that was featured here at the Dean-Lopez Funeral Home in
                                                 </variation>
                                             </label>
                                             <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Elena, on display" translatesAutoresizingMaskIntoConstraints="NO" id="PI1-tt-19F">
-                                                <rect key="frame" x="10" y="2819.5" width="355" height="266.5"/>
+                                                <rect key="frame" x="10" y="2836" width="355" height="266.5"/>
                                                 <constraints>
                                                     <constraint firstAttribute="width" secondItem="PI1-tt-19F" secondAttribute="height" multiplier="620:465" id="X8n-UU-1tD"/>
                                                 </constraints>
                                             </imageView>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Elena on display" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="UYt-rE-avU">
-                                                <rect key="frame" x="141.5" y="3086" width="92" height="15"/>
+                                                <rect key="frame" x="141.5" y="3102.5" width="92" height="15"/>
                                                 <fontDescription key="fontDescription" type="system" pointSize="12"/>
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                             </label>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Myp-zH-twc">
-                                                <rect key="frame" x="8" y="3121" width="359" height="243.5"/>
+                                                <rect key="frame" x="8" y="3137.5" width="359" height="243.5"/>
                                                 <string key="text">Elena’s body was re-interred in Key West Cemetery, this time in an unmarked grave, underground. Supposedly, Tanzler didn’t know of her whereabouts and she remained there...
 
 Carl Tanzler died in 1952 and his body was discovered three weeks after his death. Amazingly, there was a life-sized wax effigy of Elena in his room. No one knows whether this effigy had remnants of her real body or not. Police had it destroyed, and any secrets it held will remain so.</string>
@@ -2273,7 +2273,7 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                                                 </variation>
                                             </label>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Directions: Continue on Simonton and take the first left on Eaton. The Artist House is on the left." textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="H8v-wf-6Gb">
-                                                <rect key="frame" x="15" y="3384.5" width="345" height="61"/>
+                                                <rect key="frame" x="15" y="3401" width="345" height="61"/>
                                                 <fontDescription key="fontDescription" type="italicSystem" pointSize="17"/>
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
@@ -2297,12 +2297,12 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                                             <constraint firstItem="8DN-KK-j5V" firstAttribute="centerX" secondItem="MvK-cn-uZt" secondAttribute="centerX" id="9gS-Id-rIF"/>
                                             <constraint firstAttribute="trailing" secondItem="Fxi-DR-vDG" secondAttribute="trailing" constant="8" id="APz-Lu-5CX"/>
                                             <constraint firstItem="H8v-wf-6Gb" firstAttribute="leading" secondItem="MvK-cn-uZt" secondAttribute="leading" constant="15" id="Aiu-ZZ-avA"/>
-                                            <constraint firstItem="HVP-B9-KmD" firstAttribute="leading" secondItem="MvK-cn-uZt" secondAttribute="leading" constant="70" id="Ars-r9-T8f">
+                                            <constraint firstItem="HVP-B9-KmD" firstAttribute="leading" secondItem="MvK-cn-uZt" secondAttribute="leading" constant="60" id="Ars-r9-T8f">
                                                 <variation key="heightClass=regular-widthClass=regular" constant="300"/>
                                             </constraint>
                                             <constraint firstItem="UYt-rE-avU" firstAttribute="centerX" secondItem="MvK-cn-uZt" secondAttribute="centerX" id="D5F-pb-VRo"/>
                                             <constraint firstItem="Myp-zH-twc" firstAttribute="top" secondItem="UYt-rE-avU" secondAttribute="bottom" constant="20" id="GUd-jW-u0k"/>
-                                            <constraint firstAttribute="height" constant="3700" id="Gdx-8E-goP">
+                                            <constraint firstAttribute="height" constant="3600" id="Gdx-8E-goP">
                                                 <variation key="heightClass=regular-widthClass=regular" constant="4200"/>
                                             </constraint>
                                             <constraint firstItem="2Ug-Nb-HGN" firstAttribute="top" secondItem="8DN-KK-j5V" secondAttribute="bottom" constant="20" id="Hbs-HR-Own"/>
@@ -2338,7 +2338,7 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                                             </constraint>
                                             <constraint firstItem="DRe-BP-9Bj" firstAttribute="top" secondItem="C1s-Rk-S1r" secondAttribute="bottom" id="eQu-t3-Cg6"/>
                                             <constraint firstItem="Unu-FF-7ef" firstAttribute="leading" secondItem="rUX-uQ-iYp" secondAttribute="trailing" constant="8" id="fdp-NQ-oeI"/>
-                                            <constraint firstAttribute="trailing" secondItem="HVP-B9-KmD" secondAttribute="trailing" constant="70" id="hAr-pr-6ew">
+                                            <constraint firstAttribute="trailing" secondItem="HVP-B9-KmD" secondAttribute="trailing" constant="60" id="hAr-pr-6ew">
                                                 <variation key="heightClass=regular-widthClass=regular" constant="300"/>
                                             </constraint>
                                             <constraint firstItem="C1s-Rk-S1r" firstAttribute="centerX" secondItem="MvK-cn-uZt" secondAttribute="centerX" id="igS-mt-GWJ"/>
@@ -2386,8 +2386,8 @@ Carl Tanzler died in 1952 and his body was discovered three weeks after his deat
                         </constraints>
                         <viewLayoutGuide key="safeArea" id="cWH-Z5-Hly"/>
                     </view>
-                    <navigationItem key="navigationItem" title="Dean-Lopez Funeral Home" id="tke-dW-HlV"/>
-                    <size key="freeformSize" width="375" height="3700"/>
+                    <navigationItem key="navigationItem" title="3. Dean-Lopez Funeral Home" id="tke-dW-HlV"/>
+                    <size key="freeformSize" width="375" height="3600"/>
                     <connections>
                         <outlet property="pause" destination="Unu-FF-7ef" id="SG8-WG-jre"/>
                         <outlet property="play" destination="dgb-Eh-Uk1" id="tdp-pz-fwy"/>
@@ -3418,7 +3418,7 @@ Open containers are allowed in Key West. Ask the bartender for a to-go cup for y
         <image name="Cemetery angel" width="220" height="220"/>
         <image name="Dean Lopez" width="320" height="214"/>
         <image name="Diane" width="160" height="160"/>
-        <image name="Elena, 7 years post" width="90" height="116.5"/>
+        <image name="Elena, 7 years post" width="142.5" height="179.5"/>
         <image name="Elena, in life" width="120.5" height="200"/>
         <image name="Elena, on display" width="310" height="232.5"/>
         <image name="Elvira" width="240" height="160.5"/>
@@ -3427,7 +3427,7 @@ Open containers are allowed in Key West. Ask the bartender for a to-go cup for y
         <image name="Hard Rock" width="320" height="213"/>
         <image name="Hard Rock bathroom" width="225" height="225"/>
         <image name="Hemingway 1953" width="240" height="242.5"/>
-        <image name="Hemingway house" width="230" height="152.5"/>
+        <image name="Hemingway house" width="240" height="159.5"/>
         <image name="I told you" width="165.5" height="165.5"/>
         <image name="Key WEst theater" width="320" height="220.5"/>
         <image name="Key West Cemetery" width="320" height="213.5"/>
@@ -3437,7 +3437,7 @@ Open containers are allowed in Key West. Ask the bartender for a to-go cup for y
         <image name="Maine crew" width="240" height="164"/>
         <image name="Resting" width="210" height="210"/>
         <image name="Robert" width="250" height="166.5"/>
-        <image name="Robert the doll" width="300" height="300"/>
+        <image name="Robert the doll" width="240" height="180"/>
         <image name="Romer grave" width="172.5" height="230"/>
         <image name="Sloppy Joes" width="320" height="213.5"/>
         <image name="Sloppy Joes at night" width="320" height="213.5"/>
@@ -3448,7 +3448,7 @@ Open containers are allowed in Key West. Ask the bartender for a to-go cup for y
         <image name="Tony T" width="220" height="220"/>
         <image name="Truman" width="202" height="299.5"/>
         <image name="View from La Concha" width="240" height="160"/>
-        <image name="William Curry" width="141.5" height="171.5"/>
+        <image name="William Curry" width="183.5" height="240"/>
         <image name="about" width="24" height="24"/>
         <image name="attic" width="205" height="204.5"/>
         <image name="help" width="24" height="24"/>
@@ -3473,7 +3473,7 @@ Open containers are allowed in Key West. Ask the bartender for a to-go cup for y
         <segue reference="fkl-G9-zAM"/>
         <segue reference="lNY-sm-Wt8"/>
         <segue reference="Baa-up-rv0"/>
-        <segue reference="4i2-Qa-RuY"/>
+        <segue reference="MPu-bL-e6X"/>
         <segue reference="3k2-Am-n82"/>
         <segue reference="TZs-4p-9Ra"/>
         <segue reference="T0y-cI-Lp8"/>
