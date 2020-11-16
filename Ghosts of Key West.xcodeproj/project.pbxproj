@@ -7,8 +7,15 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		413DFEB7234D334E0005BAE4 /* audio3.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 413DFEB6234D334E0005BAE4 /* audio3.mp3 */; };
-		413DFEB9234D33590005BAE4 /* audio5.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 413DFEB8234D33590005BAE4 /* audio5.mp3 */; };
+		182DD4112562E68900A1C075 /* audio1.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 182DD4102562E68900A1C075 /* audio1.mp3 */; };
+		182DD4142562E6A100A1C075 /* audio2.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 182DD4132562E6A100A1C075 /* audio2.mp3 */; };
+		182DD4172562E6CE00A1C075 /* audio3.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 182DD4162562E6CE00A1C075 /* audio3.mp3 */; };
+		182DD41A2562E6E600A1C075 /* audio4.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 182DD4192562E6E600A1C075 /* audio4.mp3 */; };
+		182DD41D2562E71300A1C075 /* audio5.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 182DD41C2562E71300A1C075 /* audio5.mp3 */; };
+		182DD4202562E72A00A1C075 /* audio6.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 182DD41F2562E72A00A1C075 /* audio6.mp3 */; };
+		182DD4232562E74C00A1C075 /* audio7.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 182DD4222562E74C00A1C075 /* audio7.mp3 */; };
+		182DD4262562E76500A1C075 /* audio8.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 182DD4252562E76500A1C075 /* audio8.mp3 */; };
+		182DD4292562E78300A1C075 /* audio9.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 182DD4282562E78200A1C075 /* audio9.mp3 */; };
 		417B546722CA6A780027C57A /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 417B546622CA6A780027C57A /* AppDelegate.swift */; };
 		417B546922CA6A780027C57A /* InfoViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 417B546822CA6A780027C57A /* InfoViewController.swift */; };
 		417B546B22CA6A780027C57A /* MapViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 417B546A22CA6A780027C57A /* MapViewController.swift */; };
@@ -25,13 +32,6 @@
 		4183682122CC1F7F00C11F32 /* PageTwoViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4183682022CC1F7F00C11F32 /* PageTwoViewController.swift */; };
 		4183682322CC309600C11F32 /* AboutViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4183682222CC309600C11F32 /* AboutViewController.swift */; };
 		4183682522CD05B500C11F32 /* PageThreeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4183682422CD05B500C11F32 /* PageThreeViewController.swift */; };
-		41A566BC234C048F0001C8AA /* audio1.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 41A566BB234C048F0001C8AA /* audio1.mp3 */; };
-		41A566BE234C04980001C8AA /* audio2.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 41A566BD234C04980001C8AA /* audio2.mp3 */; };
-		41A566C2234C04AD0001C8AA /* audio4.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 41A566C1234C04AC0001C8AA /* audio4.mp3 */; };
-		41A566C8234C04BE0001C8AA /* audio8.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 41A566C3234C04BD0001C8AA /* audio8.mp3 */; };
-		41A566CA234C04BE0001C8AA /* audio7.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 41A566C5234C04BE0001C8AA /* audio7.mp3 */; };
-		41A566CB234C04BE0001C8AA /* audio9.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 41A566C6234C04BE0001C8AA /* audio9.mp3 */; };
-		41A566CC234C04BE0001C8AA /* audio6.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 41A566C7234C04BE0001C8AA /* audio6.mp3 */; };
 		41D0408822CD3BC2000F5ACE /* PageFourViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41D0408722CD3BC2000F5ACE /* PageFourViewController.swift */; };
 		41D0408A22CD5E61000F5ACE /* PageFiveViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41D0408922CD5E61000F5ACE /* PageFiveViewController.swift */; };
 		41D0408C22CD73DF000F5ACE /* TipsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41D0408B22CD73DF000F5ACE /* TipsViewController.swift */; };
@@ -42,8 +42,15 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		413DFEB6234D334E0005BAE4 /* audio3.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = audio3.mp3; sourceTree = SOURCE_ROOT; };
-		413DFEB8234D33590005BAE4 /* audio5.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = audio5.mp3; sourceTree = SOURCE_ROOT; };
+		182DD4102562E68900A1C075 /* audio1.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = audio1.mp3; sourceTree = "<group>"; };
+		182DD4132562E6A100A1C075 /* audio2.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = audio2.mp3; sourceTree = "<group>"; };
+		182DD4162562E6CE00A1C075 /* audio3.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = audio3.mp3; sourceTree = "<group>"; };
+		182DD4192562E6E600A1C075 /* audio4.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = audio4.mp3; sourceTree = "<group>"; };
+		182DD41C2562E71300A1C075 /* audio5.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = audio5.mp3; sourceTree = "<group>"; };
+		182DD41F2562E72A00A1C075 /* audio6.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = audio6.mp3; sourceTree = "<group>"; };
+		182DD4222562E74C00A1C075 /* audio7.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = audio7.mp3; sourceTree = "<group>"; };
+		182DD4252562E76500A1C075 /* audio8.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = audio8.mp3; sourceTree = "<group>"; };
+		182DD4282562E78200A1C075 /* audio9.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = audio9.mp3; sourceTree = "<group>"; };
 		417B546322CA6A780027C57A /* Ghosts of Key West.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Ghosts of Key West.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		417B546622CA6A780027C57A /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		417B546822CA6A780027C57A /* InfoViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InfoViewController.swift; sourceTree = "<group>"; };
@@ -62,13 +69,6 @@
 		4183682022CC1F7F00C11F32 /* PageTwoViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PageTwoViewController.swift; sourceTree = "<group>"; };
 		4183682222CC309600C11F32 /* AboutViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AboutViewController.swift; sourceTree = "<group>"; };
 		4183682422CD05B500C11F32 /* PageThreeViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PageThreeViewController.swift; sourceTree = "<group>"; };
-		41A566BB234C048F0001C8AA /* audio1.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = audio1.mp3; sourceTree = SOURCE_ROOT; };
-		41A566BD234C04980001C8AA /* audio2.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = audio2.mp3; sourceTree = SOURCE_ROOT; };
-		41A566C1234C04AC0001C8AA /* audio4.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = audio4.mp3; sourceTree = SOURCE_ROOT; };
-		41A566C3234C04BD0001C8AA /* audio8.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = audio8.mp3; sourceTree = SOURCE_ROOT; };
-		41A566C5234C04BE0001C8AA /* audio7.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = audio7.mp3; sourceTree = SOURCE_ROOT; };
-		41A566C6234C04BE0001C8AA /* audio9.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = audio9.mp3; sourceTree = SOURCE_ROOT; };
-		41A566C7234C04BE0001C8AA /* audio6.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = audio6.mp3; sourceTree = SOURCE_ROOT; };
 		41D0408722CD3BC2000F5ACE /* PageFourViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PageFourViewController.swift; sourceTree = "<group>"; };
 		41D0408922CD5E61000F5ACE /* PageFiveViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PageFiveViewController.swift; sourceTree = "<group>"; };
 		41D0408B22CD73DF000F5ACE /* TipsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TipsViewController.swift; sourceTree = "<group>"; };
@@ -152,15 +152,15 @@
 		417B548322CA8A660027C57A /* Audio */ = {
 			isa = PBXGroup;
 			children = (
-				41A566BB234C048F0001C8AA /* audio1.mp3 */,
-				41A566BD234C04980001C8AA /* audio2.mp3 */,
-				413DFEB6234D334E0005BAE4 /* audio3.mp3 */,
-				41A566C1234C04AC0001C8AA /* audio4.mp3 */,
-				413DFEB8234D33590005BAE4 /* audio5.mp3 */,
-				41A566C7234C04BE0001C8AA /* audio6.mp3 */,
-				41A566C5234C04BE0001C8AA /* audio7.mp3 */,
-				41A566C3234C04BD0001C8AA /* audio8.mp3 */,
-				41A566C6234C04BE0001C8AA /* audio9.mp3 */,
+				182DD4102562E68900A1C075 /* audio1.mp3 */,
+				182DD4132562E6A100A1C075 /* audio2.mp3 */,
+				182DD4162562E6CE00A1C075 /* audio3.mp3 */,
+				182DD4192562E6E600A1C075 /* audio4.mp3 */,
+				182DD41C2562E71300A1C075 /* audio5.mp3 */,
+				182DD41F2562E72A00A1C075 /* audio6.mp3 */,
+				182DD4222562E74C00A1C075 /* audio7.mp3 */,
+				182DD4252562E76500A1C075 /* audio8.mp3 */,
+				182DD4282562E78200A1C075 /* audio9.mp3 */,
 			);
 			path = Audio;
 			sourceTree = "<group>";
@@ -192,7 +192,7 @@
 			isa = PBXProject;
 			attributes = {
 				LastSwiftUpdateCheck = 1010;
-				LastUpgradeCheck = 1010;
+				LastUpgradeCheck = 1210;
 				ORGANIZATIONNAME = "Rothrock Group, LLC";
 				TargetAttributes = {
 					417B546222CA6A780027C57A = {
@@ -229,18 +229,18 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				413DFEB9234D33590005BAE4 /* audio5.mp3 in Resources */,
 				417B547322CA6A7B0027C57A /* LaunchScreen.storyboard in Resources */,
-				41A566CA234C04BE0001C8AA /* audio7.mp3 in Resources */,
-				41A566C2234C04AD0001C8AA /* audio4.mp3 in Resources */,
-				41A566CC234C04BE0001C8AA /* audio6.mp3 in Resources */,
-				41A566BC234C048F0001C8AA /* audio1.mp3 in Resources */,
-				413DFEB7234D334E0005BAE4 /* audio3.mp3 in Resources */,
-				41A566C8234C04BE0001C8AA /* audio8.mp3 in Resources */,
 				417B547022CA6A7B0027C57A /* Assets.xcassets in Resources */,
+				182DD4232562E74C00A1C075 /* audio7.mp3 in Resources */,
+				182DD4202562E72A00A1C075 /* audio6.mp3 in Resources */,
+				182DD4262562E76500A1C075 /* audio8.mp3 in Resources */,
 				417B546E22CA6A780027C57A /* Main.storyboard in Resources */,
-				41A566BE234C04980001C8AA /* audio2.mp3 in Resources */,
-				41A566CB234C04BE0001C8AA /* audio9.mp3 in Resources */,
+				182DD41A2562E6E600A1C075 /* audio4.mp3 in Resources */,
+				182DD4172562E6CE00A1C075 /* audio3.mp3 in Resources */,
+				182DD4292562E78300A1C075 /* audio9.mp3 in Resources */,
+				182DD4142562E6A100A1C075 /* audio2.mp3 in Resources */,
+				182DD4112562E68900A1C075 /* audio1.mp3 in Resources */,
+				182DD41D2562E71300A1C075 /* audio5.mp3 in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -318,6 +318,7 @@
 				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
 				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
 				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
 				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
 				CLANG_WARN_STRICT_PROTOTYPES = YES;
 				CLANG_WARN_SUSPICIOUS_MOVE = YES;
@@ -379,6 +380,7 @@
 				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
 				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
 				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
 				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
 				CLANG_WARN_STRICT_PROTOTYPES = YES;
 				CLANG_WARN_SUSPICIOUS_MOVE = YES;
@@ -420,7 +422,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 2.7;
+				MARKETING_VERSION = 2.9;
 				PRODUCT_BUNDLE_IDENTIFIER = WickedWalksKeyWest;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 5.0;
@@ -440,7 +442,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 2.7;
+				MARKETING_VERSION = 2.9;
 				PRODUCT_BUNDLE_IDENTIFIER = WickedWalksKeyWest;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 5.0;
