@@ -10,20 +10,23 @@ import UIKit
 import AVFoundation
 
 class PageSixViewController: UIViewController {
-    @IBOutlet weak var play: UIButton!
-    @IBOutlet weak var pause: UIButton!
+    @IBOutlet weak var current_time: UILabel!
+    @IBOutlet weak var dur: UILabel!
     @IBOutlet weak var slider: UISlider!
+    @IBOutlet weak var play: UIButton!
+    
     
     var audioPlayer: AVAudioPlayer!
     var timer = Timer ()
     
     override func viewDidLoad() {
         super.viewDidLoad()
+        
         do {
             let audioSession = AVAudioSession.sharedInstance()
             try audioSession.setCategory(AVAudioSession.Category.playback)
             try audioSession.setActive(true)
-            audioPlayer = try AVAudioPlayer(contentsOf: URL.init(fileURLWithPath: Bundle.main.path(forResource: "audio6", ofType: "mp3")!))
+            audioPlayer = try AVAudioPlayer(contentsOf: URL.init(fileURLWithPath: Bundle.main.path(forResource: "audio4", ofType: "mp3")!))
             audioPlayer.prepareToPlay()
         }
         catch {
@@ -31,16 +34,19 @@ class PageSixViewController: UIViewController {
         }
         slider.maximumValue = Float(audioPlayer.duration)
         
-        timer = Timer.scheduledTimer(timeInterval: 0.5, target: self, selector: #selector(self.updateSlider), userInfo: nil, repeats: true)
+        timer = Timer.scheduledTimer(timeInterval: 0.25, target: self, selector: #selector(self.updateSlider), userInfo: nil, repeats: true)
         // Do any additional setup after loading the view.
     }
     
     @IBAction func play(_ sender: Any) {
-        audioPlayer.play()
-    }
-    
-    @IBAction func pause(_ sender: Any) {
-        audioPlayer.pause()
+        if audioPlayer.isPlaying {
+            audioPlayer.pause()
+            play.setImage(UIImage(named: "play.png"), for: .normal)
+        }
+        else {
+            audioPlayer.play()
+            play.setImage(UIImage(named: "pause.png"), for: .normal)
+        }
     }
     
     @IBAction func slider(_ sender: Any) {
@@ -48,18 +54,32 @@ class PageSixViewController: UIViewController {
         audioPlayer.currentTime = TimeInterval(slider.value)
         audioPlayer.prepareToPlay()
         audioPlayer.play()
+        play.setImage(UIImage(named: "pause.png"), for: .normal)
     }
     
     @objc func updateSlider(){
         slider.value = Float(audioPlayer.currentTime)
-        
+        self.updateCurrentTime()
+        self.updateDuration()
+    }
+    
+    func updateCurrentTime() {
+        let currentTime1 = Int((audioPlayer?.currentTime)!)
+        let minutes = currentTime1/60
+        let seconds = currentTime1 - minutes * 60
+        current_time.text = NSString(format: "%01d:%02d", minutes,seconds) as String
+    }
+    
+    func updateDuration() {
+        let dur1 = Int((audioPlayer!.duration - (audioPlayer!.currentTime)))
+        let minutes2 = dur1/60
+        let seconds2 = dur1 - minutes2 * 60
+        dur.text = NSString(format: "%01d:%02d", minutes2,seconds2) as String
     }
     override func viewWillDisappear(_ animated: Bool) {
         super.viewDidDisappear(animated)
         if timer == timer {
             timer.invalidate()
-            
         }
     }
-
 }
